@@ -84,13 +84,13 @@ def normalize_market_date(value):
         return None
 
 
-def fetch_twse_benchmark_rows(months=2):
+def fetch_twse_benchmark_rows(months=2, endpoint=TWSE_INDEX_HISTORY):
     rows_by_date = {}
     cursor = datetime.now(TAIPEI).replace(day=1, hour=0, minute=0, second=0, microsecond=0)
     for _ in range(months):
         try:
             r = requests.get(
-                TWSE_INDEX_HISTORY,
+                endpoint,
                 params={"response": "json", "date": cursor.strftime("%Y%m01")},
                 headers=HEADERS,
                 timeout=20,
@@ -462,7 +462,18 @@ def replay_market_date(today=None):
     head = event.get("head_commit") or {}
     request_path = "ops/market-data-watchdog.json"
     if not any(request_path in (head.get(k) or []) for k in ("added", "modified")):
-        return None
+        # Actions push-event payloads can omit added/modified/removed.
+        import re
+        import subprocess
+        sha = os.environ.get("GITHUB_SHA") or head.get("id") or event.get("after")
+        if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+            return None
+        changes = subprocess.run(
+            ["git", "diff-tree", "--root", "--no-commit-id", "--name-only", "-r", sha, "--", request_path],
+            cwd=ROOT, check=True, capture_output=True, text=True,
+        ).stdout.splitlines()
+        if request_path not in changes:
+            return None
     request = read_json(ROOT / request_path, {})
     if request.get("mode") != "historical_close_replay":
         return None
@@ -476,6 +487,20 @@ def replay_market_date(today=None):
     if day.isoformat() != target or day >= today or (today - day).days > 14:
         raise ValueError("Dated replay requires a completed date within the last 14 days")
     return target
+
+
+def replay_benchmark_rows(target):
+    # The RWD endpoint publishes dated official OHLC. A same-day observation
+    # before the cash close is never evidence of a newer completed session.
+    from datetime import time as clock_time
+
+    rows = fetch_twse_benchmark_rows(endpoint="https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST")
+    now = datetime.now(TAIPEI)
+    if now.time() < clock_time(13, 30):
+        rows = [row for row in rows if row["date"] < now.date().isoformat()]
+    if not any(row["date"] == target for row in rows):
+        raise ValueError("Dated replay requires the exact official TWSE close: " + target)
+    return rows
 
 
 def validate_replay_date(target, official_dates, persisted_market_date=None):
@@ -505,7 +530,7 @@ def update_history(config):
 
     # TWSE official index history is the same-day date/OHLC authority.
     # Yahoo remains useful for historical backfill and benchmark volume.
-    official_bench_rows = fetch_twse_benchmark_rows()
+    official_bench_rows = replay_benchmark_rows(target) if target else fetch_twse_benchmark_rows()
     if not bench_rows and not official_bench_rows:
         raise RuntimeError("Neither Yahoo nor TWSE returned benchmark rows; refusing cached-only publication")
     if target:

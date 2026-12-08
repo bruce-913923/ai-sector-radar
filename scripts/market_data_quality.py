@@ -3,7 +3,7 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 import requests
 from update_data import (fetch_twse_benchmark_rows, normalize_market_date, ohlcv_errors,
-                         replay_market_date, row_diagnostic, validate_replay_date)
+                         replay_benchmark_rows, replay_market_date, row_diagnostic, validate_replay_date)
 
 CALENDAR_URL = "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule"
 
@@ -62,9 +62,9 @@ def verify(config, history, rotation, target):
 
 def verify_current(config, history, rotation):
     today = datetime.now(ZoneInfo("Asia/Taipei")).date()
-    official_rows = fetch_twse_benchmark_rows()
-    official_dates = {row["date"] for row in official_rows}
     replay = replay_market_date(today)
+    official_rows = replay_benchmark_rows(replay) if replay else fetch_twse_benchmark_rows()
+    official_dates = {row["date"] for row in official_rows}
     if replay:
         validate_replay_date(replay, official_dates)
         result = verify(config, history, rotation, replay)

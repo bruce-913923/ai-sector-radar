@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import patch, Mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import update_data
@@ -31,6 +31,11 @@ class DatedReplayTests(unittest.TestCase):
                 push["head_commit"]["modified"] = ["README.md"]
                 payload.write_text(json.dumps(push))
                 self.assertIsNone(update_data.replay_market_date(today))
+                push["after"] = "a" * 40
+                push["head_commit"] = {}
+                payload.write_text(json.dumps(push))
+                with patch("subprocess.run", return_value=Mock(stdout="ops/market-data-watchdog.json\n")):
+                    self.assertEqual(update_data.replay_market_date(today), "2026-12-07")
 
     def test_exact_official_date_and_no_publication_regression(self):
         target = "2026-12-07"
