@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "market": "TW",
   "purpose": "Find materially active or strategically important companies that are missing from registry/companies.json but should be linked to existing tracked themes or proposed for taxonomy review.",
   "scan_scope": {
@@ -283,6 +283,30 @@
         }
       ],
       "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "6245",
+      "name": "立端",
+      "candidate_theme_links": [
+        {
+          "theme_id": "EDGE_AI",
+          "role": "工業邊緣運算設備，待核實收"
+        }
+      ],
+      "reason": "12/8 櫃買成交值45.81億元；公司114年股東會資料明列工業級 Edge AI/AIoT 設備方向。只有產品/策略關聯，未核足量產收入與重要性；不能歸為資料中心交換器或直接入庫。",
+      "evidence": [
+        {
+          "date": "2026-12-08",
+          "source": "TPEx",
+          "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026/12/08&response=json"
+        },
+        {
+          "date": "2025-06-09",
+          "source": "立端股東會議事手冊",
+          "url": "https://lannerinc.com/phocadownload/Investor/20250609-4.pdf#page=12"
+        }
+      ],
+      "reviewed_at": "2026-12-08T15:32:07+08:00"
     }
   ],
   "resolved_gaps": [
@@ -941,9 +965,9 @@
     }
   ],
   "dismissed": [],
-  "notes": "實查12/8、證據截止12/7。TWSE與TPEx各前40成交值已掃描，並對照105家registry；微星／致茂／信驊／宜鼎／營邦新增待核，資安保留discovery。沒有足夠產品收入或路線證據的新連結不入庫，registry/config無實質變動。",
-  "updated_at": "2026-12-08T11:04:34+08:00",
-  "previous_as_of": "2026-10-16",
+  "notes": "12/8 盤後按官方成交及既有名單做範圍式增量；立端列待核、未入庫。穩懋成交186.29億元但未核足可新增的商業歸因，未新增連結。非全市場逐家研究。",
+  "updated_at": "2026-12-08T15:32:07+08:00",
+  "previous_as_of": "2026-12-07",
   "review_scope": {
     "reviewed_at": "2026-12-08T11:04:34+08:00",
     "reviewed_tickers": [
@@ -998,6 +1022,10 @@
     {
       "as_of": "2026-10-07",
       "note": "10/7新增蔚華科3055產品證據候選；M31與迅得維持open。未把產品規格、單一新聞或股價變化當成已驗證收入，不更動Registry/config。"
+    },
+    {
+      "as_of": "2026-12-07",
+      "note": "實查12/8、證據截止12/7。TWSE與TPEx各前40成交值已掃描，並對照105家registry；微星／致茂／信驊／宜鼎／營邦新增待核，資安保留discovery。沒有足夠產品收入或路線證據的新連結不入庫，registry/config無實質變動。"
     }
   ]
 }

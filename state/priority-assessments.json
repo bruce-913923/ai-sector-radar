@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "as_of": "2026-12-08",
-  "review_policy": "12/8實查截至12/7已公開資料，逐家檢視3個技術pass；不把研究日期倒填12/7，不延長其他公司舊gate，不重跑生成器或寫推薦歷史。",
+  "review_policy": "12/8僅新增當日唯一技術通過2412研究，重大風險仍Unknown；不延長其他gate、不寫正式推薦歷史。",
   "companies": [
     {
       "ticker": "3231",
@@ -2097,10 +2097,39 @@
         ],
         "evidence_cutoff": "2026-12-07"
       }
+    },
+    {
+      "ticker": "2412",
+      "company_name": "中華電",
+      "fundamental": {
+        "status": "verified_improvement",
+        "summary": "中華電 11/4 原件：Q3合併營收675.9億元、年增16.7%，EPS1.57元。11/10原件：10月自結合併營收237.5億元、年增13.4%，EPS0.46元，資通訊營收年增39.9%。手機銷售、核心電信、資通訊及子公司均有貢獻；不可當成低軌衛星收入或毛利，本次未核得其獨立貢獻及合約回收。",
+        "reviewed_at": "2026-12-08T15:32:07+08:00",
+        "valid_until": "2026-12-08",
+        "sources": [
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340",
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610"
+        ]
+      },
+      "risk": {
+        "status": "unknown",
+        "summary": "未核得11月原件、低軌個別合約及收入回收、同口徑估值，不把集團增長視為低軌題材獲利或核過風險。",
+        "reviewed_at": "2026-12-08T15:32:07+08:00",
+        "valid_until": "2026-12-08",
+        "sources": [
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340",
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610"
+        ]
+      },
+      "research_readiness": {
+        "status": "in_progress",
+        "reason": "經技術初選，但商業歸因和風險未完成，不進正式推薦。"
+      },
+      "recommendation_case": {}
     }
   ],
-  "evidence_cutoff": "2026-12-07",
-  "updated_at": "2026-12-08T12:10:30+08:00",
+  "evidence_cutoff": "2026-12-08",
+  "updated_at": "2026-12-08T15:32:07+08:00",
   "review_scope": {
     "technical_market_as_of": "2026-12-07",
     "reviewed_at": "2026-12-08T11:04:34+08:00",

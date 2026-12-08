@@ -1,0 +1,2477 @@
+{
+  "schema_version": "1.3",
+  "as_of": "2026-12-08",
+  "previous_as_of": "2026-12-07",
+  "market": "TW",
+  "methodology": "registry/methodology.md",
+  "rating_legend": {
+    "H": "High",
+    "MH": "Medium-High",
+    "M": "Medium",
+    "L": "Low",
+    "N": "None",
+    "U": "Unknown",
+    "Mix": "Mixed"
+  },
+  "market_context": {
+    "regime": "Bear",
+    "risk_budget_cap": 0.2,
+    "benchmark_close": 38976.81,
+    "rotation_as_of": "2026-12-08",
+    "analysis_as_of": "2026-12-08",
+    "benchmark_close_as_of": "2026-12-08",
+    "researched_at": "2026-12-08T15:32:07+08:00"
+  },
+  "top_main_themes": [
+    {
+      "rank": 1,
+      "id": "AI_ASIC",
+      "status": "Confirmed",
+      "direction": "↑",
+      "change": "12/8 相對強度分位 100、動能分位 31.43、月線上廣度 67%（前日 67%）、成交熱度 1.3。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "reviewed_at": "2026-12-08T15:32:07+08:00"
+    },
+    {
+      "rank": 2,
+      "id": "AI_NETWORKING",
+      "status": "Confirmed",
+      "direction": "↓",
+      "change": "12/8 相對強度分位 88.57、動能分位 51.43、月線上廣度 100%（前日 50%）、成交熱度 1.49。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "reviewed_at": "2026-12-08T15:32:07+08:00"
+    },
+    {
+      "rank": 3,
+      "id": "CCL",
+      "status": "Confirmed",
+      "direction": "↑",
+      "change": "12/8 相對強度分位 62.86、動能分位 91.43、月線上廣度 50%（前日 50%）、成交熱度 1.16。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "reviewed_at": "2026-12-08T15:32:07+08:00"
+    }
+  ],
+  "themes": [
+    {
+      "id": "ADVANCED_NODE",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "H",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 82.86,
+        "momentum_percentile": 17.14,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.31
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "review_reason": "12/8 相對強度分位 82.86、動能分位 17.14、月線上廣度 0%（前日 0%）、成交熱度 1.31。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6655580"
+      ],
+      "fundamental_evidence_as_of": "2026-11-10",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2330"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度74.29–91.43，12/7動能11.43、廣度0%、成交熱度1.31。先進製程需求與股價降溫分開；台積電合併收入不能拆成N2、CoWoS或HBM收入，海外成本及出口審查的實際影響仍須公司揭露。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "AI_ASIC",
+      "status": "Confirmed",
+      "direction": "↑",
+      "five_dim": {
+        "price": "H",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "H",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 100.0,
+        "momentum_percentile": 31.43,
+        "breadth_above_ma20_pct": 67,
+        "heat": 1.3
+      },
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T12:10:30+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2454",
+          "3443",
+          "3661"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 100、動能分位 31.43、月線上廣度 67%（前日 67%）、成交熱度 1.3。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6657202",
+        "https://money.udn.com/money/story/5710/9925687?from=edn_subcatelist_cate",
+        "https://news.cnyes.com/news/print/6657018"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度88.57–100.00，12/7動能31.43、廣度67%、成交熱度1.36。雲端客製晶片已出現量產收入證據：創意10月Turnkey占82%，聯發科10/30確認9月開始小量出貨；2027約160億美元目標及2028Q1第二專案是管理層展望。不同CSP專案、NRE及量產收入的毛利槓桿不能混同；世芯、創意當年EPS預估亦有下修。 增量原件：季度獲利已核，但世芯9M現金流出、創意保證金支出與股數差異需驗收。",
+        "reviewed_at": "2026-12-08T12:10:30+08:00"
+      }
+    },
+    {
+      "id": "HBM_EXTENSION",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "M",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 71.43,
+        "momentum_percentile": 45.71,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.0
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2330",
+          "2449",
+          "3711"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 71.43、動能分位 45.71、月線上廣度 0%（前日 0%）、成交熱度 1。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6655580",
+        "https://news.cnyes.com/news/print/6656350",
+        "https://news.cnyes.com/news/print/6683178"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度68.57–80.00，12/7動能34.29、廣度0%、成交熱度1.04。台積電、日月光及京元電子的合併成長不能直接歸為HBM base die、封裝或測試；缺少直接HBM訂單與分項毛利時仍為部分確認。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "SERVER_DRAM",
+      "status": "Emerging",
+      "direction": "↑",
+      "five_dim": {
+        "price": "L",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 28.57,
+        "momentum_percentile": 40.0,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.5
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2344",
+          "2408"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 28.57、動能分位 40、月線上廣度 0%（前日 50%）、成交熱度 0.5。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6679522",
+        "https://news.cnyes.com/news/print/6680734"
+      ],
+      "fundamental_evidence_as_of": "2026-12-04",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度25.71–34.29，12/7動能82.86、廣度50%、成交熱度0.5。兩家記憶體廠公司實績與價格循環已有增量，但Server DDR5與其他DRAM、Flash產品分母不同；高收入或全年EPS不能替代Server DRAM占比、LTA與overbooking核查。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "AI_STORAGE",
+      "status": "Emerging",
+      "direction": "→",
+      "five_dim": {
+        "price": "M",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 65.71,
+        "momentum_percentile": 48.57,
+        "breadth_above_ma20_pct": 50,
+        "heat": 0.74
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 1211250,
+        "covered_tickers": [
+          "3260",
+          "8299"
+        ],
+        "uncovered_tickers": [],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 65.71、動能分位 48.57、月線上廣度 50%（前日 50%）、成交熱度 0.74。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6651101",
+        "https://news.cnyes.com/news/print/6683194"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度37.14–71.43，12/7動能71.43、廣度50%、成交熱度0.77。群聯與威剛的記憶體價格、庫存利益及控制器／模組收入機制不同；記憶體漲價放大收入，不等於企業級SSD設計案與現金回收同步改善。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "ABF",
+      "status": "Cooling",
+      "direction": "→",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 2.86,
+        "momentum_percentile": 37.14,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.94
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "review_reason": "12/8 相對強度分位 2.86、動能分位 37.14、月線上廣度 0%（前日 33%）、成交熱度 0.94。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6651070",
+        "https://news.cnyes.com/news/print/6679528",
+        "https://news.cnyes.com/news/print/6681309"
+      ],
+      "fundamental_evidence_as_of": "2026-12-05",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "3037",
+          "3189",
+          "8046"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度2.86–14.29，12/7動能60.0、廣度33%、成交熱度0.93。欣興、南電、景碩的合併收入延續，但高階ABF、BT及光學混合口徑不能直接橫比。欣興前三季EPS17.85元是實績；原2027產能預約、經常性利益、股數與估值假設仍須逐一驗收。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "T_GLASS",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "M",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 45.71,
+        "momentum_percentile": 2.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.32
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "review_reason": "12/8 相對強度分位 45.71、動能分位 2.86、月線上廣度 0%（前日 0%）、成交熱度 1.32。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6653275",
+        "https://news.cnyes.com/news/print/6655811",
+        "https://news.cnyes.com/news/print/6655024",
+        "https://news.cnyes.com/news/print/6656908",
+        "https://news.cnyes.com/news/print/6675668"
+      ],
+      "fundamental_evidence_as_of": "2026-11-30",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -14229286,
+        "covered_tickers": [
+          "1815",
+          "5340",
+          "5475"
+        ],
+        "uncovered_tickers": [
+          "1303",
+          "1802"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度60.00–94.29，12/7動能37.14、廣度0%、成交熱度1.42。五家合併收入均有增量，不等於低Dk、低CTE與石英布同一路線皆已量產；原紗、織造、處理設備、認證、業外及股數差異持續保留。市場參與廣度歸零，研究主線退出不代表商業論點失效。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "CCL",
+      "status": "Confirmed",
+      "direction": "↑",
+      "five_dim": {
+        "price": "M",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "H",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 62.86,
+        "momentum_percentile": 91.43,
+        "breadth_above_ma20_pct": 50,
+        "heat": 1.16
+      },
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T12:10:30+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "review_reason": "12/8 相對強度分位 62.86、動能分位 91.43、月線上廣度 50%（前日 50%）、成交熱度 1.16。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6680556",
+        "https://news.cnyes.com/news/print/6681160",
+        "https://news.cnyes.com/news/print/6680566",
+        "https://news.cnyes.com/news/print/6675668"
+      ],
+      "fundamental_evidence_as_of": "2026-12-05",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -2383082,
+        "covered_tickers": [
+          "6274"
+        ],
+        "uncovered_tickers": [
+          "1303",
+          "2383",
+          "6213"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度40.00–94.29，12/7動能100.0、廣度50%、成交熱度1.19。公司收入與季度獲利支持高速材料需求，但M8/M9/M10等級、基礎建設應用與低損耗分類的分母不同。聯茂官方Q3毛利率34.33%、基礎建設收入占74%，應收244.06億元、存貨88.87億元及短借68.11億元同步增加；不能以毛利擴張單獨證明成本全數轉嫁。 增量原件：台光電產能新版規劃900萬張／月（2027），聯茂／台燿9M營運現金流出，規劃與獲利轉換分開。",
+        "reviewed_at": "2026-12-08T12:10:30+08:00"
+      }
+    },
+    {
+      "id": "HVLP",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 8.57,
+        "momentum_percentile": 20.0,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.74
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -7656550,
+        "covered_tickers": [
+          "8358"
+        ],
+        "uncovered_tickers": [],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 8.57、動能分位 20、月線上廣度 0%（前日 0%）、成交熱度 0.74。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6654461"
+      ],
+      "fundamental_evidence_as_of": "2026-11-09",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度14.29–31.43，12/7動能80.0、廣度0%、成交熱度0.74。金居公司收入可核，HVLP加工費、銅價與良率不能由合併月營收反推。第三廠2027Q1試產仍須正式裝機、認證及量產驗收。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "AI_PCB",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "M",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 68.57,
+        "momentum_percentile": 11.43,
+        "breadth_above_ma20_pct": 25,
+        "heat": 1.1
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "change_note": "今日反彈／動能改善，仍需連續性確認，不因單日強勢直接升格主線。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2313",
+          "2368",
+          "3044",
+          "4958"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 68.57、動能分位 11.43、月線上廣度 25%（前日 25%）、成交熱度 1.1。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6657735",
+        "https://news.cnyes.com/news/print/6656333",
+        "https://news.cnyes.com/news/print/6681052",
+        "https://news.cnyes.com/news/print/6680564"
+      ],
+      "fundamental_evidence_as_of": "2026-12-05",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度77.14–97.14，12/7動能8.57、廣度25%、成交熱度1.09。金像電、健鼎、華通與臻鼎的AI板、一般伺服器、手機及衛星組合不同；收入增長必須對照高層數良率、海外折舊及收款，不能將全公司EPS當AI板獲利。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "COWOS",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "H",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 77.14,
+        "momentum_percentile": 22.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.15
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2330",
+          "3711"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 77.14、動能分位 22.86、月線上廣度 0%（前日 0%）、成交熱度 1.15。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6655580",
+        "https://news.cnyes.com/news/print/6656350"
+      ],
+      "fundamental_evidence_as_of": "2026-11-10",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度80.00–82.86，12/7動能20.0、廣度0%、成交熱度1.18。台積電及日月光公司層級成長支持需求背景，但晶圓製程、封測與EMS分母不同。產能投資與合作公告不能替代可交付CoWoS有效產出及封裝專屬利潤。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "PACKAGING_EQUIP",
+      "status": "Cooling",
+      "direction": "→",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 25.71,
+        "momentum_percentile": 25.71,
+        "breadth_above_ma20_pct": 12,
+        "heat": 0.57
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -750620,
+        "covered_tickers": [
+          "3131",
+          "6187",
+          "6640"
+        ],
+        "uncovered_tickers": [
+          "2464",
+          "2467",
+          "3583",
+          "6196",
+          "6438"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 25.71、動能分位 25.71、月線上廣度 12%（前日 12%）、成交熱度 0.57。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6657126",
+        "https://news.cnyes.com/news/print/6654181",
+        "https://winvest.tw/News/Detail/97608",
+        "https://news.cnyes.com/news/print/6652975",
+        "https://news.cnyes.com/news/print/6652967",
+        "https://news.cnyes.com/news/print/6683222",
+        "https://news.cnyes.com/news/print/6655938",
+        "https://news.cnyes.com/news/print/6644375"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度25.71–34.29，12/7動能51.43、廣度12%、成交熱度0.61。八家公司新增月營收已逐家核對；驗收型設備、材料、代理、再生晶圓及工程不能用同一接單倍數推獲利。迅得已在題材庫，CoPoS及ABF細項仍欠可歸因收入，保留原路線候選。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "PROBE",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "M",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 34.29,
+        "momentum_percentile": 0.0,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.93
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 186939,
+        "covered_tickers": [
+          "6223",
+          "6510"
+        ],
+        "uncovered_tickers": [],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 34.29、動能分位 0、月線上廣度 0%（前日 50%）、成交熱度 0.93。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6655073",
+        "https://news.cnyes.com/news/print/6679526"
+      ],
+      "fundamental_evidence_as_of": "2026-12-03",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度65.71–100.00，12/7動能5.71、廣度50%、成交熱度0.92。旺矽與精測的新收入及前三季獲利有增量，但ASP、卡數、MEMS良率與客戶平台貢獻仍未拆開；測試時間拉長不直接等於每卡獲利同比例增加。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "TEST_SOCKET",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 14.29,
+        "momentum_percentile": 8.57,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.76
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -314469,
+        "covered_tickers": [
+          "6510",
+          "6683"
+        ],
+        "uncovered_tickers": [
+          "6515"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 14.29、動能分位 8.57、月線上廣度 0%（前日 0%）、成交熱度 0.76。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683311",
+        "https://news.cnyes.com/news/print/6679526",
+        "https://news.cnyes.com/news/print/6681189"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度22.86–42.86，12/7動能28.57、廣度0%、成交熱度0.78。穎崴、精測與雍智的公司數字不能替代socket／MEMS各自收入和新平台認證；擴產折舊、探針壽命與維護替換週期仍是獲利敏感度缺口。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "HANDLER",
+      "status": "Dormant",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 0.0,
+        "momentum_percentile": 5.71,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.83
+      },
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "7769"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 0、動能分位 5.71、月線上廣度 0%（前日 0%）、成交熱度 0.83。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6653819"
+      ],
+      "fundamental_evidence_as_of": "2026-11-09",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度0.00–8.57，12/7動能0.0、廣度0%、成交熱度0.88。鴻勁前三季EPS93.47元與10月收入可核；AI/HPC ASIC訂單占比不是營收占比，ATC新產品、交付驗收及預收款消耗仍須新原件。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "LIQUID_COOLING",
+      "status": "Emerging",
+      "direction": "↑",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 42.86,
+        "momentum_percentile": 88.57,
+        "breadth_above_ma20_pct": 33,
+        "heat": 1.05
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 125730,
+        "covered_tickers": [
+          "3324"
+        ],
+        "uncovered_tickers": [
+          "3017",
+          "8996"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 42.86、動能分位 88.57、月線上廣度 33%（前日 33%）、成交熱度 1.05。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683182",
+        "https://news.cnyes.com/news/print/6681091",
+        "https://news.cnyes.com/news/print/6683408"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度34.29–71.43，12/7動能88.57、廣度33%、成交熱度1.06。三家公司11月收入均有增長證據，但冷板／CDU／熱交換器及燃料電池產品不同。高力官方Q3毛利28.28%、EPS5.70元支持公司獲利改善，未證明全數來自AI液冷；雙鴻11月新高只驗收到一個月份，12月指引尚未到期。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "HEAT_SPREADER",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 48.57,
+        "momentum_percentile": 57.14,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.21
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "3653"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 48.57、動能分位 57.14、月線上廣度 100%（前日 0%）、成交熱度 1.21。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683201"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度40.00–51.43，12/7動能2.86、廣度0%、成交熱度1.31。健策11月公司收入有增量，MCL量產準備與TR Lid驗證仍須付費量產、客戶驗收及產品別收入；不能以散熱合計占比或公司EPS替代單一上蓋路線。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "CDU_HEAT_EXCHANGER",
+      "status": "Emerging",
+      "direction": "↑",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 40.0,
+        "momentum_percentile": 85.71,
+        "breadth_above_ma20_pct": 33,
+        "heat": 1.05
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 125730,
+        "covered_tickers": [
+          "3324"
+        ],
+        "uncovered_tickers": [
+          "3017",
+          "8996"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 40、動能分位 85.71、月線上廣度 33%（前日 33%）、成交熱度 1.05。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683408",
+        "https://news.cnyes.com/news/print/6683182",
+        "https://news.cnyes.com/news/print/6681091"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度31.43–68.57，12/7動能85.71、廣度33%、成交熱度1.06。高力、奇鋐與雙鴻共享資料中心散熱需求，但高力熱能／燃料電池和CDU零組件分母不同。公司財務改善已核，CDU獨立收入、毛利與架構滲透率仍未知。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "MLCC",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 31.43,
+        "momentum_percentile": 34.29,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.61
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "review_reason": "12/8 相對強度分位 31.43、動能分位 34.29、月線上廣度 0%（前日 0%）、成交熱度 0.61。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6655933",
+        "https://news.cnyes.com/news/print/6653563",
+        "https://news.cnyes.com/news/print/6678561"
+      ],
+      "fundamental_evidence_as_of": "2026-12-02",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -132366,
+        "covered_tickers": [
+          "4760"
+        ],
+        "uncovered_tickers": [
+          "2327",
+          "2492"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度37.14–60.00，12/7動能57.14、廣度0%、成交熱度0.64。國巨、華新科與勤凱的收入改善持續，股數／面額及被動元件、漿料分類不能混同。勤凱Q3 EPS3.44元、銅漿10月27噸是個別公司證據，不能替全族群AI MLCC收入歸因。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "PSU",
+      "status": "Emerging",
+      "direction": "↑",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 54.29,
+        "momentum_percentile": 80.0,
+        "breadth_above_ma20_pct": 80,
+        "heat": 0.65
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2301",
+          "2308",
+          "2312",
+          "6282",
+          "6412"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 54.29、動能分位 80、月線上廣度 80%（前日 40%）、成交熱度 0.65。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6653659",
+        "https://news.cnyes.com/news/print/6653557",
+        "https://news.cnyes.com/news/print/6681163",
+        "https://news.cnyes.com/news/print/6654886",
+        "https://news.cnyes.com/news/print/6656838"
+      ],
+      "fundamental_evidence_as_of": "2026-12-05",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度37.14–48.57，12/7動能91.43、廣度40%、成交熱度0.66。台達、光寶、群電、金寶與康舒的營收方向不同；群電11月年減仍是反證。高功率PSU、Power Shelf、BBU、800VDC與一般電源各有量產及成本條件，不能用集團成長通案升級。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "HVDC_800V",
+      "status": "Emerging",
+      "direction": "→",
+      "five_dim": {
+        "price": "M",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 60.0,
+        "momentum_percentile": 65.71,
+        "breadth_above_ma20_pct": 50,
+        "heat": 0.81
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2301",
+          "2308",
+          "3665",
+          "6282"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 60、動能分位 65.71、月線上廣度 50%（前日 25%）、成交熱度 0.81。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6653659",
+        "https://news.cnyes.com/news/print/6653557",
+        "https://news.cnyes.com/news/print/6680741",
+        "https://news.cnyes.com/news/print/6656838"
+      ],
+      "fundamental_evidence_as_of": "2026-12-04",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度54.29–62.86，12/7動能77.14、廣度25%、成交熱度0.82。四家公司有電力產品連結，但800V、±400V、連接線與傳統PSU須分路線；官方量產與客戶驗收日期未核足，不把2027規劃列成2026收入。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "BBU",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 20.0,
+        "momentum_percentile": 42.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.5
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -1794694,
+        "covered_tickers": [
+          "3211",
+          "4931"
+        ],
+        "uncovered_tickers": [
+          "6781"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 20、動能分位 42.86、月線上廣度 0%（前日 0%）、成交熱度 0.5。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6681196",
+        "https://news.cnyes.com/news/print/6682722",
+        "https://news.cnyes.com/news/print/6683243"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度11.43–22.86，12/7動能42.86、廣度0%、成交熱度0.5。AES、順達與新盛力11月方向分化；順達月增但年減，不能以題材總需求掩蓋。BBU純收入、電芯採購、認證、資本投入與收款仍須各自核查。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "OPTICAL_1P6T",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 22.86,
+        "momentum_percentile": 74.29,
+        "breadth_above_ma20_pct": 20,
+        "heat": 0.73
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -2930545,
+        "covered_tickers": [
+          "3081",
+          "3163",
+          "4979"
+        ],
+        "uncovered_tickers": [
+          "3450",
+          "6442"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 22.86、動能分位 74.29、月線上廣度 20%（前日 0%）、成交熱度 0.73。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6680559",
+        "https://news.cnyes.com/news/print/6676030",
+        "https://news.cnyes.com/news/print/6654250",
+        "https://news.cnyes.com/news/print/6654895",
+        "https://news.cnyes.com/news/print/6683199"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度5.71–17.14，12/7動能68.57、廣度0%、成交熱度0.69。五家公司收入與獲利分化，聯亞、光聖、華星光、波若威與聯鈞產品路線不同。1.6T平台收入、EML／SiPh LD良率、客戶認證與成本不能由光通訊合計數反推。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "CPO",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 11.43,
+        "momentum_percentile": 82.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.58
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": -269837,
+        "covered_tickers": [
+          "3081",
+          "3163",
+          "3363"
+        ],
+        "uncovered_tickers": [
+          "3450",
+          "6442",
+          "6451"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 11.43、動能分位 82.86、月線上廣度 0%（前日 0%）、成交熱度 0.58。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683130",
+        "https://news.cnyes.com/news/print/6680559",
+        "https://news.cnyes.com/news/print/6676030",
+        "https://news.cnyes.com/news/print/6655077",
+        "https://news.cnyes.com/news/print/6654895",
+        "https://news.cnyes.com/news/print/6683199"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度0.00–11.43，12/7動能74.29、廣度0%、成交熱度0.57。上詮10月自結轉盈只是單月，前三季虧損仍為反證。FAU、ELS、COSA、AOC及封裝路線不混用；新產線預算與展示不直接變成可認列量產收入。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "AI_NETWORKING",
+      "status": "Confirmed",
+      "direction": "↓",
+      "five_dim": {
+        "price": "H",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "H",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 88.57,
+        "momentum_percentile": 51.43,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.49
+      },
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T12:10:30+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2345",
+          "6285"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 88.57、動能分位 51.43、月線上廣度 100%（前日 50%）、成交熱度 1.49。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683171",
+        "https://news.cnyes.com/news/print/6651340"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度85.71–97.14，12/7動能17.14、廣度50%、成交熱度1.48。智邦官方11月美元收入年增95.75%，與台幣年增106.61%不能混算；啟碁11/4官方前三季EPS10.10元、毛利150.92億元支持公司成長。高速交換器、一般網通與衛星產品仍須分開，速率別出貨及OCS收入未核足。 增量原件：智邦／啟碁9M現金流出；OCS送樣及收入目標未到期，不當已量產收入。",
+        "reviewed_at": "2026-12-08T12:10:30+08:00"
+      }
+    },
+    {
+      "id": "CONNECTOR",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "M",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 37.14,
+        "momentum_percentile": 28.57,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.98
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "3533",
+          "3665",
+          "6197"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 37.14、動能分位 28.57、月線上廣度 0%（前日 0%）、成交熱度 0.98。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://technews.tw/2026/11/06/lotes-3533-202610-financial-report",
+        "https://news.cnyes.com/news/print/6680741",
+        "https://news.cnyes.com/news/print/6683223"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度45.71–62.86，12/7動能45.71、廣度0%、成交熱度0.97。嘉澤、貿聯與佳必琪收入增速不同；貿聯併購與HPC、嘉澤socket及佳必琪互連方案分母不同。高壓／高速平台驗證、客戶導入和毛利歸因仍須各自核對。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "AI_ODM",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 57.14,
+        "momentum_percentile": 77.14,
+        "breadth_above_ma20_pct": 11,
+        "heat": 0.76
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2317",
+          "2324",
+          "2356",
+          "2357",
+          "2376",
+          "2382",
+          "3231",
+          "3706",
+          "6669"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 57.14、動能分位 77.14、月線上廣度 11%（前日 0%）、成交熱度 0.76。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6650311",
+        "https://news.cnyes.com/news/print/6653560",
+        "https://news.cnyes.com/news/print/6651330",
+        "https://money.udn.com/money/story/5612/9922637",
+        "https://news.cnyes.com/news/print/6683172",
+        "https://news.cnyes.com/news/print/6653558",
+        "https://news.cnyes.com/news/print/6653506",
+        "https://news.cnyes.com/news/print/6683086",
+        "https://news.cnyes.com/news/print/6655832"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度20.00–45.71，12/7動能14.29、廣度0%、成交熱度0.77。九家月營收已逐家核查；GPU／記憶體轉售、代採購、NRE及合併範圍不能直接比較。12/5出口審查新聞構成出貨遞延及庫存周轉的情境風險，目前未核得各公司取消訂單或減損金額。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "CHASSIS",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 17.14,
+        "momentum_percentile": 60.0,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.5
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "3013",
+          "8210"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 17.14、動能分位 60、月線上廣度 0%（前日 0%）、成交熱度 0.5。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6648852",
+        "https://news.cnyes.com/news/print/6654106"
+      ],
+      "fundamental_evidence_as_of": "2026-11-09",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度0.00–20.00，12/7動能65.71、廣度0%、成交熱度0.56。勤誠與晟銘電的機殼、機櫃及L11系統整合收入需要分別驗收；新廠折舊、GPU高價料與良率可能使收入成長未同步轉成毛利率。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "RAIL",
+      "status": "Dormant",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 5.71,
+        "momentum_percentile": 14.29,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.9
+      },
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "change_note": "今日反彈／動能改善，仍需連續性確認，不因單日強勢直接升格主線。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2059"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 5.71、動能分位 14.29、月線上廣度 0%（前日 0%）、成交熱度 0.9。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683067"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度2.86–20.00，12/7動能25.71、廣度0%、成交熱度0.94。川湖11月收入仍高，但合併獲利不能直接拆成AI導軌ASP與套數；美國及台灣各廠擴建、應收收現與機櫃結構改變是獨立驗收節點。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "FAB_ENGINEERING",
+      "status": "Emerging",
+      "direction": "→",
+      "five_dim": {
+        "price": "M",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 74.29,
+        "momentum_percentile": 68.57,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.6
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 88631,
+        "covered_tickers": [
+          "5536"
+        ],
+        "uncovered_tickers": [
+          "2404",
+          "6139",
+          "6196",
+          "6691",
+          "6944"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 74.29、動能分位 68.57、月線上廣度 67%（前日 50%）、成交熱度 0.6。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6656327",
+        "https://news.cnyes.com/news/print/6656370",
+        "https://news.cnyes.com/news/print/6655063",
+        "https://news.cnyes.com/news/print/6653816",
+        "https://news.cnyes.com/news/print/6683222",
+        "https://news.cnyes.com/news/print/6654412",
+        "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%92%8C%E6%B7%9E-2026%E5%B9%B410%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B626-57%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E127-092336099.html"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度42.86–60.00，12/7動能62.86、廣度50%、成交熱度0.61。七家公司工程收入更新不能替代在手訂單轉換、合約資產與現金回收。和淞Q3原件與截止日前數字仍未取得，保留Unknown；不能以工程認列時點差異排名AI純度。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "EDGE_AI",
+      "status": "Confirmed",
+      "direction": "↓",
+      "five_dim": {
+        "price": "H",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 97.14,
+        "momentum_percentile": 71.43,
+        "breadth_above_ma20_pct": 50,
+        "heat": 0.99
+      },
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2395",
+          "2454"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 97.14、動能分位 71.43、月線上廣度 50%（前日 50%）、成交熱度 0.99。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6683176",
+        "https://news.cnyes.com/news/print/6657018"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度71.43–97.14，12/7動能22.86、廣度50%、成交熱度1.02。聯發科官方10/30確認RTX Spark於10月中商用，屬產品商用里程碑；研華合併收入增長仍含非AI工業需求。Genio、POC轉批量與付費部署ROI仍分開追蹤。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "PHYSICAL_AI",
+      "status": "Emerging",
+      "direction": "↑",
+      "five_dim": {
+        "price": "H",
+        "breadth": "H",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 91.43,
+        "momentum_percentile": 97.14,
+        "breadth_above_ma20_pct": 83,
+        "heat": 0.68
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2049",
+          "2233",
+          "2359",
+          "2385",
+          "2395",
+          "2464"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 91.43、動能分位 97.14、月線上廣度 83%（前日 83%）、成交熱度 0.68。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://winvest.tw/News/Detail/97376",
+        "https://news.cnyes.com/news/print/6683176",
+        "https://news.cnyes.com/news/print/6654020",
+        "https://news.cnyes.com/news/print/6683088",
+        "https://news.cnyes.com/news/print/6683164",
+        "https://news.cnyes.com/news/print/6655938"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度48.57–94.29，12/7動能97.14、廣度83%、成交熱度0.68。六家公司營收方向分化，群光年減、所羅門前三季本業虧損與業外收益需分開。機器人採用、展示或AI視覺方案不代表已取得可重複付費量產收入。12/7單日跳升仍不足以列Accelerating或取代三個既有商業主線。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "GRID_POWER_EQUIPMENT",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "M",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 80.0,
+        "momentum_percentile": 62.86,
+        "breadth_above_ma20_pct": 17,
+        "heat": 0.52
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "1503",
+          "1504",
+          "1513",
+          "1514",
+          "1519",
+          "2371"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 80、動能分位 62.86、月線上廣度 17%（前日 17%）、成交熱度 0.52。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6656862",
+        "https://winvest.tw/News/Detail/98199",
+        "https://money.udn.com/money/story/5710/9868717",
+        "https://money.udn.com/money/story/5710/9866916",
+        "https://news.cnyes.com/news/print/6683151",
+        "https://news.cnyes.com/news/print/6675914"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度28.57–65.71，12/7動能48.57、廣度17%、成交熱度0.53。六家重電公司收入與工程時程分歧，華城、大同10月年減不可省略。亞力11/9公司說法在手訂單逾130億元、AIDC約占5–10%，仍是訂單而非已認列收入。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "DEFENSE_UNMANNED_SYSTEMS",
+      "status": "Dormant",
+      "direction": "↓",
+      "five_dim": {
+        "price": "L",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 51.43,
+        "momentum_percentile": 94.29,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.5
+      },
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 176535,
+        "covered_tickers": [
+          "3718"
+        ],
+        "uncovered_tickers": [
+          "2208",
+          "2634",
+          "8033"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 51.43、動能分位 94.29、月線上廣度 0%（前日 0%）、成交熱度 0.5。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://winvest.tw/News/Detail/97506",
+        "https://news.cnyes.com/news/print/6681216",
+        "https://moneydj.com/kmdj/news/newsviewer.aspx?a=a137ef8c-60cc-4ad6-9cf2-5d62e0e14be1",
+        "https://news.cnyes.com/news/print/6655931"
+      ],
+      "fundamental_evidence_as_of": "2026-12-05",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度14.29–31.43，12/7動能54.29、廣度0%、成交熱度0.5。漢翔11月公告發布於12/8而排除；中光電控股代碼轉換使官方去年同月分母為0，年增率保持null。MOU、測試與展示不替代軍商採購合約、交付及收款。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "LEO_SATELLITE",
+      "status": "Emerging",
+      "direction": "↑",
+      "five_dim": {
+        "price": "H",
+        "breadth": "M",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 94.29,
+        "momentum_percentile": 100.0,
+        "breadth_above_ma20_pct": 88,
+        "heat": 0.95
+      },
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": 129857,
+        "covered_tickers": [
+          "3491"
+        ],
+        "uncovered_tickers": [
+          "2301",
+          "2312",
+          "2313",
+          "2412",
+          "4904",
+          "6285",
+          "6412"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 94.29、動能分位 100、月線上廣度 88%（前日 62%）、成交熱度 0.95。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6682726",
+        "https://news.cnyes.com/news/print/6681052",
+        "https://news.cnyes.com/news/print/6651340",
+        "https://news.cnyes.com/news/print/6681163",
+        "https://finance.technews.tw/2026/11/10/far-eastone-4904-202610-financial-report",
+        "https://news.cnyes.com/news/print/6675918",
+        "https://news.cnyes.com/news/print/6654886",
+        "https://news.cnyes.com/news/print/6653557"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度65.71–97.14，12/7動能94.29、廣度62%、成交熱度0.95。八家公司月營收已查，衛星、一般通訊、電源及電信服務收入分母不同。昇達科11月年增與群電年減同時保留，不能由LEO產業成長率推公司訂單或EPS。12/7單日跳升仍不足以列Accelerating或取代三個既有商業主線。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    },
+    {
+      "id": "BULK_SHIPPING",
+      "status": "Cooling",
+      "direction": "↓",
+      "five_dim": {
+        "price": "H",
+        "breadth": "L",
+        "capital": "U",
+        "fundamental": "M",
+        "catalyst": "M"
+      },
+      "metrics": {
+        "rs_percentile": 85.71,
+        "momentum_percentile": 54.29,
+        "breadth_above_ma20_pct": 33,
+        "heat": 0.55
+      },
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-08",
+      "capital_note": "12/8 上市 T86 未取得當日列；上市五日更新未知，上櫃完整者另列。",
+      "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
+      "qualitative_review_status": "price_and_funding_review_qualitative_carry",
+      "capital_confirmation": {
+        "as_of": "2026-12-08",
+        "window_start": "2026-12-02",
+        "unit": "shares",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2606",
+          "2637",
+          "5608"
+        ],
+        "sources": [
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/02&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/03&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json"
+        ],
+        "note": "只加總逐檔五日都有官方股數者，未覆蓋不當成零；不同市場合計僅為主題成分股股數，不是金額。"
+      },
+      "review_reason": "12/8 相對強度分位 85.71、動能分位 54.29、月線上廣度 33%（前日 0%）、成交熱度 0.55。 其餘質化證據仍沿用前次，單日量價不足以改狀態。",
+      "review_sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/d31a18cd356a5aef5cd7822f97897afe5f77e540/data/latest/rotation.json",
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/latest/rotation.json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+        "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
+        "https://news.cnyes.com/news/print/6655827",
+        "https://news.cnyes.com/news/print/6679525",
+        "https://news.cnyes.com/news/print/6683271"
+      ],
+      "fundamental_evidence_as_of": "2026-12-07",
+      "prior_qualitative_review": {
+        "market_as_of": "2026-12-07",
+        "reason": "最近5交易日相對強度45.71–80.00，12/7動能40.0、廣度0%、成交熱度0.56。三家公司營收已更新；運價、租約覆蓋、船型與賣船利益仍須分開。BDI或單月營收上升不直接代表已鎖定未來獲利與現金流。",
+        "reviewed_at": "2026-12-08T11:04:34+08:00"
+      }
+    }
+  ],
+  "rising_themes": [
+    "AI_NETWORKING"
+  ],
+  "cooling_themes": [
+    "ABF"
+  ],
+  "discovery_candidates": [
+    {
+      "proposed_id": "FOPLP_COPOS",
+      "name": "FOPLP / CoPoS 面板級先進封裝",
+      "candidate_type": "subtheme_candidate",
+      "status": "discovery_only",
+      "suggested_parent": "packaging",
+      "reason": "新增10/14迅得官方法說的CoPoS Stocker產品與客戶試產／小量產時程敘述；未提供該產品已認列收入或正式訂單。既有Glass Core／TGV檢測證據與面板級封裝分開，TSV interposer亦不可混同；維持子題材候選。",
+      "evidence": [
+        {
+          "as_of": "2026-10-05",
+          "source": "https://www.skis.com.tw/Report/industry/20261005.html",
+          "type": "broker_industry_analysis"
+        },
+        {
+          "as_of": "2026-09-08",
+          "source": "https://www.spirox.com.tw/news-detail/699/",
+          "type": "company_product_release"
+        },
+        {
+          "as_of": "2026-10-14",
+          "source": "https://mopsov.twse.com.tw/nas/STR/643820261013E001.pdf",
+          "type": "company_investor_presentation",
+          "note": "PDF第15頁為管理層所述FOPLP／CoPoS路線與產品；客戶H1試產、H2小量產不能直接寫成迅得已交付／驗收。"
+        }
+      ],
+      "last_checked_at": "2026-10-16"
+    },
+    {
+      "proposed_id": "CYBERSECURITY",
+      "name": "AI攻擊與資安服務",
+      "candidate_type": "new_theme_candidate",
+      "status": "discovery_only",
+      "suggested_parent": null,
+      "reason": "12/7中華資安成交值居全市場前列；12/7公司說法轉述列SOC/MDR長約與一次性專案、11月收入年增30%。尚缺多週族群廣度、同業商業歸因及可比資金證據，不因單日注意升為tracked。",
+      "evidence": [
+        {
+          "as_of": "2026-12-07",
+          "source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json",
+          "type": "official_market_attention"
+        },
+        {
+          "as_of": "2026-12-07",
+          "source": "https://money.udn.com/money/story/5710/9925279",
+          "type": "dated_company_statements_reported_by_media"
+        }
+      ],
+      "last_checked_at": "2026-12-08T11:04:34+08:00"
+    }
+  ],
+  "change_summary": [
+    "12/8 更新36題材量價；AI網通廣度50%→100%，ABF廣度33%→0%，兩者狀態不因單日廣度改變。",
+    "ASIC、AI網通、CCL維持三個研究重點。",
+    "上市當日官方T86未取得；上櫃五日完整者分列股數，不將資金定性為全題材已確認。"
+  ],
+  "evidence_notes": [
+    "五維除當日無法完整驗證的資金標Unknown外，質化評級保留原口徑，不把新價格分位當成當日基本面。",
+    "資金以官方逐股股數、五個交易日且需完整成分；未取得的上市端不補值。"
+  ],
+  "notes": "市場分類屬研究描述，不是交易指令。",
+  "execution_as_of": "2026-12-08",
+  "snapshot_role": "daily_research",
+  "review_scope": {
+    "reviewed_at": "2026-12-08T15:32:07+08:00",
+    "market_metrics_theme_count": 36,
+    "qualitatively_reviewed_theme_ids": [],
+    "retained_prior_theme_ids": [
+      "ADVANCED_NODE",
+      "AI_ASIC",
+      "HBM_EXTENSION",
+      "SERVER_DRAM",
+      "AI_STORAGE",
+      "ABF",
+      "T_GLASS",
+      "CCL",
+      "HVLP",
+      "AI_PCB",
+      "COWOS",
+      "PACKAGING_EQUIP",
+      "PROBE",
+      "TEST_SOCKET",
+      "HANDLER",
+      "LIQUID_COOLING",
+      "HEAT_SPREADER",
+      "CDU_HEAT_EXCHANGER",
+      "MLCC",
+      "PSU",
+      "HVDC_800V",
+      "BBU",
+      "OPTICAL_1P6T",
+      "CPO",
+      "AI_NETWORKING",
+      "CONNECTOR",
+      "AI_ODM",
+      "CHASSIS",
+      "RAIL",
+      "FAB_ENGINEERING",
+      "EDGE_AI",
+      "PHYSICAL_AI",
+      "GRID_POWER_EQUIPMENT",
+      "DEFENSE_UNMANNED_SYSTEMS",
+      "LEO_SATELLITE",
+      "BULK_SHIPPING"
+    ],
+    "full_financial_research_completed": false,
+    "priced_themes": 36,
+    "capital_full_market": false,
+    "qualitative_note": "三主線保留；有實證才改質化分類；其餘未重做全量基本面。"
+  },
+  "updated_at": "2026-12-08T15:32:07+08:00",
+  "material_changes": [
+    {
+      "theme_id": "ABF",
+      "from": "Cooling",
+      "to": "Cooling",
+      "direction": "↓",
+      "reason": "12/8 相對強度分位 2.86、動能分位 37.14、月線上廣度 0%（前日 33%）、成交熱度 0.94。 其餘質化證據仍沿用前次，單日量價不足以改狀態。 這是廣度變動，不是分類升降。"
+    },
+    {
+      "theme_id": "AI_NETWORKING",
+      "from": "Confirmed",
+      "to": "Confirmed",
+      "direction": "↑",
+      "reason": "12/8 相對強度分位 88.57、動能分位 51.43、月線上廣度 100%（前日 50%）、成交熱度 1.49。 其餘質化證據仍沿用前次，單日量價不足以改狀態。 這是廣度變動，不是分類升降。"
+    }
+  ],
+  "incremental_evidence_ref": "research/backfills/2026-12-07-incremental/company-evidence.json",
+  "actual_publication_at": null
+}

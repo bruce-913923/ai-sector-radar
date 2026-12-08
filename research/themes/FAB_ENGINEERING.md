@@ -878,3 +878,12 @@ p36明示股票股利基準日7/29，比較期EPS追溯調整：2025H1基本13.1
 - `FAB_ENGINEERING-ctbc-model-comparability`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
 - `FAB_ENGINEERING-5536-margin-collections-monitor`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
 - `FAB_ENGINEERING-6691-margin-collections-monitor`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+
+
+## 2026-12-08 盤後增量查核
+
+和淞 6826：櫃買第30條的一般國內興櫃例行義務為年度與第二季，待上市櫃送件才有第一／第三季申報例外。12/8 查櫃買2026申請表42筆未見6826，證交所上市申請表僅見2022-03-01撤件前案；未見啟動第三季例外的公開申請，也未核得自願Q3核閱原件。維持EPS／毛利未知；不把月營收當季報。
+
+- [查詢來源](https://www.selaw.com.tw/Chinese/LawDetail/LawArticleReference?lawDataid=16823479)
+- [查詢來源](https://www.twse.com.tw/rwd/zh/company/applylisting?response=html)
+- [2026-12-08](https://www.tpex.org.tw/www/zh-tw/company/applicant?date=2026&response=json)
