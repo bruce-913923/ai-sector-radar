@@ -1,5 +1,6 @@
 """Fail-closed freshness checks; no regime calculation or generated-state writes."""
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, time, timedelta
+from math import isclose
 from zoneinfo import ZoneInfo
 import requests
 from update_data import (fetch_twse_benchmark_rows, normalize_market_date, ohlcv_errors,
@@ -61,7 +62,8 @@ def verify(config, history, rotation, target):
 
 
 def verify_current(config, history, rotation):
-    today = datetime.now(ZoneInfo("Asia/Taipei")).date()
+    now = datetime.now(ZoneInfo("Asia/Taipei"))
+    today = now.date()
     replay = replay_market_date(today)
     official_rows = replay_benchmark_rows(replay) if replay else fetch_twse_benchmark_rows()
     official_dates = {row["date"] for row in official_rows}
@@ -70,6 +72,26 @@ def verify_current(config, history, rotation):
         result = verify(config, history, rotation, replay)
         print("official dated replay and per-stock checks:", result)
         return result
+    target_today = today.isoformat()
+    if target_today not in official_dates and now.time() >= time(13, 30):
+        # Independent official RWD endpoint; same-day close only after the cash session.
+        # Its failure must not turn a weekday into a holiday or accept cached data.
+        try:
+            alternate_rows = replay_benchmark_rows(target_today)
+        except (ValueError, requests.RequestException) as exc:
+            print("warning: official RWD closing check unavailable:", exc)
+        else:
+            official = next((r for r in alternate_rows if r.get("date") == target_today), None)
+            if official is not None:
+                rows = (history.get("benchmark") or {}).get("rows") or []
+                last = rows[-1] if rows else {}
+                if last.get("date") != target_today or any(
+                    last.get(key) is None or official.get(key) is None
+                    or not isclose(last[key], official[key], rel_tol=0, abs_tol=0.005)
+                    for key in ("open", "high", "low", "close")
+                ):
+                    raise ValueError("Generated benchmark OHLC does not match official TWSE RWD closing row")
+                official_dates.add(target_today)
     calendar = []
     if today.isoformat() not in official_dates:
         response = requests.get(CALENDAR_URL, timeout=20)
