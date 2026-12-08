@@ -1,22 +1,17 @@
 {
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
-  "requested_for": "2026-10-16",
-  "requested_at": "2026-10-16T15:02:46+08:00",
-  "attempt": 9,
-  "reason": "15:00 watchdog detected stale market data",
+  "mode": "historical_close_replay",
+  "requested_for": "2026-12-07",
+  "requested_at": "2026-12-08T02:09:11.060Z",
+  "attempt": 10,
+  "reason": "Owner-requested replay of the missing 2026-12-07 official closing session after excluding emerging-market ticker 6826 from close-based rotation",
   "evidence": {
-    "official_index_date": "2026-10-16",
-    "official_index_close": 47111.26,
-    "official_index_source": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date=20261016&response=json",
-    "calendar_source": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&queryYear=115",
-    "calendar_result": "Official 2026 calendar and dated TAIEX row confirm trading day.",
-    "state_as_of": "2026-10-15",
-    "rotation_updated_at": "2026-10-15",
-    "active_market_update_runs": 0,
-    "queued_market_update_runs": 0,
-    "checked_at": "2026-10-16T15:02:46+08:00",
-    "workflow_history_source": "https://api.github.com/repos/bruce-913923/ai-sector-radar/actions/runs?per_page=20",
-    "source_base_sha": "1950ae75ba10cd65ff888f35e481f3a3142c286c"
-  }
+    "official_index_date": "2026-12-07",
+    "official_index_close": 38886.28,
+    "official_index_source": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date=20261203&response=html",
+    "failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/47967881875",
+    "preserve_state_newer_than": "2026-12-07"
+  },
+  "replay_for": "2026-12-07"
 }

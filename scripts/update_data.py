@@ -446,7 +446,47 @@ def reconcile_current_stock_row(ticker, symbol, rows, target):
     return merge_rows(rows, [official_row])
 
 
+def replay_market_date(today=None):
+    """An explicit dated replay applies only to the push that requests it."""
+    import os
+    from datetime import date
+
+    if os.environ.get("GITHUB_EVENT_NAME") != "push":
+        return None
+    event_path = os.environ.get("GITHUB_EVENT_PATH")
+    if not event_path:
+        return None
+    event = json.loads(Path(event_path).read_text(encoding="utf-8"))
+    if event.get("ref") != "refs/heads/main":
+        return None
+    head = event.get("head_commit") or {}
+    request_path = "ops/market-data-watchdog.json"
+    if not any(request_path in (head.get(k) or []) for k in ("added", "modified")):
+        return None
+    request = read_json(ROOT / request_path, {})
+    if request.get("mode") != "historical_close_replay":
+        return None
+    target = request.get("replay_for")
+    if target != request.get("requested_for"):
+        return None  # A later ordinary watchdog update is not a replay.
+    if not isinstance(target, str):
+        raise ValueError("Dated replay requires an ISO requested_for date")
+    day = date.fromisoformat(target)
+    today = today or datetime.now(TAIPEI).date()
+    if day.isoformat() != target or day >= today or (today - day).days > 14:
+        raise ValueError("Dated replay requires a completed date within the last 14 days")
+    return target
+
+
+def validate_replay_date(target, official_dates, persisted_market_date=None):
+    if target not in official_dates:
+        raise ValueError("Dated replay requires the exact official TWSE close: " + target)
+    if (persisted_market_date and persisted_market_date > target) or any(d > target for d in official_dates):
+        raise ValueError("A newer completed market date exists; refusing to regress the live dashboard")
+
+
 def update_history(config):
+    target = replay_market_date()
     history = read_json(HISTORY_PATH, {"benchmark": {}, "stocks": {}})
     benchmark = history.get("benchmark") or {}
     benchmark_symbol = benchmark.get("symbol") or "^TWII"
@@ -468,6 +508,10 @@ def update_history(config):
     official_bench_rows = fetch_twse_benchmark_rows()
     if not bench_rows and not official_bench_rows:
         raise RuntimeError("Neither Yahoo nor TWSE returned benchmark rows; refusing cached-only publication")
+    if target:
+        validate_replay_date(target, {r["date"] for r in official_bench_rows}, history.get("market_date"))
+        merged_bench = [r for r in merged_bench if r["date"] <= target]
+        print("Dated replay of completed official close:", target)
     benchmark_source = "yahoo-fallback"
     if official_bench_rows:
         existing_by_date = {r["date"]: r for r in merged_bench}
@@ -504,6 +548,9 @@ def update_history(config):
         # Preserve a bad current row for explicit reconciliation, but do not
         # overwrite valid historical observations with incomplete backfill.
         rows = merge_stock_rows(ticker, old_rows, recent, latest_market_date)
+
+        if target:
+            rows = [r for r in rows if r["date"] <= target]
 
         # Only explicitly dated snapshots can reconcile the benchmark date.
         # Missing or malformed source dates never inherit today's date.
