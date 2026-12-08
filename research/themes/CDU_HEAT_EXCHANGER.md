@@ -412,3 +412,31 @@ CDU_HEAT_EXCHANGER-gap-01仍部分完成；本批先核高力具名型號，奇�
 - **狀態**：gap-04維持in_progress；8996-growth-monitor維持waiting_event；兩者next_check 2026-11-16（Q3法定期限11/14為週六）。
 
 來源：[MOPS高力五發行資料](https://mopsov.twse.com.tw/mops/web/t120sg01?TYPEK=&bond_id=89965&bond_kind=5&bond_subn=%24M00000001&bond_yrn=5&come=2&encodeURIComponent=1&firstin=ture&issuer_stock_code=8996&monyr_reg=202610&pg=&step=0&tg=)、[櫃買OpenAPI bond_ISSBD5_data](https://www.tpex.org.tw/openapi/v1/bond_ISSBD5_data)、[TWSE OpenAPI t187ap03_L](https://openapi.twse.com.tw/v1/opendata/t187ap03_L)；證據檔：本機工作包（未入repo）:CDU_HEAT_EXCHANGER/b3/evidence/H2-8996-cb-fetch.md
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+高力、奇鋐與雙鴻共享資料中心散熱需求，但高力熱能／燃料電池和CDU零組件分母不同。公司財務改善已核，CDU獨立收入、毛利與架構滲透率仍未知。
+
+### Fundamental confirmation / All-company coverage
+- 8996 高力：2026-11營收17.66億元、月增+16.49%、年增+158.93%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683408)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/8996/earnings-calls)（日期未核足）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026Q3", "revenue_million_twd": 3742.709, "gross_profit_million_twd": 1058.572, "gross_margin_pct": 28.28, "operating_profit_million_twd": 664.28, "net_income_parent_million_twd": 530.117, "basic_eps_twd": 5.7, "source": "https://mopsov.twse.com.tw/nas/STR/899620261113M001.pdf", "as_of": "2026-11-13", "scope": "公司合併，含熱交換器及熱能／燃料電池；非AI液冷專屬"}
+- 3017 奇鋐：2026-11營收241.31億元、月增+9.17%、年增+38.82%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683182)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5612/9869791)（2026-11-10）。公司數字不等於題材收入。
+- 3324 雙鴻：2026-11營收41.86億元、月增+24.15%、年增+71.31%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681091)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=804d82a4-712d-4107-a872-8d9b57d098cd)（2026-11-12）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683408)
+- [2026-12-07](https://news.cnyes.com/news/print/6683182)
+- [2026-12-05](https://news.cnyes.com/news/print/6681091)
+- [2026-11-10](https://money.udn.com/money/story/5612/9869791)
+- [2026-11-12](https://moneydj.com/kmdj/news/newsviewer.aspx?a=804d82a4-712d-4107-a872-8d9b57d098cd)
+- [2026-11-13](https://mopsov.twse.com.tw/nas/STR/899620261113M001.pdf)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

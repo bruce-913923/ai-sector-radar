@@ -427,3 +427,40 @@ Ex11／Ex17均列Diluted EPS，損益表列Reported EPS(TW GAAP)，但年度Dilu
 次要context沿用既有CoWoS歷史量產與310mm panel未來計畫，不重收成新收入。Samsung IDM與美光／SK hynix stack交付只作外部角色對照，不轉歸三家台廠。須後續官方或客戶原件列公司／產品／期間／單位、外包／內部交易認列範圍及可比收入／交付量，才可評估RC。研究重查建議10/19（非公司公告日）；原status／next_check／舊result／EPS保留。不新增9月營收、未公告Q3或3013。
 
 歷史增量：history/theme-research/2026-10-12-HBM_EXTENSION-hbm-round2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+台積電、日月光及京元電子的合併成長不能直接歸為HBM base die、封裝或測試；缺少直接HBM訂單與分項毛利時仍為部分確認。
+
+### Fundamental confirmation / All-company coverage
+- 2330 台積電：2026-10營收5868.90億元、月增+14.65%、年增+59.70%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655580)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6656875)（2026-11-10）。公司數字不等於題材收入。
+- 3711 日月光投控：2026-10營收886.15億元、月增+0.55%、年增+47.12%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656350)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6640534)（2026-10-29）。公司數字不等於題材收入。
+- 2449 京元電子：2026-11營收44.70億元、月增+0.98%、年增+35.76%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683178)。季度稽核：cutoff_verification_incomplete；[日期來源](https://finance.biggo.com.tw/news/TW_2449.TW_2026-12-02)（2026-12-02）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6655580)
+- [2026-11-10](https://news.cnyes.com/news/print/6656350)
+- [2026-12-07](https://news.cnyes.com/news/print/6683178)
+- [2026-11-10](https://news.cnyes.com/news/print/6656875)
+- [2026-10-29](https://news.cnyes.com/news/print/6640534)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
+
+
+### 12/8 追加季度原件與到期待辦驗收
+
+實查 2026-12-08T11:04:35+08:00，截止仍為12/7。
+
+台積電公司合併季度結果不能換算本題材專屬收入或產能。
+
+- {"period": "2026Q3", "as_of": "2026-10-15", "source": "https://pr.tsmc.com/english/news/3346", "revenue_million_twd": 1494240, "revenue_million_usd": 46720, "gross_margin_pct": 66.4, "operating_margin_pct": 58.7, "diluted_eps_twd": 29.43, "wafer_revenue_mix_pct": {"N2": 8, "N3": 33, "N5": 28, "N7": 10}, "note": "官方頁面Issued on與正文均10/15；機器metadata誤為1970不採。Q3美元收入467.2億高於7/16指引446–458億，毛利66.4%在65–67%內；Q4收入523–543億、毛利65–67%為指引，非實績。", "checked_at": "2026-12-08T11:04:35+08:00"}
+
+台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。

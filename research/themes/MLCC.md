@@ -399,3 +399,30 @@ B/B的1.8不是收入成長率，未核統計期間、客戶訂單取消及公�
 本批沒有新增9月營收、未公布Q3、EPS revision或估值情境。保留其他寫手的latest_evidence、history、result、notebook、status、next_check與數值。
 
 歷史增量：history/theme-research/2026-10-12-MLCC-mlcc-round2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+國巨、華新科與勤凱的收入改善持續，股數／面額及被動元件、漿料分類不能混同。勤凱Q3 EPS3.44元、銅漿10月27噸是個別公司證據，不能替全族群AI MLCC收入歸因。
+
+### Fundamental confirmation / All-company coverage
+- 2327 國巨：2026-10營收175.97億元、月增+3.10%、年增+55.00%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655933)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6640878)（2026-10-29）。公司數字不等於題材收入。
+- 2492 華新科：2026-10營收44.70億元、月增-8.56%、年增+57.11%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653563)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6648792)（2026-11-05）。公司數字不等於題材收入。
+- 4760 勤凱：2026-11營收3.15億元、月增+1.67%、年增+62.14%；日期佐證2026-12-02。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6678561)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=eacc0aee-f1b8-473d-bb6b-2209431a78e1)（2026-11-11）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6655933)
+- [2026-11-09](https://news.cnyes.com/news/print/6653563)
+- [2026-12-02](https://news.cnyes.com/news/print/6678561)
+- [2026-10-29](https://news.cnyes.com/news/print/6640878)
+- [2026-11-05](https://news.cnyes.com/news/print/6648792)
+- [2026-11-11](https://moneydj.com/kmdj/news/newsviewer.aspx?a=eacc0aee-f1b8-473d-bb6b-2209431a78e1)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

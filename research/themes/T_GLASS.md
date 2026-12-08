@@ -337,3 +337,36 @@ UBS頁16 NCI明註「39% of NYPCB」。743,091百萬元列值、扣290,028百萬
 2026-10-12 T_GLASS續查：群益8/5與10/6以同一793.08億元股本口徑建立南亞2026F/2027F EPS上修對照，增幅為derived；建榮查無具名年度模型，德宏歷史模型受現增分母未定限制。南亞1/18投產聲明與日東紡9/30官方統合報告支持合作機制持續，但未提供織造量、20%達成率或NER實際供貨，仍保留partial/unknown。
 
 歷史增量：history/theme-research/2026-10-12-T_GLASS-tglass-rest-r2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+五家合併收入均有增量，不等於低Dk、低CTE與石英布同一路線皆已量產；原紗、織造、處理設備、認證、業外及股數差異持續保留。市場參與廣度歸零，研究主線退出不代表商業論點失效。
+
+### Fundamental confirmation / All-company coverage
+- 1815 富喬：2026-10營收10.49億元、月增+11.75%、年增+85.61%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653275)。季度稽核：dated_corroboration_partial；[日期來源](https://stockfeel.com.tw/%E5%AF%8C%E5%96%AC-1815-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83)（2026-11-30）。公司數字不等於題材收入。
+- 1802 台玻：2026-10營收55.66億元、月增+12.04%、年增+56.48%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655811)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6644089)（2026-11-02）。公司數字不等於題材收入。
+- 5340 建榮：2026-10營收3.12億元、月增+8.81%、年增+53.84%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655024)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=af1530c8-b456-433b-b784-b46ebe8a043b)（2026-11-10）。公司數字不等於題材收入。
+- 5475 德宏：2026-10營收3.87億元、月增+19.59%、年增+388.08%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656908)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6661510)（2026-11-13）。公司數字不等於題材收入。
+- 1303 南亞：2026-10營收349.42億元、月增+1.50%、年增+64.59%；日期佐證2026-11-30。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6675668)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9809544?from=edn_newest_index)（2026-10-12）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-09](https://news.cnyes.com/news/print/6653275)
+- [2026-11-10](https://news.cnyes.com/news/print/6655811)
+- [2026-11-10](https://news.cnyes.com/news/print/6655024)
+- [2026-11-10](https://news.cnyes.com/news/print/6656908)
+- [2026-11-30](https://news.cnyes.com/news/print/6675668)
+- [2026-11-30](https://stockfeel.com.tw/%E5%AF%8C%E5%96%AC-1815-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83)
+- [2026-11-02](https://news.cnyes.com/news/print/6644089)
+- [2026-11-10](https://moneydj.com/kmdj/news/newsviewer.aspx?a=af1530c8-b456-433b-b784-b46ebe8a043b)
+- [2026-11-13](https://news.cnyes.com/news/print/6661510)
+- [2026-10-12](https://money.udn.com/money/story/5710/9809544?from=edn_newest_index)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

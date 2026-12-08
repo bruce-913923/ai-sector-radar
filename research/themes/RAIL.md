@@ -197,3 +197,24 @@ future_eps逐年保留company/ticker/year/current/previous/change_pct/source/dat
 - **RAIL-outlook-monitor-01**：只附加查核紀錄；應收轉現金仍待Q3財報，next_check對齊2026-11-16（法定期限11/14逢週六）。
 - 本批不使用9月營收與未公告之Q3財報。下次：2026-10-30查Q3董事會日期與法說邀請。
 - RC附加更嚴格澄清：媒體或券商「已投產」不算驗收，須公司口徑之實際日期與至少一項有效產出。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+川湖11月收入仍高，但合併獲利不能直接拆成AI導軌ASP與套數；美國及台灣各廠擴建、應收收現與機櫃結構改變是獨立驗收節點。
+
+### Fundamental confirmation / All-company coverage
+- 2059 川湖：2026-11營收45.56億元、月增-0.11%、年增+174.58%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683067)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=379e1cb5-54e3-4563-8b8d-7c862d453d91&c=MB070100)（2026-11-13）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683067)
+- [2026-11-13](https://moneydj.com/kmdj/news/newsviewer.aspx?a=379e1cb5-54e3-4563-8b8d-7c862d453d91&c=MB070100)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

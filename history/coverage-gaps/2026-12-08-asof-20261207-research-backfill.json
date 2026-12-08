@@ -1,0 +1,1003 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-07",
+  "market": "TW",
+  "purpose": "Find materially active or strategically important companies that are missing from registry/companies.json but should be linked to existing tracked themes or proposed for taxonomy review.",
+  "scan_scope": {
+    "sources": [
+      "TWSE/TPEx large-cap and high-traded-value names",
+      "recent market-active / high-momentum names",
+      "important companies repeatedly appearing in tracked-theme industry evidence"
+    ],
+    "candidate_rule": "A missing company becomes a coverage-gap candidate when market relevance is meaningful and there is plausible linkage to a tracked theme. Price action alone is insufficient for auto-add.",
+    "resolution_rule": "Add to registry only after verifying a material business/theme link. Otherwise keep open or dismiss with a reason."
+  },
+  "open_gaps": [
+    {
+      "ticker": "6643",
+      "name": "M31",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_ASIC",
+          "role": "High-speed Interface IP / Custom Silicon Enablement Candidate"
+        }
+      ],
+      "reason": "官方Q2新聞稿確認ASPEED合作與高速介面IP布局，Q2先進製程占授權收入67.4%、權利金占總營收17.8%，H1先進製程權利金近4倍且占權利金逾30%。上述分母不同，仍不能推成AI客製化ASIC純收入占比；不將BMC合作與CSP ASIC量產混同，維持open。 9/23與Ambiq具名合作偏向邊緣AI低功耗基礎IP，不能拿來完成雲端AI_ASIC純收入歸因。 12/8補核11/6原始Q&A：2027–2028權利金變現以客戶量產為條件，前三季EPS仍負；Q8稱AI參與廣泛而未量化AI純收入，Q9明確區分IP授權與ASIC開發。維持open。",
+      "evidence": [
+        {
+          "date": "2026-09-01",
+          "source": "MoneyDJ",
+          "url": "https://m.moneydj.com/f1a.aspx?a=dc359613-4d89-4a55-a997-cf10c700c3c1&c=MB06"
+        },
+        {
+          "date": "2026-09-24",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6674deab-360d-45ea-8e5a-80eb491c6df4"
+        },
+        {
+          "date": "2026-08-18",
+          "accessed_at": "2026-10-05",
+          "source": "M31官方Q2新聞稿",
+          "url": "https://www.m31tech.com/m31-reports-nearly-fourfold-growth-in-advanced-node-royalties-as-long-term-investments-begin-to-bear-fruit/",
+          "note": "官網發布日期8/18；數字期間為2026Q2及H1，不將頁面today當會議日期。"
+        },
+        {
+          "date": "2026-09-23",
+          "accessed_at": "2026-10-06",
+          "source": "M31公司發布新聞稿",
+          "url": "https://www.prnewswire.com/news-releases/m31-and-ambiq-collaborate-on-tsmc-n12e-foundation-ip-to-address-demanding-soc-power-and-area-targets-302888508.html",
+          "note": "與Ambiq合作TSMC N12e低漏電基礎IP，完整memory compiler仍開發中；有具名平台合作但沒有量產權利金或AI ASIC收入比例。"
+        },
+        {
+          "date": "2026-09-24",
+          "accessed_at": "2026-10-16",
+          "source": "M31官網Ambiq合作新聞稿",
+          "url": "https://www.m31tech.com/zh-hant/m31-and-ambiq-collaborate-on-tsmc-n12e-foundation-ip-to-address-demanding-soc-power-and-area-targets/",
+          "note": "官網發布日9/24，與既有PRNewswire9/23分別保存。仍為邊緣AI基礎IP合作，完整compiler尚開發，未揭露雲端AI_ASIC產品收入。"
+        },
+        {
+          "date": "2026-11-06",
+          "accessed_at": "2026-12-08T11:04:34+08:00",
+          "source": "M31官方法說Q&A",
+          "url": "https://m31tech.com/wp-content/uploads/2026/11/En_M31-3Q26-Earnings-Call-QA.pdf"
+        }
+      ],
+      "status": "open",
+      "first_seen": "2026-10-02",
+      "last_checked_at": "2026-10-16",
+      "next_action": "補Ambiq平台量產／授權與權利金證據，評估EDGE_AI連結；AI_ASIC原候選維持開放，不直接入庫。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "6438",
+      "name": "迅得",
+      "candidate_theme_links": [
+        {
+          "theme_id": "ABF",
+          "role": "載板自動化設備候選"
+        }
+      ],
+      "reason": "PACKAGING_EQUIP已依10/14官方法說的FY2025先進封裝業務占比25%獨立完成入庫。ABF連結仍待查：同頁IC Substrate13%未拆ABF／BT，既有2026H1載板／PCB合併科目亦不能當純ABF收入。原H1財報證據保留；分類、期間不同，不互相換算。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。",
+      "evidence": [
+        {
+          "date": null,
+          "accessed_at": "2026-10-05",
+          "source": "迅得官方產品／公司介紹",
+          "url": "https://www.saa-symtek.com/zh_tw/"
+        },
+        {
+          "date": "2026-10-02",
+          "source": "MoneyDJ報導",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=008b441a-0669-4a3f-8138-e55982e77b60"
+        },
+        {
+          "date": "2026-08-12",
+          "accessed_at": "2026-10-05",
+          "source": "迅得官方2026H1合併核閱財報",
+          "url": "https://www.saa-symtek.com/zh_tw/INVESTOR/download/SAA%EF%BC%8D115Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1(final).pdf",
+          "note": "PDF第5、8、36頁；第8與36頁原表視覺核對，財報董事會8/12通過。"
+        },
+        {
+          "date": "2026-10-14",
+          "accessed_at": "2026-10-16",
+          "source": "迅得官方 QIC Investor Meeting 英文簡報（公開資訊觀測站）",
+          "url": "https://mopsov.twse.com.tw/nas/STR/643820261013E001.pdf",
+          "note": "PDF第12頁直接文字及圖表明列FY2025先進封裝業務占比25%，FY2024為10%；第5頁核實AMHS與智慧倉儲角色。已目視第1、5、12、15頁。封面日期10/14；檔名含10/13，不把檔名日當已核發布日。"
+        }
+      ],
+      "status": "open",
+      "first_seen": "2026-10-05",
+      "next_action": "取得ABF／BT分別的設備收入、訂單或客戶驗收及持續性證據，再評估ABF連結；PACKAGING_EQUIP已獨立解決。",
+      "financial_evidence": {
+        "period": "2026H1",
+        "as_of": "2026-08-12",
+        "source": "https://www.saa-symtek.com/zh_tw/INVESTOR/download/SAA%EF%BC%8D115Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1(final).pdf",
+        "unit": "million_TWD",
+        "revenue": 3568.453,
+        "operating_profit": 401.018,
+        "group_net_profit": 303.92,
+        "parent_net_profit": 311.265,
+        "basic_eps_twd": 3.79,
+        "diluted_eps_twd": 3.78,
+        "operating_cash_flow": 31.615,
+        "prior_year_operating_cash_flow": 6.218,
+        "ppe_cash_payment": 116.93,
+        "operating_cash_flow_to_group_net_profit_pct": 10.4,
+        "product_revenue": {
+          "substrate_and_pcb_automation": 2164.309,
+          "packaging_testing_and_lcd_automation": 5.7,
+          "wafer_semiconductor_automation": 1398.444
+        },
+        "scope_note": "產品分類與地區部門分類不同；不可把晶圓收入當先進封裝或整體載板收入當純ABF。"
+      },
+      "last_checked_at": "2026-10-16",
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "3055",
+      "name": "蔚華科",
+      "candidate_theme_links": [
+        {
+          "theme_id": "PACKAGING_EQUIP",
+          "role": "玻璃核心／TGV檢測設備候選"
+        }
+      ],
+      "status": "open",
+      "first_seen": "2026-10-07",
+      "last_checked_at": "2026-10-16",
+      "reason": "10/8官方營收公告已將SP7000G進度推進至多家客戶送樣與製程評估；SP8000G正洽談商務條件，仍未提供這兩款的正式訂單、驗收或產品收入。SP8000S另有2026Q2首套TSV設備交付，但不能移用為Glass Core／TGV商業化證據，整體主題曝險規模與持續性仍待核。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。",
+      "evidence": [
+        {
+          "date": "2026-09-08",
+          "source": "蔚華官方產品發布",
+          "url": "https://www.spirox.com.tw/news-detail/699/"
+        },
+        {
+          "date": null,
+          "accessed_at": "2026-10-07",
+          "source": "蔚華官方SP7000G產品規格",
+          "url": "https://www.spirox.com.tw/products-detail/sp7000g/"
+        },
+        {
+          "date": "2026-10-05",
+          "source": "新光證券產業分析",
+          "url": "https://www.skis.com.tw/Report/industry/20261005.html"
+        },
+        {
+          "date": "2026-10-08",
+          "accessed_at": "2026-10-16",
+          "source": "蔚華官方2026年九月營收報告",
+          "url": "https://www.spirox.com.tw/tw/news-detail/revenue-202609/",
+          "note": "分開紀錄SP7000G送樣、SP8000G商務洽談、SP8000S第二季首套交付及TSV interposer驗證；交付確切日未知，產品收入未拆。"
+        },
+        {
+          "date": "2026-08-10",
+          "accessed_at": "2026-10-16",
+          "source": "蔚華官方2026年七月營收報告（交付／驗收階段交叉查核）",
+          "url": "https://www.spirox.com.tw/tw/news-detail/revenue-202607/",
+          "note": "當時SP8000S已交付並進入客戶驗收程序；當時TGV設備對營收尚無明顯貢獻。不能把交付等同驗收完成；10/8新增進度另列，不把8/10狀態冒充10月最新狀態。"
+        }
+      ],
+      "next_action": "分機型核對SP7000G／SP8000G正式訂單、驗收及收入；另補SP8000S驗收完成與產品收入，並核後續採購是否成為正式訂單。8/10僅進入驗收、10/8未明示完成。TSV interposer驗證不能當玻璃interposer或FOPLP／CoPoS導入。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "2377",
+      "name": "微星",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server System candidate"
+        }
+      ],
+      "reason": "11/11官方發布液冷GPU、DC-MHS與ORv3伺服器，SP7進Q4出貨、SP8規劃2027H1；有產品連結，但AI伺服器收入、訂單與獲利重要性未量化，不自動入庫。",
+      "evidence": [
+        {
+          "date": "2026-11-11",
+          "source": "MSI official",
+          "url": "https://www.msi.com/news/detail/MSI-Advances-Next-Generation-Data-Center-Infrastructure-with-AMD-EPYC--9006-Series-Server-CPUs-150155"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "2360",
+      "name": "致茂",
+      "candidate_theme_links": [],
+      "reason": "12/7成交值前40及11月營收公告有注意度；ATE、CPO／電源測試與Handler／Test Socket路線不同，既有研究coverage有此ticker但registry無連結，需先核商業範圍與taxonomy，不硬套HANDLER。",
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "source": "TWSE daily market",
+          "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json"
+        },
+        {
+          "date": "2026-12-07",
+          "source": "company revenue reprint",
+          "url": "https://news.cnyes.com/news/print/6683083"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "5274",
+      "name": "信驊",
+      "candidate_theme_links": [],
+      "reason": "TPEx成交值前40遺漏。12/1公司說法轉述確認AST2700、Bridge／PRoT／I/O與日月光封裝長約及矽格測試產線；BMC機櫃管理與CSP運算ASIC不同，先審查新子路線及收入分母，不硬接AI_ASIC。",
+      "evidence": [
+        {
+          "date": "2026-12-01",
+          "source": "dated company statements via Cnyes",
+          "url": "https://news.cnyes.com/news/print/6676939"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "5289",
+      "name": "宜鼎",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_STORAGE",
+          "role": "Enterprise / Industrial AI Storage candidate"
+        },
+        {
+          "theme_id": "EDGE_AI",
+          "role": "Edge AI module candidate"
+        }
+      ],
+      "reason": "TPEx成交值前40遺漏。官方11/12–13海外簡報確認記憶體、儲存與Edge AI策略；不同於一般consumer模組，仍須核企業SSD／Edge收入及客戶驗收。PDF會議日期不作精確上線日期，保留候選。",
+      "evidence": [
+        {
+          "date": null,
+          "document_date_range": [
+            "2026-11-12",
+            "2026-11-13"
+          ],
+          "source": "Innodisk official investor presentation",
+          "url": "https://innodisk.com/upload/file/Innodisk_Investor_Conference_1112_1113_CHT.pdf"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "3693",
+      "name": "營邦",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "GPU Server System candidate"
+        },
+        {
+          "theme_id": "AI_STORAGE",
+          "role": "AI cluster storage system candidate"
+        }
+      ],
+      "reason": "TPEx成交值前40遺漏。11/18官方頁（內文新聞稿11/17）列GPU server、DPU-ready JBOF及AI儲存，與MangoBoost等具名展示；沒有付費量產、訂單或主題收入占比，不以展出入庫。",
+      "evidence": [
+        {
+          "date": "2026-11-18",
+          "press_release_date": "2026-11-17",
+          "source": "AIC official",
+          "url": "https://www.aicipc.com/resources-detail/530/"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    }
+  ],
+  "resolved_gaps": [
+    {
+      "ticker": "2454",
+      "name": "聯發科",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_ASIC",
+          "role": "Cloud AI Custom Silicon"
+        },
+        {
+          "theme_id": "EDGE_AI",
+          "role": "Edge AI SoC Platform"
+        }
+      ],
+      "reason": "Material exposure to AI data-center custom ASIC/XPU and edge AI platforms was absent from the initial seed-based registry.",
+      "evidence": [
+        {
+          "date": "2026-06-24",
+          "source": "MediaTek",
+          "url": "https://www.mediatek.com/tek-talk-blogs/from-silicon-to-scale-inside-mediateks-ai-data-center-solution"
+        },
+        {
+          "date": "2026-06-02",
+          "source": "MediaTek",
+          "url": "https://www.mediatek.com/press-room/mediatek-to-empower-the-agentic-ai-era-with-edge-to-cloud-tech-at-computex-2026"
+        }
+      ],
+      "resolved_at": "2026-09-29"
+    },
+    {
+      "ticker": "2356",
+      "name": "英業達",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server ODM"
+        }
+      ],
+      "reason": "AI伺服器訂單需求強勁，並持續擴充泰國AI伺服器產能；業務連結已具規模與持續性。",
+      "evidence": [
+        {
+          "date": "2026-09-08",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609080278.aspx"
+        },
+        {
+          "date": "2026-09-22",
+          "source": "Economic Daily",
+          "url": "https://money.udn.com/money/story/5612/9771363"
+        }
+      ],
+      "resolved_at": "2026-09-30"
+    },
+    {
+      "ticker": "2324",
+      "name": "仁寶",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server / NeoCloud ODM"
+        }
+      ],
+      "reason": "AI伺服器已成為非PC成長來源，並與Exascale合作建置GPU/液冷驗證平台，顯示已實質切入AI基礎設施。",
+      "evidence": [
+        {
+          "date": "2026-09-08",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609080278.aspx"
+        },
+        {
+          "date": "2026-09-14",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609140204.aspx"
+        }
+      ],
+      "resolved_at": "2026-09-30"
+    },
+    {
+      "ticker": "2357",
+      "name": "華碩",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server System"
+        }
+      ],
+      "reason": "AI伺服器出貨已明顯拉動營收，且公司將全年伺服器成長目標上修至至少150%，屬實質系統商曝險。",
+      "evidence": [
+        {
+          "date": "2026-09-09",
+          "source": "Liberty Times",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5568337"
+        },
+        {
+          "date": "2026-08-12",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202608120302.aspx"
+        }
+      ],
+      "resolved_at": "2026-09-30"
+    },
+    {
+      "ticker": "2376",
+      "name": "技嘉",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server / Rack System"
+        }
+      ],
+      "reason": "旗下技鋼長期提供AI伺服器、液冷與資料中心整合，並以自有算力中心驗證rack-scale AI infrastructure，商業連結具持續性。",
+      "evidence": [
+        {
+          "date": "2026-09-22",
+          "source": "GIGABYTE",
+          "url": "https://www.gigabyte.com/tw/press/news/2453"
+        },
+        {
+          "date": "2026-09-22",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609220099.aspx"
+        }
+      ],
+      "resolved_at": "2026-09-30"
+    },
+    {
+      "ticker": "1303",
+      "name": "南亞",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "CCL",
+          "role": "CCL / Electronic Materials Supplier"
+        },
+        {
+          "theme_id": "T_GLASS",
+          "role": "Glass Fiber Yarn / Cloth Supplier"
+        }
+      ],
+      "reason": "高階電子材料、銅箔基板與玻纖布需求受 AI/HPC 材料升級帶動，與 CCL / T-Glass 既有題材具直接商業連結。",
+      "evidence": [
+        {
+          "date": "2026-09-08",
+          "source": "南亞月營收公告/Goodinfo彙整",
+          "url": "https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F09%2F08+13%3A30%3A10&STOCK_ID=1303&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B82026%E5%B9%B48%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%A5%AD%E9%A1%8D"
+        },
+        {
+          "date": "2026-09-30",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bd7348bc-d3b3-4e71-855f-5a2bd8b0ec6b"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "3706",
+      "name": "神達",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server System / ODM"
+        }
+      ],
+      "reason": "AI server 與資料中心系統出貨已形成實質營收來源，屬既有 AI_ODM 供應鏈。",
+      "evidence": [
+        {
+          "date": "2026-09-29",
+          "source": "MiTAC",
+          "url": "https://mitac.com/zh-TW/news_room/detail/DCWA_2026"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "1504",
+      "name": "東元",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "GRID_POWER_EQUIPMENT",
+          "role": "AIDC Power / Electrical Infrastructure"
+        }
+      ],
+      "reason": "AIDC 電力、機電與資料中心基礎設施業務具實質案場與整合能力，與重電/電網設備題材直接相連。",
+      "evidence": [
+        {
+          "date": "2026-09-29",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609290211.aspx"
+        },
+        {
+          "date": "2026-09-08",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609080061.aspx"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "2371",
+      "name": "大同",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "GRID_POWER_EQUIPMENT",
+          "role": "Power Infrastructure / AIDC Integration"
+        }
+      ],
+      "reason": "重電、變壓器與資料中心電力整合業務具實質曝光，屬既有電網設備題材。",
+      "evidence": [
+        {
+          "date": "2026-09-30",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=69d98b9d-af2e-47fa-af26-689c16c71474"
+        },
+        {
+          "date": "2026-09-15",
+          "source": "Economic Daily",
+          "url": "https://money.udn.com/money/story/5612/9754448"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "2385",
+      "name": "群光",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PHYSICAL_AI",
+          "role": "AI Vision / Perception"
+        }
+      ],
+      "reason": "公司已布局機器人/智慧視覺感知相關模組，與 Physical AI 的 perception 層具實質產品連結。",
+      "evidence": [
+        {
+          "date": "2026-09-07",
+          "source": "CNA/Yahoo",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%A4%E5%85%89%E5%B8%83%E5%B1%80ai%E5%BD%B1%E5%83%8F%E5%B8%82%E5%A0%B4-%E6%89%93%E9%80%B2%E7%BE%8E%E5%9C%8B%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%96%B0%E5%89%B5%E4%BE%9B%E6%87%89%E9%8F%88-073421860.html"
+        },
+        {
+          "date": "2026-09-08",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4c696334-f4ea-48dc-acef-42d8f681bf4a"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "6412",
+      "name": "群電",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PSU",
+          "role": "AI Server PSU"
+        },
+        {
+          "theme_id": "LEO_SATELLITE",
+          "role": "Satellite Power"
+        }
+      ],
+      "reason": "AI server PSU 與衛星終端/通訊電源均有實質產品與需求連結。",
+      "evidence": [
+        {
+          "date": "2026-09-04",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609040145.aspx"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "3491",
+      "name": "昇達科",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "LEO_SATELLITE",
+          "role": "RF / Microwave / Waveguide Components"
+        }
+      ],
+      "reason": "低軌衛星高頻 RF、微波與波導元件已成主要成長來源之一。",
+      "evidence": [
+        {
+          "date": "2026-09-23",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=2075887e-1ce1-4448-97fd-0c93b3a19dff"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "4904",
+      "name": "遠傳",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "LEO_SATELLITE",
+          "role": "Satellite Service / Ground Network"
+        }
+      ],
+      "reason": "與 Amazon Leo 等合作推進台灣低軌衛星服務與地面網路，屬商用服務層曝險。",
+      "evidence": [
+        {
+          "date": "2026-09-23",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609230146.aspx"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "2412",
+      "name": "中華電",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "LEO_SATELLITE",
+          "role": "Multi-Orbit Satellite Service"
+        }
+      ],
+      "reason": "持續整合多軌衛星與地面網路，屬衛星服務與韌性通訊層。",
+      "evidence": [
+        {
+          "date": "2026-09-23",
+          "source": "CHT",
+          "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/0923-1510"
+        }
+      ],
+      "resolved_at": "2026-10-01"
+    },
+    {
+      "ticker": "2312",
+      "name": "金寶",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PSU",
+          "role": "AI Server Power Manufacturing"
+        },
+        {
+          "theme_id": "LEO_SATELLITE",
+          "role": "Satellite / Multi-orbit Electronics Manufacturing"
+        }
+      ],
+      "reason": "9月法說已明確揭露AI伺服器單體/抽屜式電源第四季試產、傳統/企業級電源第四季量產，並重啟衛星新案、由低軌延伸多軌架構，已由早期概念跨入可驗證產品與專案階段。",
+      "evidence": [
+        {
+          "date": "2026-09-15",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609150187.aspx"
+        },
+        {
+          "date": "2026-09-16",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=3a0e75a9-bc4d-48ea-8cd2-40ad38f6c9ee"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "6282",
+      "name": "康舒",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PSU",
+          "role": "AI Data Center Power / Power Shelf"
+        },
+        {
+          "theme_id": "HVDC_800V",
+          "role": "1MW / 800V HVDC Power System"
+        }
+      ],
+      "reason": "AI資料中心電源已形成實質營收與量產進度：AI營收占比接近三成、30/33kW產品量產、100kW Power Shelf進NPI，並具1MW 800V HVDC平台。",
+      "evidence": [
+        {
+          "date": "2026-09-30",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=76962241-d2a9-45a6-9091-febfff39f076"
+        },
+        {
+          "date": "2026-09-16",
+          "source": "TechNews",
+          "url": "https://technews.tw/2026/09/16/acbels-ai-revenue-share-30-100kw-power-shelf-validation/"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "4958",
+      "name": "臻鼎-KY",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "AI_PCB",
+          "role": "AI Server / High-layer PCB"
+        }
+      ],
+      "reason": "最高34層AI Server高階板、M8級材料與GPU/ASIC客戶已形成明確產品/客戶鏈，AI伺服器板與高階PCB具實質成長與擴產。",
+      "evidence": [
+        {
+          "date": "2026-09-29",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8469ede2-3eb1-4940-9760-01f558f635ad"
+        },
+        {
+          "date": "2026-09-02",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609020129.aspx"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "6196",
+      "name": "帆宣",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "FAB_ENGINEERING",
+          "role": "Fab System Integration / Engineering"
+        },
+        {
+          "theme_id": "PACKAGING_EQUIP",
+          "role": "Advanced Packaging Equipment / Integration"
+        }
+      ],
+      "reason": "在手訂單1,351億元、能見度至少至2028，客戶涵蓋晶圓、記憶體與先進封裝擴產；本身兼具廠務系統整合與高科技設備/材料供應。",
+      "evidence": [
+        {
+          "date": "2026-09-03",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202609030133.aspx"
+        },
+        {
+          "date": "2026-09-18",
+          "source": "Economic Daily",
+          "url": "https://money.udn.com/money/story/5607/9763808"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "6944",
+      "name": "兆聯實業",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "FAB_ENGINEERING",
+          "role": "Ultra-pure Water / Wastewater Engineering"
+        }
+      ],
+      "reason": "高科技廠水資源系統統包為核心業務，Q2在手訂單277.3億元、後續推估更高，訂單能見度已到2028。",
+      "evidence": [
+        {
+          "date": "2026-09-18",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=9f1e6f89-7177-430b-aa3c-15e41d93f4c0"
+        },
+        {
+          "date": "2026-09-08",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=1921bc21-92f0-4e7c-a1c1-56aa0ff24778"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "6826",
+      "name": "和淞",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "FAB_ENGINEERING",
+          "role": "High-tech Fab Engineering"
+        }
+      ],
+      "reason": "核心業務即高科技廠房廠務供應系統工程；近期營收年增主要由廠務系統工程收入增加，且既有未履約工程規模足以支撐持續性。",
+      "evidence": [
+        {
+          "date": "2026-08-08",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=12a93caa-9406-47be-8851-5a279be21ce9"
+        },
+        {
+          "date": "2026-05-01",
+          "source": "CNA",
+          "url": "https://www.cna.com.tw/news/afe/202605010022.aspx"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "2049",
+      "name": "上銀",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PHYSICAL_AI",
+          "role": "Humanoid Actuation / Motion Components"
+        }
+      ],
+      "reason": "機器人營收占比已提升至約12%，人形機器人核心模組與行星滾柱螺桿具量產能力，並整合自製螺桿、減速機、馬達與驅動器。",
+      "evidence": [
+        {
+          "date": "2026-09-15",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f45522c4-4543-45f2-b17e-92737dab7364"
+        },
+        {
+          "date": "2026-09-29",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=703D87A6-CC42-442B-869E-9F6918B0B0E6"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "2464",
+      "name": "盟立",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PHYSICAL_AI",
+          "role": "Humanoid Robot / Joint Module / Automation"
+        },
+        {
+          "theme_id": "PACKAGING_EQUIP",
+          "role": "Advanced Packaging Automation / Material Handling"
+        }
+      ],
+      "reason": "人形機器人、機器狗與關節模組已規劃出貨；半導體產品涵蓋OHT、Stocker、300mm晶圓、ABF與FOPLP/Panel Handling，直接服務先進封裝自動化。",
+      "evidence": [
+        {
+          "date": "2026-09-02",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=16751722-d925-4899-8dda-6afe1b5e5dcf"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "4760",
+      "name": "勤凱",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "MLCC",
+          "role": "MLCC Conductive Paste Supplier"
+        }
+      ],
+      "reason": "AI伺服器帶動MLCC客戶銅膏拉貨，8月銅膏出貨跳增、產能利用率達120%並擴產，對既有MLCC Theme具明確上游材料敏感度。",
+      "evidence": [
+        {
+          "date": "2026-09-08",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=1a4c15c6-56b1-49df-bd34-aff37ed9a74e"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "3450",
+      "name": "聯鈞",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "OPTICAL_1P6T",
+          "role": "Laser Packaging / 800G-1.6T Supply Chain"
+        },
+        {
+          "theme_id": "CPO",
+          "role": "ELSFP External Laser Source Candidate"
+        }
+      ],
+      "reason": "高速光通訊產品由800G走向1.6T驗證；ELSFP外部雷射光源模組已進CPO/NPO design-in與工程試產，具可驗證的下一代光互連曝險。",
+      "evidence": [
+        {
+          "date": "2026-09-01",
+          "source": "Liberty Times",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5559811"
+        },
+        {
+          "date": "2026-08-19",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=16669a15-3654-4291-a950-2dc0e29cd933"
+        },
+        {
+          "date": "2026-08-18",
+          "source": "MoneyDJ",
+          "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=4abf8763-704c-4ab6-8ce4-396c3ead37fc"
+        }
+      ],
+      "resolved_at": "2026-10-02"
+    },
+    {
+      "ticker": "2301",
+      "name": "光寶科",
+      "resolution": "added_existing_company_theme_link",
+      "theme_links": [
+        {
+          "theme_id": "LEO_SATELLITE",
+          "role": "LEO Satellite Power"
+        }
+      ],
+      "reason": "兩季官方財報新聞稿反覆明確列低軌衛星電源為成長业务，既有公司已收錄PSU/HVDC卻缺LEO連結。新增產品/業務關聯；倍數成長仍是公司展望，未認定已實現收入或特定客戶。",
+      "evidence": [
+        {
+          "date": "2026-04-29",
+          "source": "LITEON official Q1 results",
+          "url": "https://www.liteon.com/en/news/press-center/content/quarterly-first-eps-2026"
+        },
+        {
+          "date": "2026-07-31",
+          "source": "LITEON official Q2 results",
+          "url": "https://www.liteon.com/zh-cn/news/press-center/content/quarterly-second-eps-2026"
+        }
+      ],
+      "resolved_at": "2026-10-03",
+      "config_sync": {
+        "required": false,
+        "reason": "config/sectors.json沒有LEO_SATELLITE運算sector；2301已在既有電源sector，無需新造sector或重複納入。"
+      }
+    },
+    {
+      "ticker": "6438",
+      "name": "迅得",
+      "resolution": "added_to_registry",
+      "theme_links": [
+        {
+          "theme_id": "PACKAGING_EQUIP",
+          "role": "Advanced Packaging Automation / Material Handling"
+        }
+      ],
+      "reason": "10/14官方法說直接拆出FY2025先進封裝業務占比25%（FY2024為10%），並揭示AMHS／智慧倉儲的先進封裝角色，已支持實質既存經濟曝險。本次僅解決PACKAGING_EQUIP連結；ABF設備曝險仍未拆分，另保留open gap。",
+      "evidence": [
+        {
+          "date": "2026-10-14",
+          "accessed_at": "2026-10-16",
+          "source": "迅得官方 QIC Investor Meeting 英文簡報（公開資訊觀測站）",
+          "url": "https://mopsov.twse.com.tw/nas/STR/643820261013E001.pdf",
+          "note": "PDF第12頁直接文字及圖表明列FY2025先進封裝業務占比25%，FY2024為10%；第5頁核實AMHS與智慧倉儲角色。已目視第1、5、12、15頁。封面日期10/14；檔名含10/13，不把檔名日當已核發布日。"
+        }
+      ],
+      "resolved_at": "2026-10-16"
+    }
+  ],
+  "dismissed": [],
+  "notes": "實查12/8、證據截止12/7。TWSE與TPEx各前40成交值已掃描，並對照105家registry；微星／致茂／信驊／宜鼎／營邦新增待核，資安保留discovery。沒有足夠產品收入或路線證據的新連結不入庫，registry/config無實質變動。",
+  "updated_at": "2026-12-08T11:04:34+08:00",
+  "previous_as_of": "2026-10-16",
+  "review_scope": {
+    "reviewed_at": "2026-12-08T11:04:34+08:00",
+    "reviewed_tickers": [
+      "6643",
+      "6438",
+      "3055",
+      "2377",
+      "2360",
+      "5274",
+      "5289",
+      "3693"
+    ],
+    "scope": "TWSE 1395證券行情、TPEx 898公司報價中各取前40成交值，逐一與105家registry比較；漏列清單保留not_researched，不是全市場研究完成或無遺漏保證",
+    "market_scan_ref": "research/backfills/2026-12-07/market-attention.json",
+    "new_registry_links": [],
+    "retained_open": [
+      {
+        "ticker": "6643",
+        "reason": "官方Q2新聞稿確認ASPEED合作與高速介面IP布局，Q2先進製程占授權收入67.4%、權利金占總營收17.8%，H1先進製程權利金近4倍且占權利金逾30%。上述分母不同，仍不能推成AI客製化ASIC純收入占比；不將BMC合作與CSP ASIC量產混同，維持open。 9/23與Ambiq具名合作偏向邊緣AI低功耗基礎IP，不能拿來完成雲端AI_ASIC純收入歸因。 12/8補核11/6原始Q&A：2027–2028權利金變現以客戶量產為條件，前三季EPS仍負；Q8稱AI參與廣泛而未量化AI純收入，Q9明確區分IP授權與ASIC開發。維持open。"
+      },
+      {
+        "ticker": "6438",
+        "reason": "PACKAGING_EQUIP已依10/14官方法說的FY2025先進封裝業務占比25%獨立完成入庫。ABF連結仍待查：同頁IC Substrate13%未拆ABF／BT，既有2026H1載板／PCB合併科目亦不能當純ABF收入。原H1財報證據保留；分類、期間不同，不互相換算。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。"
+      },
+      {
+        "ticker": "3055",
+        "reason": "10/8官方營收公告已將SP7000G進度推進至多家客戶送樣與製程評估；SP8000G正洽談商務條件，仍未提供這兩款的正式訂單、驗收或產品收入。SP8000S另有2026Q2首套TSV設備交付，但不能移用為Glass Core／TGV商業化證據，整體主題曝險規模與持續性仍待核。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。"
+      },
+      {
+        "ticker": "2377",
+        "reason": "11/11官方發布液冷GPU、DC-MHS與ORv3伺服器，SP7進Q4出貨、SP8規劃2027H1；有產品連結，但AI伺服器收入、訂單與獲利重要性未量化，不自動入庫。"
+      },
+      {
+        "ticker": "2360",
+        "reason": "12/7成交值前40及11月營收公告有注意度；ATE、CPO／電源測試與Handler／Test Socket路線不同，既有研究coverage有此ticker但registry無連結，需先核商業範圍與taxonomy，不硬套HANDLER。"
+      },
+      {
+        "ticker": "5274",
+        "reason": "TPEx成交值前40遺漏。12/1公司說法轉述確認AST2700、Bridge／PRoT／I/O與日月光封裝長約及矽格測試產線；BMC機櫃管理與CSP運算ASIC不同，先審查新子路線及收入分母，不硬接AI_ASIC。"
+      },
+      {
+        "ticker": "5289",
+        "reason": "TPEx成交值前40遺漏。官方11/12–13海外簡報確認記憶體、儲存與Edge AI策略；不同於一般consumer模組，仍須核企業SSD／Edge收入及客戶驗收。PDF會議日期不作精確上線日期，保留候選。"
+      },
+      {
+        "ticker": "3693",
+        "reason": "TPEx成交值前40遺漏。11/18官方頁（內文新聞稿11/17）列GPU server、DPU-ready JBOF及AI儲存，與MangoBoost等具名展示；沒有付費量產、訂單或主題收入占比，不以展出入庫。"
+      }
+    ]
+  },
+  "notes_history": [
+    {
+      "as_of": "2026-10-07",
+      "note": "10/7新增蔚華科3055產品證據候選；M31與迅得維持open。未把產品規格、單一新聞或股價變化當成已驗證收入，不更動Registry/config。"
+    }
+  ]
+}

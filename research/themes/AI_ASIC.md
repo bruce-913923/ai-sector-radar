@@ -351,3 +351,48 @@ NVIDIA 8/31官方公告確認35億美元可轉債投資，合作涵蓋NVLink Fus
 
 - 2026-10-19：聯發科Q3法說日期與納入CB的券商三情境（2454估值、gap-02）。
 - 2026-10-26：世芯具名券商新版三情境是否反映約86.31百萬股及GDR現金；世芯Q3財報日期公告後核9/30股數與認股權稀釋口徑。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+雲端客製晶片已出現量產收入證據：創意10月Turnkey占82%，聯發科10/30確認9月開始小量出貨；2027約160億美元目標及2028Q1第二專案是管理層展望。不同CSP專案、NRE及量產收入的毛利槓桿不能混同；世芯、創意當年EPS預估亦有下修。
+
+### Fundamental confirmation / All-company coverage
+- 3661 世芯-KY：2026-10營收102.60億元、月增+2.82%、年增+515.80%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_1.html)；[發布日期佐證](https://news.cnyes.com/news/print/6657202)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=aa649e8f-9a54-4b47-b077-45bc5f908503)（2026-11-11）。公司數字不等於題材收入。
+  - 2026-11-23 FactSet中位數：2026／2027／2028 EPS 122.91／219.12／339.55元；[原表](https://news.cnyes.com/news/print/6670093)。前次日期、樣本與股數未知，change_pct=null，不把預估水準當同口徑上修。
+- 3443 創意：2026-11營收86.01億元、月增+1.99%、年增+118.52%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://money.udn.com/money/story/5710/9925687?from=edn_subcatelist_cate)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6622784)（2026-10-06）。公司數字不等於題材收入。
+  - 2026-12-04 FactSet中位數：2026／2027／2028 EPS 62.05／165.55／281.97元；[原表](https://news.cnyes.com/news/print/6679998)。前次日期、樣本與股數未知，change_pct=null，不把預估水準當同口徑上修。
+- 2454 聯發科：2026-10營收550.26億元、月增-0.67%、年增+5.76%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6657018)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6642290)（2026-10-30）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026Q3", "revenue_million_twd": 168100, "gross_margin_pct": 46.3, "operating_profit_million_twd": 27100, "basic_eps_twd": 17.5, "source": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/%E5%85%AC%E5%8F%B8%E8%AC%9B%E7%A8%BF.pdf", "as_of": "2026-10-30", "scope": "官方講稿四捨五入金額；公司合併，手機37%、Smart Edge58%、Power IC5%；不是ASIC純收入"}
+  - 2026-12-01 FactSet中位數：2026／2027／2028 EPS 73.43／152.44／290.62元；[原表](https://news.cnyes.com/news/print/6676443)。前次日期、樣本與股數未知，change_pct=null，不把預估水準當同口徑上修。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6657202)
+- [2026-12-07](https://money.udn.com/money/story/5710/9925687?from=edn_subcatelist_cate)
+- [2026-11-10](https://news.cnyes.com/news/print/6657018)
+- [2026-11-11](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=aa649e8f-9a54-4b47-b077-45bc5f908503)
+- [2026-10-06](https://news.cnyes.com/news/print/6622784)
+- [2026-10-30](https://news.cnyes.com/news/print/6642290)
+- [2026-10-30](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/%E5%85%AC%E5%8F%B8%E8%AC%9B%E7%A8%BF.pdf)
+- [2026-11-05](https://www.guc-asic.com/download/eyJpdiI6IjFrdC9kUGhiZWlIdjRxUStMUDJXcUE9PSIsInZhbHVlIjoiSGdVYWc3eGJaWCtrWlFXbWpzMzQ0QT09IiwibWFjIjoiNDNmNDcwOTExOWMwODc4NTFjOTY2Yjg3MzU3NzdkNTIyMWY5ODAwOTgwZmJhYWQzMDdkZDJkYTcyOWM0NGQxNyIsInRhZyI6IiJ9?open=1)
+- [2026-10-30](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/%E5%85%AC%E5%8F%B8%E8%AC%9B%E7%A8%BF.pdf)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
+
+
+### 12/8 追加季度原件與到期待辦驗收
+
+實查 2026-12-08T11:04:35+08:00，截止仍為12/7。
+
+世芯11/6官方Q3收入US$819.314m、毛利額147.468m、營益113.975m；量產放大使毛利率約18.00%但絕對營益增加，不能以毛利率下降判定獲利衰退。創意10月Turnkey82%與聯發科9月小量出貨有證據；三家公司獲利、現金與股數口徑不同。2027仍按各案投片、出貨及公司目標驗收。
+
+- {"period": "2026Q3", "as_of": "2026-11-06", "source": "https://www.alchip.com/upload/2026_11_06/3_20261106141752m3nf79bP60.pdf", "revenue_million_usd": 819.314, "gross_profit_million_usd": 147.468, "operating_profit_million_usd": 113.975, "net_income_million_usd": 102.009, "presentation_eps_twd": 37.7, "gross_margin_pct": 18.0, "operating_margin_pct": 13.91, "eps_basis": "原簡報註明concurrent shares outstanding and FX；不稱同口徑TIFRS基本或稀釋EPS", "note": "第1頁明列11/6；第5頁損益表原PDF目視核對。N3 accelerator放量為公司歸因；2027主要收入與N2即將tapeout屬當時展望。", "pdf_pages": [1, 5, 9], "sha256": "c14bf116f9c4655249689f465fac9c29e12c40fbfad9f47ec085e52d0fb8f680", "checked_at": "2026-12-08T11:04:35+08:00"}
+
+台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。

@@ -384,3 +384,43 @@ H1p13明示沿用[114年度收入政策](https://www.allring-tech.com.tw/Upload/
 三個RC均未直接滿足，不結案；下一次依官方Q3/結算/股本異動公告或具名完整模型更新，辛耘依年底窗口及後續正式實績驗收，确切公告日未知。
 
 歷史增量：history/theme-research/2026-10-12-PACKAGING_EQUIP-packaging-round2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+八家公司新增月營收已逐家核對；驗收型設備、材料、代理、再生晶圓及工程不能用同一接單倍數推獲利。迅得已在題材庫，CoPoS及ABF細項仍欠可歸因收入，保留原路線候選。
+
+### Fundamental confirmation / All-company coverage
+- 3131 弘塑：2026-10營收7.53億元、月增+0.78%、年增+30.54%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6657126)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/3131/earnings-calls/518)（日期未核足）。公司數字不等於題材收入。
+- 3583 辛耘：2026-10營收11.01億元、月增+5.81%、年增+25.54%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654181)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=bed2ac69-a816-422c-91dd-848fbab9bd31)（2026-11-06）。公司數字不等於題材收入。
+- 6187 萬潤：2026-10營收9.78億元、月增-15.70%、年增+217.74%；日期佐證2026-11-08。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://winvest.tw/News/Detail/97608)。季度稽核：dated_corroboration_partial；[日期來源](https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=4ba62502-0312-4d82-99a0-6ac1312e4306)（2026-11-10）。公司數字不等於題材收入。
+- 6640 均華：2026-10營收5.71億元、月增+14.50%、年增+280.13%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6652975)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=2f8f8119-55f1-4e12-9340-b392ecbfb424)（2026-10-14）。公司數字不等於題材收入。
+- 2467 志聖：2026-10營收10.13億元、月增+7.21%、年增+80.67%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6652967)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6629490)（2026-10-13）。公司數字不等於題材收入。
+- 6196 帆宣：2026-11營收78.07億元、月增+6.44%、年增+43.15%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683222)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=6bc2a79a-31c8-458f-ab9b-87963e8a49dc)（2026-11-06）。公司數字不等於題材收入。
+- 2464 盟立：2026-10營收11.05億元、月增+10.71%、年增+95.99%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655938)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9867568?form=udn_ch2_common3_cate)（2026-11-10）。公司數字不等於題材收入。
+- 6438 迅得：2026-10營收6.73億元、月增-3.14%、年增+28.07%；日期佐證2026-11-02。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6644375)。季度稽核：cutoff_verification_incomplete；[日期來源](https://news.cnyes.com/news/print/6619673)（2026-10-01）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6657126)
+- [2026-11-09](https://news.cnyes.com/news/print/6654181)
+- [2026-11-08](https://winvest.tw/News/Detail/97608)
+- [2026-11-09](https://news.cnyes.com/news/print/6652975)
+- [2026-11-09](https://news.cnyes.com/news/print/6652967)
+- [2026-12-07](https://news.cnyes.com/news/print/6683222)
+- [2026-11-10](https://news.cnyes.com/news/print/6655938)
+- [2026-11-02](https://news.cnyes.com/news/print/6644375)
+- [2026-11-06](https://moneydj.com/kmdj/news/newsviewer.aspx?a=bed2ac69-a816-422c-91dd-848fbab9bd31)
+- [2026-11-10](https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=4ba62502-0312-4d82-99a0-6ac1312e4306)
+- [2026-10-14](https://moneydj.com/kmdj/news/newsviewer.aspx?a=2f8f8119-55f1-4e12-9340-b392ecbfb424)
+- [2026-10-13](https://news.cnyes.com/news/print/6629490)
+- [2026-11-06](https://moneydj.com/kmdj/news/newsviewer.aspx?a=6bc2a79a-31c8-458f-ab9b-87963e8a49dc)
+- [2026-11-10](https://money.udn.com/money/story/5710/9867568?form=udn_ch2_common3_cate)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

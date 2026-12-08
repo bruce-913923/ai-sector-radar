@@ -276,3 +276,30 @@ NVIDIA 8/31官方公告確認35億美元可轉債投資，合作涵蓋NVLink Fus
 
 - 兩個Evidence Agent曾在工作包以外的系統暫存目錄建立分析腳本（一個用畢已刪、一個仍留存），屬工作流程瑕疵，不影響證據內容；repo未被修改。
 - 下次檢查：10/19（Genio官方狀態）、10/21（研華Tustin啟用後說法）、11/5（研華11/4 Q3法說後）；聯發科Q3法說日期公告後另設。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+聯發科官方10/30確認RTX Spark於10月中商用，屬產品商用里程碑；研華合併收入增長仍含非AI工業需求。Genio、POC轉批量與付費部署ROI仍分開追蹤。
+
+### Fundamental confirmation / All-company coverage
+- 2395 研華：2026-11營收116.94億元、月增+3.16%、年增+97.54%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683176)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6640621)（2026-10-29）。公司數字不等於題材收入。
+- 2454 聯發科：2026-10營收550.26億元、月增-0.67%、年增+5.76%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6657018)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6642290)（2026-10-30）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026Q3", "revenue_million_twd": 168100, "gross_margin_pct": 46.3, "operating_profit_million_twd": 27100, "basic_eps_twd": 17.5, "source": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/%E5%85%AC%E5%8F%B8%E8%AC%9B%E7%A8%BF.pdf", "as_of": "2026-10-30", "scope": "官方講稿四捨五入金額；公司合併，手機37%、Smart Edge58%、Power IC5%；不是ASIC純收入"}
+  - 2026-12-01 FactSet中位數：2026／2027／2028 EPS 73.43／152.44／290.62元；[原表](https://news.cnyes.com/news/print/6676443)。前次日期、樣本與股數未知，change_pct=null，不把預估水準當同口徑上修。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683176)
+- [2026-11-10](https://news.cnyes.com/news/print/6657018)
+- [2026-10-29](https://news.cnyes.com/news/print/6640621)
+- [2026-10-30](https://news.cnyes.com/news/print/6642290)
+- [2026-10-30](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/%E5%85%AC%E5%8F%B8%E8%AC%9B%E7%A8%BF.pdf)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

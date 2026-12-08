@@ -348,3 +348,27 @@ Samsung 10/8官方集團preliminary guidance已查但未拆enterprise SSD，不�
 - 增量：`work/continuation/AI_STORAGE/deltas.json`
 
 歷史增量：history/theme-research/2026-10-12-AI_STORAGE-storage-final.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+群聯與威剛的記憶體價格、庫存利益及控制器／模組收入機制不同；記憶體漲價放大收入，不等於企業級SSD設計案與現金回收同步改善。
+
+### Fundamental confirmation / All-company coverage
+- 8299 群聯：2026-10營收315.30億元、月增+2.90%、年增+346.26%；日期佐證2026-11-06。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6651101)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6650500)（2026-11-06）。公司數字不等於題材收入。
+- 3260 威剛：2026-11營收156.88億元、月增-8.06%、年增+180.23%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683194)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/11074/9844929)（2026-10-29）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-06](https://news.cnyes.com/news/print/6651101)
+- [2026-12-07](https://news.cnyes.com/news/print/6683194)
+- [2026-11-06](https://news.cnyes.com/news/print/6650500)
+- [2026-10-29](https://money.udn.com/money/story/11074/9844929)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

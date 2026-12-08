@@ -353,3 +353,45 @@ UBS的公司級EPS主要由AI電源與產品組合推動，不能歸為LEO獨立
   - GS 8/20、元大8/11早於訂價且未反映上述事件，估值條件④不成立；三情境unsupported，維持in_progress，next_check 10/26。
 - **gap-01（月營收與法說）**：補8家7、8月營收（MOPS，千元；依規則不引用9月）。昇達科公司稱Q2客戶調整已排除、8月營收321,180千元（MoM +39.55%），但低軌季營收26Q1→26Q2為8.15→6.64億元，Q3實績未公告，10/12另有未具名法人反向訊號（未驗證）。群電量產時程提前但營收仍年減；華通把出貨受限歸因缺料；遠傳2027商轉時程維持；中華電2Q26衛星營收YoY +14%（多軌口徑）。維持in_progress，next_check 11/04（中華電Q3法說）。既有群電9月營收證據不刪改、本批未引用。
 - 本批未新增eps_revisions（FactSet未更新、無同口徑新值）；估值物件舊值由Supervisor存prior_valuation。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+八家公司月營收已查，衛星、一般通訊、電源及電信服務收入分母不同。昇達科11月年增與群電年減同時保留，不能由LEO產業成長率推公司訂單或EPS。
+
+### Fundamental confirmation / All-company coverage
+- 3491 昇達科：2026-11營收3.47億元、月增+26.50%、年增+21.82%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6682726)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6658724)（2026-11-11）。公司數字不等於題材收入。
+- 2313 華通：2026-11營收82.79億元、月增-5.73%、年增+22.70%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681052)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6648095)（2026-11-05）。公司數字不等於題材收入。
+- 6285 啟碁：2026-10營收168.58億元、月增+4.84%、年增+77.78%；日期佐證2026-11-06。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6651340)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9857771)（2026-11-04）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026-9M", "revenue_million_twd": 117290.511, "gross_profit_million_twd": 15092.211, "operating_profit_million_twd": 5997.8, "net_income_parent_million_twd": 4851.692, "basic_eps_twd": 10.1, "source": "https://www.wnc.com.tw/en/news/Announcement4-2026-11-04/detail", "as_of": "2026-11-04", "scope": "官方公告2026/1/1–9/30累計；非單季，非高速交換器或衛星專屬"}
+- 6412 群電：2026-11營收24.31億元、月增+26.45%、年增-5.58%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681163)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6646957)（2026-11-04）。公司數字不等於題材收入。
+- 4904 遠傳：2026-10營收116.18億元、月增+5.98%、年增+5.31%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://finance.technews.tw/2026/11/10/far-eastone-4904-202610-financial-report)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6648355)（2026-11-05）。公司數字不等於題材收入。
+- 2412 中華電：2026-10營收237.48億元、月增-2.66%、年增+13.44%；日期佐證2026-11-30。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6675918)。季度稽核：cutoff_verification_incomplete；[日期來源](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=2eeee035-7d54-4321-8e6e-12439fb38083)（2026-11-04）。公司數字不等於題材收入。
+- 2312 金寶：2026-10營收169.38億元、月增-23.64%、年增+8.28%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654886)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/2312/earnings-calls/572)（日期未核足）。公司數字不等於題材收入。
+- 2301 光寶科：2026-10營收200.71億元、月增+6.48%、年增+32.01%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653557)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6641795)（2026-10-30）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6682726)
+- [2026-12-05](https://news.cnyes.com/news/print/6681052)
+- [2026-11-06](https://news.cnyes.com/news/print/6651340)
+- [2026-12-05](https://news.cnyes.com/news/print/6681163)
+- [2026-11-10](https://finance.technews.tw/2026/11/10/far-eastone-4904-202610-financial-report)
+- [2026-11-30](https://news.cnyes.com/news/print/6675918)
+- [2026-11-10](https://news.cnyes.com/news/print/6654886)
+- [2026-11-09](https://news.cnyes.com/news/print/6653557)
+- [2026-11-11](https://news.cnyes.com/news/print/6658724)
+- [2026-11-05](https://news.cnyes.com/news/print/6648095)
+- [2026-11-04](https://money.udn.com/money/story/5710/9857771)
+- [2026-11-04](https://news.cnyes.com/news/print/6646957)
+- [2026-11-05](https://news.cnyes.com/news/print/6648355)
+- [2026-10-30](https://news.cnyes.com/news/print/6641795)
+- [2026-11-04](https://www.wnc.com.tw/en/news/Announcement4-2026-11-04/detail)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

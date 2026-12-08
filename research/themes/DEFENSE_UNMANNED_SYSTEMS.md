@@ -197,3 +197,33 @@ DEFENSE_UNMANNED_SYSTEMS-gap-03及outlook-monitor-01維持in_progress／waiting_
 
 ### Change log
 - 2026-10-12：batch1外部研究。gap-01、gap-02、gap-04改為waiting_event。新增PCC決標證據、中光電部門proxy與漢翔反無人機負面檢索結果；未新增EPS或估值，四家估值維持in_progress。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+漢翔11月公告發布於12/8而排除；中光電控股代碼轉換使官方去年同月分母為0，年增率保持null。MOU、測試與展示不替代軍商採購合約、交付及收款。
+
+### Fundamental confirmation / All-company coverage
+- 2634 漢翔：2026-10營收33.77億元、月增+5.61%、年增+4.91%；日期佐證2026-11-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://winvest.tw/News/Detail/97506)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=e542a427-3aa6-4cc7-8620-9761680f2a78)（2026-11-11）。公司數字不等於題材收入。
+- 8033 雷虎：2026-11營收1.01億元、月增-20.09%、年增-0.79%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681216)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6650890)（2026-11-06）。公司數字不等於題材收入。
+- 3718 中光電：2026-10營收32.53億元、月增-3.87%、年增Unknown（重組／分母不符）；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://moneydj.com/kmdj/news/newsviewer.aspx?a=a137ef8c-60cc-4ad6-9cf2-5d62e0e14be1)。季度稽核：dated_corroboration_partial；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0e5b4fe8-f4c3-4554-9a63-ac394205d922)（2026-10-13）。公司數字不等於題材收入。
+- 2208 台船：2026-10營收15.97億元、月增-7.79%、年增+47.74%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655931)。季度稽核：dated_corroboration_partial；[日期來源](https://ifa.ai/research/2208tt)（2026-11-05）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-07](https://winvest.tw/News/Detail/97506)
+- [2026-12-05](https://news.cnyes.com/news/print/6681216)
+- [2026-11-10](https://moneydj.com/kmdj/news/newsviewer.aspx?a=a137ef8c-60cc-4ad6-9cf2-5d62e0e14be1)
+- [2026-11-10](https://news.cnyes.com/news/print/6655931)
+- [2026-11-11](https://moneydj.com/kmdj/news/newsviewer.aspx?a=e542a427-3aa6-4cc7-8620-9761680f2a78)
+- [2026-11-06](https://news.cnyes.com/news/print/6650890)
+- [2026-10-13](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0e5b4fe8-f4c3-4554-9a63-ac394205d922)
+- [2026-11-05](https://ifa.ai/research/2208tt)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

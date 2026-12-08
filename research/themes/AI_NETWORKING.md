@@ -236,3 +236,30 @@ GS p3–4單一12個月目標371元＝28×2027E EPS13.26（乘積371.28、整數
 - 啟碁四：60億元、轉換價268.0元、2026-10-13發行上櫃、轉換期2027-01-14～2029-10-13；啟碁五：20億元、轉換價242.0元、預定10/23發行。公司揭露全數轉換潛在30,652,521股（股權最大稀釋5.96%、EPS最大稀釋5.63%）。
 - RSA：註銷222,360股（8/17登記）；115年度RSA 1,000萬股稿本10/1刊印、未生效，公司估2027 EPS影響約0.92元。
 - GS 8/20、元大8/11早於訂價，未反映上述事件；估值條件①④不成立，維持in_progress。既有「尚無轉換條件」敘述為當時事實，逐字保留，只新增欄位。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+智邦官方11月美元收入年增95.75%，與台幣年增106.61%不能混算；啟碁11/4官方前三季EPS10.10元、毛利150.92億元支持公司成長。高速交換器、一般網通與衛星產品仍須分開，速率別出貨及OCS收入未核足。
+
+### Fundamental confirmation / All-company coverage
+- 2345 智邦：2026-11營收465.99億元、月增+4.33%、年增+106.60%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683171)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9875217)（2026-11-12）。公司數字不等於題材收入。
+- 6285 啟碁：2026-10營收168.58億元、月增+4.84%、年增+77.78%；日期佐證2026-11-06。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6651340)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9857771)（2026-11-04）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026-9M", "revenue_million_twd": 117290.511, "gross_profit_million_twd": 15092.211, "operating_profit_million_twd": 5997.8, "net_income_parent_million_twd": 4851.692, "basic_eps_twd": 10.1, "source": "https://www.wnc.com.tw/en/news/Announcement4-2026-11-04/detail", "as_of": "2026-11-04", "scope": "官方公告2026/1/1–9/30累計；非單季，非高速交換器或衛星專屬"}
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683171)
+- [2026-11-06](https://news.cnyes.com/news/print/6651340)
+- [2026-11-12](https://money.udn.com/money/story/5710/9875217)
+- [2026-11-04](https://money.udn.com/money/story/5710/9857771)
+- [2026-11-04](https://www.wnc.com.tw/en/news/Announcement4-2026-11-04/detail)
+- [2026-12-07](https://www.accton.com/accton-nov-2026-sales-revenue-report/)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

@@ -368,3 +368,26 @@ AI ASIC／GPU測試複雜度與微凸塊需求推升高階探針需求。Morgan 
 完整取證：`evidence-monitor.md/json`、`evidence-date-clarifications.md/json`；原始回應與查詢參數：`raw/monitor6223/`。本Lead未修改repo／GitHub，Root為唯一writer。
 
 歷史增量：history/theme-research/2026-10-12-PROBE-probe-monitor-final.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+旺矽與精測的新收入及前三季獲利有增量，但ASP、卡數、MEMS良率與客戶平台貢獻仍未拆開；測試時間拉長不直接等於每卡獲利同比例增加。
+
+### Fundamental confirmation / All-company coverage
+- 6223 旺矽：2026-10營收22.32億元、月增+8.98%、年增+92.72%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655073)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=cb99fa83-06f9-45c7-850f-55bdb507c1e8)（2026-11-12）。公司數字不等於題材收入。
+- 6510 精測：2026-11營收8.01億元、月增+14.12%、年增+101.00%；日期佐證2026-12-03。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6679526)。季度稽核：cutoff_verification_incomplete；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ef38ef5c-f0d4-4865-898a-5ee81cf175c6)（2026-10-28）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6655073)
+- [2026-12-03](https://news.cnyes.com/news/print/6679526)
+- [2026-11-12](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=cb99fa83-06f9-45c7-850f-55bdb507c1e8)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

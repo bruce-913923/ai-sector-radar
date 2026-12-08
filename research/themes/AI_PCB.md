@@ -344,3 +344,33 @@ M8一代玻纖→M9二代、均HVLP4；只稱「相同面積」，沒有絕對�
 ### Change log
 
 - 2026-10-12（batch3 gap-fill）：AI_PCB-gap-03、AI_PCB-gap-04 維持 in_progress／partial，下次查核 2026-10-26。新增 gap-03 證據 6 筆、gap-04 證據 5 筆、臻鼎同券商 eps_revisions 12 筆（高盛8/12 change_pct=null）。前批結果、歷史與既有 eps 值未改。快照：history/theme-research/2026-10-12-ai-pcb-batch3-gapfill-wc-ramp-eps-pairs.json
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+金像電、健鼎、華通與臻鼎的AI板、一般伺服器、手機及衛星組合不同；收入增長必須對照高層數良率、海外折舊及收款，不能將全公司EPS當AI板獲利。
+
+### Fundamental confirmation / All-company coverage
+- 2368 金像電：2026-10營收99.13億元、月增+6.36%、年增+76.17%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6657735)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6655952)（2026-11-10）。公司數字不等於題材收入。
+- 3044 健鼎：2026-10營收106.37億元、月增-0.10%、年增+70.32%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656333)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6655657)（2026-11-10）。公司數字不等於題材收入。
+- 2313 華通：2026-11營收82.79億元、月增-5.73%、年增+22.70%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681052)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6648095)（2026-11-05）。公司數字不等於題材收入。
+- 4958 臻鼎-KY：2026-11營收257.45億元、月增-5.33%、年增+42.07%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680564)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9869494)（2026-11-10）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6657735)
+- [2026-11-10](https://news.cnyes.com/news/print/6656333)
+- [2026-12-05](https://news.cnyes.com/news/print/6681052)
+- [2026-12-04](https://news.cnyes.com/news/print/6680564)
+- [2026-11-10](https://news.cnyes.com/news/print/6655952)
+- [2026-11-10](https://news.cnyes.com/news/print/6655657)
+- [2026-11-05](https://news.cnyes.com/news/print/6648095)
+- [2026-11-10](https://money.udn.com/money/story/5710/9869494)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

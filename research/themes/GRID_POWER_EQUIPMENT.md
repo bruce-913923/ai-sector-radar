@@ -418,3 +418,38 @@ H1銷貨收入4274.350百萬元、成本3391.653百萬元；工程收入1043.880
 - **狀態**：gap-01維持in_progress、1503-backlog-t4-monitor維持waiting_event；兩者next_check 2026-11-16（Q3法定期限11/14為週六）。
 
 來源：[MOPS 115年7月營收](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_7_0.html)、[MOPS 115年8月營收](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_8_0.html)、[士電115Q2財報](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=1503&year=115&mtype=A)、[華城115Q2財報](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=1519&year=115&mtype=A)、[大同115Q2財報](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2371&year=115&mtype=A)、[自由時報9/10](https://ec.ltn.com.tw/article/breakingnews/5569685)；證據檔：本機工作包（未入repo）:GRID_POWER_EQUIPMENT/b3/evidence/H1-monthly-revenue-jul-aug.md、本機工作包（未入repo）:GRID_POWER_EQUIPMENT/b3/evidence/O1-grid-backlog.md
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+六家重電公司收入與工程時程分歧，華城、大同10月年減不可省略。亞力11/9公司說法在手訂單逾130億元、AIDC約占5–10%，仍是訂單而非已認列收入。
+
+### Fundamental confirmation / All-company coverage
+- 1519 華城：2026-10營收18.89億元、月增-6.89%、年增-15.38%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656862)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9875275)（2026-11-12）。公司數字不等於題材收入。
+- 1503 士電：2026-10營收30.84億元、月增-1.77%、年增+16.44%；日期佐證2026-11-11。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://winvest.tw/News/Detail/98199)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=d6cf4a85-dc3a-4881-8603-66b90d52e6da)（2026-11-13）。公司數字不等於題材收入。
+- 1513 中興電：2026-10營收26.22億元、月增+8.47%、年增+18.20%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://money.udn.com/money/story/5710/9868717)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=41494826-b51b-4f0b-90f9-6648e9668f15)（2026-11-12）。公司數字不等於題材收入。
+- 1514 亞力：2026-10營收9.34億元、月增-4.78%、年增+9.35%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://money.udn.com/money/story/5710/9866916)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=c97c41e6-eb15-48f8-8847-e7a0646a6d08)（2026-11-24）。公司數字不等於題材收入。
+- 1504 東元：2026-11營收59.95億元、月增+3.88%、年增+28.07%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683151)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/1504/earnings-calls/550)（日期未核足）。公司數字不等於題材收入。
+- 2371 大同：2026-10營收33.92億元、月增-7.99%、年增-8.06%；日期佐證2026-11-30。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6675914)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6657751)（2026-11-11）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6656862)
+- [2026-11-11](https://winvest.tw/News/Detail/98199)
+- [2026-11-10](https://money.udn.com/money/story/5710/9868717)
+- [2026-11-09](https://money.udn.com/money/story/5710/9866916)
+- [2026-12-07](https://news.cnyes.com/news/print/6683151)
+- [2026-11-30](https://news.cnyes.com/news/print/6675914)
+- [2026-11-12](https://money.udn.com/money/story/5710/9875275)
+- [2026-11-13](https://moneydj.com/kmdj/news/newsviewer.aspx?a=d6cf4a85-dc3a-4881-8603-66b90d52e6da)
+- [2026-11-12](https://moneydj.com/kmdj/news/newsviewer.aspx?a=41494826-b51b-4f0b-90f9-6648e9668f15)
+- [2026-11-24](https://moneydj.com/kmdj/news/newsviewer.aspx?a=c97c41e6-eb15-48f8-8847-e7a0646a6d08)
+- [2026-11-11](https://news.cnyes.com/news/print/6657751)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

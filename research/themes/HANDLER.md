@@ -235,3 +235,24 @@ gap-03需各廠共同產能基期、實際改造／投產日、可交付台數�
 - 詳細證據：work/continuation/HANDLER/evidence_gap01.{md,json}、evidence_large_package.{md,json}。
 
 歷史增量：history/theme-research/2026-10-12-HANDLER-handler-round2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+鴻勁前三季EPS93.47元與10月收入可核；AI/HPC ASIC訂單占比不是營收占比，ATC新產品、交付驗收及預收款消耗仍須新原件。
+
+### Fundamental confirmation / All-company coverage
+- 7769 鴻勁：2026-10營收52.23億元、月增-8.84%、年增+78.80%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653819)。季度稽核：dated_corroboration_partial；[日期來源](https://stockfeel.com.tw/%E9%B4%BB%E5%8B%81-7769-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83)（2026-10-28）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-09](https://news.cnyes.com/news/print/6653819)
+- [2026-10-28](https://stockfeel.com.tw/%E9%B4%BB%E5%8B%81-7769-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

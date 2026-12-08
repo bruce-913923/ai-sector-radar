@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-10-16",
+  "as_of": "2026-12-07",
   "market": "TW",
   "purpose": "Find materially active or strategically important companies that are missing from registry/companies.json but should be linked to existing tracked themes or proposed for taxonomy review.",
   "scan_scope": {
@@ -22,7 +22,7 @@
           "role": "High-speed Interface IP / Custom Silicon Enablement Candidate"
         }
       ],
-      "reason": "官方Q2新聞稿確認ASPEED合作與高速介面IP布局，Q2先進製程占授權收入67.4%、權利金占總營收17.8%，H1先進製程權利金近4倍且占權利金逾30%。上述分母不同，仍不能推成AI客製化ASIC純收入占比；不將BMC合作與CSP ASIC量產混同，維持open。 9/23與Ambiq具名合作偏向邊緣AI低功耗基礎IP，不能拿來完成雲端AI_ASIC純收入歸因。",
+      "reason": "官方Q2新聞稿確認ASPEED合作與高速介面IP布局，Q2先進製程占授權收入67.4%、權利金占總營收17.8%，H1先進製程權利金近4倍且占權利金逾30%。上述分母不同，仍不能推成AI客製化ASIC純收入占比；不將BMC合作與CSP ASIC量產混同，維持open。 9/23與Ambiq具名合作偏向邊緣AI低功耗基礎IP，不能拿來完成雲端AI_ASIC純收入歸因。 12/8補核11/6原始Q&A：2027–2028權利金變現以客戶量產為條件，前三季EPS仍負；Q8稱AI參與廣泛而未量化AI純收入，Q9明確區分IP授權與ASIC開發。維持open。",
       "evidence": [
         {
           "date": "2026-09-01",
@@ -54,12 +54,19 @@
           "source": "M31官網Ambiq合作新聞稿",
           "url": "https://www.m31tech.com/zh-hant/m31-and-ambiq-collaborate-on-tsmc-n12e-foundation-ip-to-address-demanding-soc-power-and-area-targets/",
           "note": "官網發布日9/24，與既有PRNewswire9/23分別保存。仍為邊緣AI基礎IP合作，完整compiler尚開發，未揭露雲端AI_ASIC產品收入。"
+        },
+        {
+          "date": "2026-11-06",
+          "accessed_at": "2026-12-08T11:04:34+08:00",
+          "source": "M31官方法說Q&A",
+          "url": "https://m31tech.com/wp-content/uploads/2026/11/En_M31-3Q26-Earnings-Call-QA.pdf"
         }
       ],
       "status": "open",
       "first_seen": "2026-10-02",
       "last_checked_at": "2026-10-16",
-      "next_action": "補Ambiq平台量產／授權與權利金證據，評估EDGE_AI連結；AI_ASIC原候選維持開放，不直接入庫。"
+      "next_action": "補Ambiq平台量產／授權與權利金證據，評估EDGE_AI連結；AI_ASIC原候選維持開放，不直接入庫。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
     },
     {
       "ticker": "6438",
@@ -70,7 +77,7 @@
           "role": "載板自動化設備候選"
         }
       ],
-      "reason": "PACKAGING_EQUIP已依10/14官方法說的FY2025先進封裝業務占比25%獨立完成入庫。ABF連結仍待查：同頁IC Substrate13%未拆ABF／BT，既有2026H1載板／PCB合併科目亦不能當純ABF收入。原H1財報證據保留；分類、期間不同，不互相換算。",
+      "reason": "PACKAGING_EQUIP已依10/14官方法說的FY2025先進封裝業務占比25%獨立完成入庫。ABF連結仍待查：同頁IC Substrate13%未拆ABF／BT，既有2026H1載板／PCB合併科目亦不能當純ABF收入。原H1財報證據保留；分類、期間不同，不互相換算。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。",
       "evidence": [
         {
           "date": null,
@@ -123,7 +130,8 @@
         },
         "scope_note": "產品分類與地區部門分類不同；不可把晶圓收入當先進封裝或整體載板收入當純ABF。"
       },
-      "last_checked_at": "2026-10-16"
+      "last_checked_at": "2026-10-16",
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
     },
     {
       "ticker": "3055",
@@ -137,7 +145,7 @@
       "status": "open",
       "first_seen": "2026-10-07",
       "last_checked_at": "2026-10-16",
-      "reason": "10/8官方營收公告已將SP7000G進度推進至多家客戶送樣與製程評估；SP8000G正洽談商務條件，仍未提供這兩款的正式訂單、驗收或產品收入。SP8000S另有2026Q2首套TSV設備交付，但不能移用為Glass Core／TGV商業化證據，整體主題曝險規模與持續性仍待核。",
+      "reason": "10/8官方營收公告已將SP7000G進度推進至多家客戶送樣與製程評估；SP8000G正洽談商務條件，仍未提供這兩款的正式訂單、驗收或產品收入。SP8000S另有2026Q2首套TSV設備交付，但不能移用為Glass Core／TGV商業化證據，整體主題曝險規模與持續性仍待核。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。",
       "evidence": [
         {
           "date": "2026-09-08",
@@ -170,7 +178,111 @@
           "note": "當時SP8000S已交付並進入客戶驗收程序；當時TGV設備對營收尚無明顯貢獻。不能把交付等同驗收完成；10/8新增進度另列，不把8/10狀態冒充10月最新狀態。"
         }
       ],
-      "next_action": "分機型核對SP7000G／SP8000G正式訂單、驗收及收入；另補SP8000S驗收完成與產品收入，並核後續採購是否成為正式訂單。8/10僅進入驗收、10/8未明示完成。TSV interposer驗證不能當玻璃interposer或FOPLP／CoPoS導入。"
+      "next_action": "分機型核對SP7000G／SP8000G正式訂單、驗收及收入；另補SP8000S驗收完成與產品收入，並核後續採購是否成為正式訂單。8/10僅進入驗收、10/8未明示完成。TSV interposer驗證不能當玻璃interposer或FOPLP／CoPoS導入。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "2377",
+      "name": "微星",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "AI Server System candidate"
+        }
+      ],
+      "reason": "11/11官方發布液冷GPU、DC-MHS與ORv3伺服器，SP7進Q4出貨、SP8規劃2027H1；有產品連結，但AI伺服器收入、訂單與獲利重要性未量化，不自動入庫。",
+      "evidence": [
+        {
+          "date": "2026-11-11",
+          "source": "MSI official",
+          "url": "https://www.msi.com/news/detail/MSI-Advances-Next-Generation-Data-Center-Infrastructure-with-AMD-EPYC--9006-Series-Server-CPUs-150155"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "2360",
+      "name": "致茂",
+      "candidate_theme_links": [],
+      "reason": "12/7成交值前40及11月營收公告有注意度；ATE、CPO／電源測試與Handler／Test Socket路線不同，既有研究coverage有此ticker但registry無連結，需先核商業範圍與taxonomy，不硬套HANDLER。",
+      "evidence": [
+        {
+          "date": "2026-12-07",
+          "source": "TWSE daily market",
+          "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json"
+        },
+        {
+          "date": "2026-12-07",
+          "source": "company revenue reprint",
+          "url": "https://news.cnyes.com/news/print/6683083"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "5274",
+      "name": "信驊",
+      "candidate_theme_links": [],
+      "reason": "TPEx成交值前40遺漏。12/1公司說法轉述確認AST2700、Bridge／PRoT／I/O與日月光封裝長約及矽格測試產線；BMC機櫃管理與CSP運算ASIC不同，先審查新子路線及收入分母，不硬接AI_ASIC。",
+      "evidence": [
+        {
+          "date": "2026-12-01",
+          "source": "dated company statements via Cnyes",
+          "url": "https://news.cnyes.com/news/print/6676939"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "5289",
+      "name": "宜鼎",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_STORAGE",
+          "role": "Enterprise / Industrial AI Storage candidate"
+        },
+        {
+          "theme_id": "EDGE_AI",
+          "role": "Edge AI module candidate"
+        }
+      ],
+      "reason": "TPEx成交值前40遺漏。官方11/12–13海外簡報確認記憶體、儲存與Edge AI策略；不同於一般consumer模組，仍須核企業SSD／Edge收入及客戶驗收。PDF會議日期不作精確上線日期，保留候選。",
+      "evidence": [
+        {
+          "date": null,
+          "document_date_range": [
+            "2026-11-12",
+            "2026-11-13"
+          ],
+          "source": "Innodisk official investor presentation",
+          "url": "https://innodisk.com/upload/file/Innodisk_Investor_Conference_1112_1113_CHT.pdf"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "3693",
+      "name": "營邦",
+      "candidate_theme_links": [
+        {
+          "theme_id": "AI_ODM",
+          "role": "GPU Server System candidate"
+        },
+        {
+          "theme_id": "AI_STORAGE",
+          "role": "AI cluster storage system candidate"
+        }
+      ],
+      "reason": "TPEx成交值前40遺漏。11/18官方頁（內文新聞稿11/17）列GPU server、DPU-ready JBOF及AI儲存，與MangoBoost等具名展示；沒有付費量產、訂單或主題收入占比，不以展出入庫。",
+      "evidence": [
+        {
+          "date": "2026-11-18",
+          "press_release_date": "2026-11-17",
+          "source": "AIC official",
+          "url": "https://www.aicipc.com/resources-detail/530/"
+        }
+      ],
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
     }
   ],
   "resolved_gaps": [
@@ -829,34 +941,56 @@
     }
   ],
   "dismissed": [],
-  "notes": "10/16核對6438、3055、6643三筆既有缺口。迅得僅完成PACKAGING_EQUIP入庫並同步registry/config；ABF拆分不足仍open。蔚華分機型保存送樣、商務洽談與交付階段，M31保存官方與轉載日期，均不宣稱收入驗證。",
-  "updated_at": "2026-10-16T15:21:00+08:00",
-  "previous_as_of": "2026-10-06",
+  "notes": "實查12/8、證據截止12/7。TWSE與TPEx各前40成交值已掃描，並對照105家registry；微星／致茂／信驊／宜鼎／營邦新增待核，資安保留discovery。沒有足夠產品收入或路線證據的新連結不入庫，registry/config無實質變動。",
+  "updated_at": "2026-12-08T11:04:34+08:00",
+  "previous_as_of": "2026-10-16",
   "review_scope": {
+    "reviewed_at": "2026-12-08T11:04:34+08:00",
     "reviewed_tickers": [
+      "6643",
       "6438",
       "3055",
-      "6643"
+      "2377",
+      "2360",
+      "5274",
+      "5289",
+      "3693"
     ],
-    "scope": "既有3筆open gaps之證據增量核對；未宣稱今日全市場大型／高成交值公司缺口掃描完成。",
-    "new_registry_links": [
-      {
-        "ticker": "6438",
-        "theme_id": "PACKAGING_EQUIP"
-      }
-    ],
+    "scope": "TWSE 1395證券行情、TPEx 898公司報價中各取前40成交值，逐一與105家registry比較；漏列清單保留not_researched，不是全市場研究完成或無遺漏保證",
+    "market_scan_ref": "research/backfills/2026-12-07/market-attention.json",
+    "new_registry_links": [],
     "retained_open": [
       {
+        "ticker": "6643",
+        "reason": "官方Q2新聞稿確認ASPEED合作與高速介面IP布局，Q2先進製程占授權收入67.4%、權利金占總營收17.8%，H1先進製程權利金近4倍且占權利金逾30%。上述分母不同，仍不能推成AI客製化ASIC純收入占比；不將BMC合作與CSP ASIC量產混同，維持open。 9/23與Ambiq具名合作偏向邊緣AI低功耗基礎IP，不能拿來完成雲端AI_ASIC純收入歸因。 12/8補核11/6原始Q&A：2027–2028權利金變現以客戶量產為條件，前三季EPS仍負；Q8稱AI參與廣泛而未量化AI純收入，Q9明確區分IP授權與ASIC開發。維持open。"
+      },
+      {
         "ticker": "6438",
-        "theme_id": "ABF"
+        "reason": "PACKAGING_EQUIP已依10/14官方法說的FY2025先進封裝業務占比25%獨立完成入庫。ABF連結仍待查：同頁IC Substrate13%未拆ABF／BT，既有2026H1載板／PCB合併科目亦不能當純ABF收入。原H1財報證據保留；分類、期間不同，不互相換算。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。"
       },
       {
         "ticker": "3055",
-        "theme_id": "PACKAGING_EQUIP"
+        "reason": "10/8官方營收公告已將SP7000G進度推進至多家客戶送樣與製程評估；SP8000G正洽談商務條件，仍未提供這兩款的正式訂單、驗收或產品收入。SP8000S另有2026Q2首套TSV設備交付，但不能移用為Glass Core／TGV商業化證據，整體主題曝險規模與持續性仍待核。 12/7截止補更：本輪未取得足以完成此特定產品／收入歸因的新原件；不以既有底稿或量價補結案，保留open。"
       },
       {
-        "ticker": "6643",
-        "theme_id": "AI_ASIC"
+        "ticker": "2377",
+        "reason": "11/11官方發布液冷GPU、DC-MHS與ORv3伺服器，SP7進Q4出貨、SP8規劃2027H1；有產品連結，但AI伺服器收入、訂單與獲利重要性未量化，不自動入庫。"
+      },
+      {
+        "ticker": "2360",
+        "reason": "12/7成交值前40及11月營收公告有注意度；ATE、CPO／電源測試與Handler／Test Socket路線不同，既有研究coverage有此ticker但registry無連結，需先核商業範圍與taxonomy，不硬套HANDLER。"
+      },
+      {
+        "ticker": "5274",
+        "reason": "TPEx成交值前40遺漏。12/1公司說法轉述確認AST2700、Bridge／PRoT／I/O與日月光封裝長約及矽格測試產線；BMC機櫃管理與CSP運算ASIC不同，先審查新子路線及收入分母，不硬接AI_ASIC。"
+      },
+      {
+        "ticker": "5289",
+        "reason": "TPEx成交值前40遺漏。官方11/12–13海外簡報確認記憶體、儲存與Edge AI策略；不同於一般consumer模組，仍須核企業SSD／Edge收入及客戶驗收。PDF會議日期不作精確上線日期，保留候選。"
+      },
+      {
+        "ticker": "3693",
+        "reason": "TPEx成交值前40遺漏。11/18官方頁（內文新聞稿11/17）列GPU server、DPU-ready JBOF及AI儲存，與MangoBoost等具名展示；沒有付費量產、訂單或主題收入占比，不以展出入庫。"
       }
     ]
   },

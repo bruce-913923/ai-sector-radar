@@ -253,3 +253,24 @@ H1營收125.79732億元、營業利益44.45751億元、集團淨利37.33245億�
 - **反證**：JPM p.4（文字層）稱2Q26 Rubin由2-piece改回1-piece、ASP約1/3，與管理層6/3「雙片式因翹曲暫回單片式」一致；具名券商時點措辭不一（元大9/29：4Q26出貨數萬片；JPM：4Q26小量試產、1Q27量產；大和：1Q27E導入），content倍數也不一（JPM 4–5倍、大和9/18 5–6倍），不平均、不拼接。
 - **判定**：RC（產品別實際測試、採用與收入對照）未達成。assessment維持unknown，task維持waiting_event，next_check 2026-11-16（Q3財報法定期限11/14為週六，以次一營業日檢查）。RC附加澄清：券商預估、未具名說法及MI450 2-piece lid、MCL等其他產品證據不能代證TR Lid。TR Lid、MCL、MI450 2-piece lid分開追蹤。
 - 證據檔：本機工作包（未入repo）:HEAT_SPREADER/b3/evidence/O3-3653-tr-lid.md；歷史紀錄 history/theme-research/2026-10-12-HEAT_SPREADER-3653-tr-lid-check.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+健策11月公司收入有增量，MCL量產準備與TR Lid驗證仍須付費量產、客戶驗收及產品別收入；不能以散熱合計占比或公司EPS替代單一上蓋路線。
+
+### Fundamental confirmation / All-company coverage
+- 3653 健策：2026-11營收34.70億元、月增+12.89%、年增+103.92%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683201)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=84b77c71-fd1a-4642-9d42-bad76672bed7)（2026-11-11）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683201)
+- [2026-11-11](https://moneydj.com/kmdj/news/newsviewer.aspx?a=84b77c71-fd1a-4642-9d42-bad76672bed7)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

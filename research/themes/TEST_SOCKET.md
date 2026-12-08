@@ -302,3 +302,28 @@ gap-02尚缺MEMS單項收入、雙方產品毛利及合格產出；gap-04缺高�
 2026-10-12 TEST_SOCKET續查增量：gap-03新增精測10/3官方展後訂單／驗證案件與工程驗證、導入週期直接原件；仍無具名平台、認證通過、量產驗收、交付數量／金額或產品收入歸屬。雍智10/12有界讀取官網營收至7月、財報至Q2、法說至2025-10-22，FormFactor 10/7僅預告10/28自身Q3，未提供KSMT量產橋接。6683 monitor新增官方無新實績查核；TWSE 7/30舊公說書補初始轉換價1127.1、2026-11-11起可轉換、2029-08-10到期，公說書10月全轉換情境與實際條款矛盾，不能作2027/28稀釋。兩題均未新增9月營收、未公布Q3財務或EPS；gap-03 partial/in_progress，6683 monitor unknown/waiting_event。6510與PROBE-6510估值已是同question/RC且resolved，不重寫；PROBE-gap-01的ASP/卡數問題與本題不同，不鏡像。
 
 歷史增量：history/theme-research/2026-10-12-TEST_SOCKET-socket-round2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+穎崴、精測與雍智的公司數字不能替代socket／MEMS各自收入和新平台認證；擴產折舊、探針壽命與維護替換週期仍是獲利敏感度缺口。
+
+### Fundamental confirmation / All-company coverage
+- 6515 穎崴：2026-11營收11.75億元、月增+6.17%、年增+87.89%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683311)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9860281)（2026-11-05）。公司數字不等於題材收入。
+- 6510 精測：2026-11營收8.01億元、月增+14.12%、年增+101.00%；日期佐證2026-12-03。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6679526)。季度稽核：cutoff_verification_incomplete；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ef38ef5c-f0d4-4865-898a-5ee81cf175c6)（2026-10-28）。公司數字不等於題材收入。
+- 6683 雍智科技：2026-11營收2.73億元、月增+6.14%、年增+39.85%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681189)。季度稽核：cutoff_verification_incomplete；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=3b29dda0-15ad-451d-ac88-12d3aab5afce)（2026-11-06）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683311)
+- [2026-12-03](https://news.cnyes.com/news/print/6679526)
+- [2026-12-05](https://news.cnyes.com/news/print/6681189)
+- [2026-11-05](https://money.udn.com/money/story/5710/9860281)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

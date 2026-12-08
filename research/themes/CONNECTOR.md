@@ -342,3 +342,29 @@ H1收購淨現金流出18.37億元對應此前企業合併，不能稱為Interpl
 - MS 2026-08-23報告有MS自身Bull／Base／Bear 4,800／3,665／1,760（40／30／15倍2027e，期限12–18個月）；bull／bear套用base 2027 EPS、標unchanged，情境EPS未逐列（null）。
 - 不採用理由：分母約193.37百萬股（推算）較GDR後199,578,405股少3.11%，超出±3%；未反映8/11 GDR、第七次ECB與Interplex併表（同AI_ODM-2382、SERVER_DRAM-2344反例）。
 - 本站既有「無同期限bull/bear數值」的敘述只對MS 10/6成立；valuation仍unsupported，task狀態不變（CONNECTOR-3665 next 11/16）。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+嘉澤、貿聯與佳必琪收入增速不同；貿聯併購與HPC、嘉澤socket及佳必琪互連方案分母不同。高壓／高速平台驗證、客戶導入和毛利歸因仍須各自核對。
+
+### Fundamental confirmation / All-company coverage
+- 3533 嘉澤：2026-10營收31.96億元、月增-4.77%、年增+12.46%；日期佐證2026-11-06。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://technews.tw/2026/11/06/lotes-3533-202610-financial-report)。季度稽核：dated_corroboration_partial；[日期來源](https://finance.biggo.com.tw/news/TW_3533.TW_2026-11-13)（2026-11-15）。公司數字不等於題材收入。
+- 3665 貿聯-KY：2026-11營收110.43億元、月增-6.78%、年增+68.88%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680741)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6661719)（2026-11-13）。公司數字不等於題材收入。
+- 6197 佳必琪：2026-11營收8.38億元、月增+16.84%、年增+45.32%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683223)。季度稽核：cutoff_verification_incomplete；[日期來源](https://wantrich.chinatimes.com/news/20261103900568-420101)（日期未核足）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-06](https://technews.tw/2026/11/06/lotes-3533-202610-financial-report)
+- [2026-12-04](https://news.cnyes.com/news/print/6680741)
+- [2026-12-07](https://news.cnyes.com/news/print/6683223)
+- [2026-11-15](https://finance.biggo.com.tw/news/TW_3533.TW_2026-11-13)
+- [2026-11-13](https://news.cnyes.com/news/print/6661719)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

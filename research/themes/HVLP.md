@@ -197,3 +197,24 @@ MS p1/p3及全10頁查核仍只有730元外部基準目標、當期252百萬稀�
 - **讀取被擋**：工商時報10/10金居、榮科9月業績報導（HTTP 403），不能排除文中有三廠說法；可讀時只採工廠段落，不引用9月營收。
 - **判定**：沒有偏離，也沒有新的支持或反證。assessment維持unknown，task維持waiting_event；next_check 2026-11-16（Q3財報法定期限11/14是週六）。RC附加澄清：「試產已發生」需公司正式揭露；試產、量產、商轉分開判定；東南亞子公司案在公司說明前不當作三廠時程變更；觀察終點不早於2027-03-31。
 - 證據檔：本機工作包（未入repo）:HVLP/b4/evidence/E-8358-third-plant.md、本機工作包（未入repo）:B4/evidence/H-b4-mechanical-fetch.md；歷史紀錄 history/theme-research/2026-10-12-HVLP-8358-third-plant-check.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+金居公司收入可核，HVLP加工費、銅價與良率不能由合併月營收反推。第三廠2027Q1試產仍須正式裝機、認證及量產驗收。
+
+### Fundamental confirmation / All-company coverage
+- 8358 金居：2026-10營收11.08億元、月增+0.35%、年增+57.95%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654461)。季度稽核：dated_corroboration_partial；[日期來源](https://blog.fugle.tw/post/earnings-call-8358-2026-11-16)（2026-11-18）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-09](https://news.cnyes.com/news/print/6654461)
+- [2026-11-18](https://blog.fugle.tw/post/earnings-call-8358-2026-11-16)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

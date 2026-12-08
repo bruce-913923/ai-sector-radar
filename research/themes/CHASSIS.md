@@ -255,3 +255,27 @@ Yahoo直接TWD平均預估2026／2027為6.35／10.15，各1位分析師，但原
 - **判定**：未見偏離，但未到觀察終點（馬來西亞2026-12-31、美國2027年底），assessment維持unknown，task維持waiting_event。媒體「量產」與官方「試產」用語不同，不升級基準，也不能證明已開始試產；美國產能不計入2026Q4–2027Q3。RC附加澄清：媒體轉述與券商說法只當旁證，驗收須公司正式揭露。
 - **下次檢查**：2026-11-16（Q3財報法定期限11/14為週六）；若公司先公告Q3法說，以先到者為準。
 - 證據檔：本機工作包（未入repo）:CHASSIS/b4/evidence/E-8210-plant-timeline.md；本機工作包（未入repo）:B4/evidence/H-b4-mechanical-fetch.md；歷史紀錄 history/theme-research/2026-10-12-CHASSIS-8210-plant-timeline-check.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+勤誠與晟銘電的機殼、機櫃及L11系統整合收入需要分別驗收；新廠折舊、GPU高價料與良率可能使收入成長未同步轉成毛利率。
+
+### Fundamental confirmation / All-company coverage
+- 8210 勤誠：2026-10營收23.08億元、月增-6.77%、年增+15.80%；日期佐證2026-11-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6648852)。季度稽核：dated_corroboration_partial；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8bca76cf-556c-4d28-8d81-29e9f3a9199b)（2026-11-05）。公司數字不等於題材收入。
+- 3013 晟銘電：2026-10營收9.71億元、月增-11.79%、年增+19.06%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654106)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=d1bfafff-eaf2-40db-ab00-1031e7d576bd)（2026-11-05）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-05](https://news.cnyes.com/news/print/6648852)
+- [2026-11-09](https://news.cnyes.com/news/print/6654106)
+- [2026-11-05](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8bca76cf-556c-4d28-8d81-29e9f3a9199b)
+- [2026-11-05](https://moneydj.com/kmdj/news/newsviewer.aspx?a=d1bfafff-eaf2-40db-ab00-1031e7d576bd)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

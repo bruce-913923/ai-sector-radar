@@ -358,3 +358,38 @@ PHYSICAL_AI-gap-02／03仍進行中。下一次檢查正式交付公告、驗收
 - MoneyDJ 2026-10-01／10-05：媒體稱美系客戶 5 萬顆諧波減速器訂單／出貨規劃；未取得公司原件且屬零組件，不能代替整機台數、驗收或收入。
 
 結論：整機付費首批日期、數量／單位、驗收條件、收入認列與剩餘遞延金額均 `null`，維持 **partial／in_progress**；下一次檢查日 2026-11-15，等待公司直接交付／驗收公告及 Q3 財報。
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+六家公司營收方向分化，群光年減、所羅門前三季本業虧損與業外收益需分開。機器人採用、展示或AI視覺方案不代表已取得可重複付費量產收入。
+
+### Fundamental confirmation / All-company coverage
+- 2359 所羅門：2026-10營收3.61億元、月增+11.04%、年增-8.13%；日期佐證2026-11-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://winvest.tw/News/Detail/97376)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=6a80a99e-7c5f-4b30-9268-90dac6746ea1)（2026-11-11）。公司數字不等於題材收入。
+- 2395 研華：2026-11營收116.94億元、月增+3.16%、年增+97.54%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683176)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6640621)（2026-10-29）。公司數字不等於題材收入。
+- 2233 宇隆：2026-10營收2.83億元、月增-3.79%、年增+8.23%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654020)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6646689)（2026-11-04）。公司數字不等於題材收入。
+- 2385 群光：2026-11營收60.60億元、月增+7.30%、年增-21.64%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683088)。季度稽核：dated_corroboration_partial；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=42253ee9-1633-4cce-9bb9-97080c4134a4)（2026-11-11）。公司數字不等於題材收入。
+- 2049 上銀：2026-11營收29.02億元、月增+1.82%、年增+32.99%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683164)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6655544)（2026-11-10）。公司數字不等於題材收入。
+- 2464 盟立：2026-10營收11.05億元、月增+10.71%、年增+95.99%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655938)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9867568?form=udn_ch2_common3_cate)（2026-11-10）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-07](https://winvest.tw/News/Detail/97376)
+- [2026-12-07](https://news.cnyes.com/news/print/6683176)
+- [2026-11-09](https://news.cnyes.com/news/print/6654020)
+- [2026-12-07](https://news.cnyes.com/news/print/6683088)
+- [2026-12-07](https://news.cnyes.com/news/print/6683164)
+- [2026-11-10](https://news.cnyes.com/news/print/6655938)
+- [2026-11-11](https://moneydj.com/kmdj/news/newsviewer.aspx?a=6a80a99e-7c5f-4b30-9268-90dac6746ea1)
+- [2026-10-29](https://news.cnyes.com/news/print/6640621)
+- [2026-11-04](https://news.cnyes.com/news/print/6646689)
+- [2026-11-11](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=42253ee9-1633-4cce-9bb9-97080c4134a4)
+- [2026-11-10](https://news.cnyes.com/news/print/6655544)
+- [2026-11-10](https://money.udn.com/money/story/5710/9867568?form=udn_ch2_common3_cate)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

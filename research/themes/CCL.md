@@ -492,3 +492,36 @@ CCL-1303-valuation-evidence 與 T_GLASS-1303-valuation-evidence 共用原questio
 NCI明註39% of NYPCB，官方6/30持南電396,486千股／61.36%；列值與官方持股ratio的總股數推算約646.1661／646.1636百萬股均derived，不能作官方南電股數或新目標價。報告後事件只有限旧站查詢，現行MOPS安全頁受阻；情境EPS全部null，完整模型及期後事件排查仍缺。現价引用[2026-10-08快照](https://github.com/bruce-913923/ai-sector-radar/blob/0cb1153eeade9bc8d31210734a4fba8695f54cc3/state/priority-candidates.json)，原估值與16.71倍留valuation_history，未混接新價。
 
 history：history/theme-research/2026-10-12-T_GLASS-company-model-share-audit-114427-73fb7590.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+公司收入與季度獲利支持高速材料需求，但M8/M9/M10等級、基礎建設應用與低損耗分類的分母不同。聯茂官方Q3毛利率34.33%、基礎建設收入占74%，應收244.06億元、存貨88.87億元及短借68.11億元同步增加；不能以毛利擴張單獨證明成本全數轉嫁。
+
+### Fundamental confirmation / All-company coverage
+- 2383 台光電：2026-11營收265.12億元、月增+8.33%、年增+226.13%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680556)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6639510)（2026-10-28）。公司數字不等於題材收入。
+- 6274 台燿：2026-11營收64.11億元、月增-1.04%、年增+111.93%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681160)。季度稽核：cutoff_verification_incomplete；[日期來源](https://stock.ltn.com.tw/article/awvvubgr9ch2)（日期未核足）。公司數字不等於題材收入。
+  - 2026-11-17 FactSet中位數：2026／2027／2028 EPS 41.73／89.61／147.27元；[原表](https://news.cnyes.com/news/print/6665255)。前次日期、樣本與股數未知，change_pct=null，不把預估水準當同口徑上修。
+- 6213 聯茂：2026-11營收63.90億元、月增+5.87%、年增+113.23%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680566)。季度稽核：dated_corroboration_partial；[日期來源](https://ec.ltn.com.tw/article/breakingnews/5631993)（2026-11-06）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026Q3", "revenue_million_twd": 15617, "gross_profit_million_twd": 5361, "gross_margin_pct": 34.33, "operating_profit_million_twd": 4334, "net_income_parent_million_twd": 3058, "basic_eps_twd": 8.41, "source": "https://www.iteqcorp.com/wp-content/uploads/2026/11/2026-Nov_ITEQ_IR-Presentation-中文.pdf", "as_of": "2026-11", "date_precision": "month", "scope": "官方簡報百萬元四捨五入；封面只有Nov 2026，不虛構日；基礎建設占74%不是M9純收入"}
+  - 2026-11-23 FactSet中位數：2026／2027／2028 EPS 23.1／49.55／72.68元；[原表](https://news.cnyes.com/news/print/6670133)。前次日期、樣本與股數未知，change_pct=null，不把預估水準當同口徑上修。
+- 1303 南亞：2026-10營收349.42億元、月增+1.50%、年增+64.59%；日期佐證2026-11-30。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6675668)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5710/9809544?from=edn_newest_index)（2026-10-12）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-04](https://news.cnyes.com/news/print/6680556)
+- [2026-12-05](https://news.cnyes.com/news/print/6681160)
+- [2026-12-04](https://news.cnyes.com/news/print/6680566)
+- [2026-11-30](https://news.cnyes.com/news/print/6675668)
+- [2026-10-28](https://news.cnyes.com/news/print/6639510)
+- [2026-11-06](https://ec.ltn.com.tw/article/breakingnews/5631993)
+- [2026-10-12](https://money.udn.com/money/story/5710/9809544?from=edn_newest_index)
+- [2026-11](https://www.iteqcorp.com/wp-content/uploads/2026/11/2026-Nov_ITEQ_IR-Presentation-中文.pdf)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

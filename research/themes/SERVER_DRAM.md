@@ -325,3 +325,27 @@ SERVER_DRAM-2408-valuation-evidence保留進行中：已完成外部情境採用
 - **valuation（waiting_event／partial）**：Q3股本橋（推算）——UBS 2026平均3,407百萬股較全年基本推算3,356.77高1.50%；Q3 EPS較UBS 3Q26E 26.44低3.93%（費用與稅率，非股數）；UBS 2Q26權益差5,887.5百萬元已數字對帳（推算：UBS於2Q26另扣股利5,135，官方FY2025股利已在Q1認列、Q2保留盈餘變動＝Q2淨利；UBS原件未說明原因）。NTM淨值權重、樂觀BVPS仍未解；麥格理、大和皆單一TP；新增「客戶／策略夥伴入股（協商中）」監控。
 - **FactSet中位數**（鉅亨API，rateDate 10/08）：2026／2027／2028＝74.69／116.41／129.71元；與9/18並列，不計修正率。
 - **下次檢查**：gap-01／02／04與valuation維持2026-10-19（他人既定日期，Supervisor不覆蓋；MOPS會後檔／逐字稿上線、入股或股本事件重訊為事件觸發，可提前）；gap-03、outlook-monitor-01於2026-10-19（或華邦法說日期、TrendForce 10月合約價先到）。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+兩家記憶體廠公司實績與價格循環已有增量，但Server DDR5與其他DRAM、Flash產品分母不同；高收入或全年EPS不能替代Server DRAM占比、LTA與overbooking核查。
+
+### Fundamental confirmation / All-company coverage
+- 2408 南亞科：2026-11營收473.28億元、月增+1.83%、年增+365.43%；日期佐證2026-12-03。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6679522)。季度稽核：dated_corroboration_partial；[日期來源](https://stockfeel.com.tw/%E5%8D%97%E4%BA%9E%E7%A7%91-2408-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83)（2026-10-12）。公司數字不等於題材收入。
+- 2344 華邦電：2026-11營收305.20億元、月增+3.94%、年增+253.67%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680734)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6645294)（2026-11-03）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-03](https://news.cnyes.com/news/print/6679522)
+- [2026-12-04](https://news.cnyes.com/news/print/6680734)
+- [2026-10-12](https://stockfeel.com.tw/%E5%8D%97%E4%BA%9E%E7%A7%91-2408-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83)
+- [2026-11-03](https://news.cnyes.com/news/print/6645294)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

@@ -270,3 +270,36 @@ AI運算效能/功耗要求推動客戶採用先進節點，合格產能與設�
 - 凱基聲明：原列2026-10-05，HTML無頁碼；聲明段落為10/5而非同頁10/8附件：https://www.sitca.org.tw/ROC/MemNews/MN1001.aspx?PGMID=MN01
 - 原媒體2026-10-02：https://technews.tw/2026/10/02/kgi-gives-tsmc-a-target-price-of-nt3200/
 - 凱基入口查核：https://investment.kgisia.com.tw/portal/Report/Index
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+先進製程需求與股價降溫分開；台積電合併收入不能拆成N2、CoWoS或HBM收入，海外成本及出口審查的實際影響仍須公司揭露。
+
+### Fundamental confirmation / All-company coverage
+- 2330 台積電：2026-10營收5868.90億元、月增+14.65%、年增+59.70%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655580)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6656875)（2026-11-10）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6655580)
+- [2026-11-10](https://news.cnyes.com/news/print/6656875)
+- [2026-12-05](https://www.cna.com.tw/news/afe/202612050183.aspx)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
+
+
+### 12/8 追加季度原件與到期待辦驗收
+
+實查 2026-12-08T11:04:35+08:00，截止仍為12/7。
+
+台積電10/15正式驗收Q3：美元營收467.2億超過7/16指引上緣458億，毛利66.4%落在65–67%內；N2晶圓收入8%高於Q2 3%。Q4收入523–543億與毛利65–67%是指引，非已實現。毛利季降1.3ppt沒有完整N2／海外廠／匯率橋接，不能通案歸因；Q3亦低於10/6大摩原模型毛利67.5%及EPS30.74。
+
+- {"period": "2026Q3", "as_of": "2026-10-15", "source": "https://pr.tsmc.com/english/news/3346", "revenue_million_twd": 1494240, "revenue_million_usd": 46720, "gross_margin_pct": 66.4, "operating_margin_pct": 58.7, "diluted_eps_twd": 29.43, "wafer_revenue_mix_pct": {"N2": 8, "N3": 33, "N5": 28, "N7": 10}, "note": "官方頁面Issued on與正文均10/15；機器metadata誤為1970不採。Q3美元收入467.2億高於7/16指引446–458億，毛利66.4%在65–67%內；Q4收入523–543億、毛利65–67%為指引，非實績。", "checked_at": "2026-12-08T11:04:35+08:00"}
+
+台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。

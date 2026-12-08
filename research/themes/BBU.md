@@ -264,3 +264,30 @@ p31附注二二金額單位為新台幣仟元：
 [8/7公司澄清](https://anuenews.cnyes.com/news/print/6564115)仍是反證：媒體所述全年創高與2027成長為法人自行推估，非公司財測。
 
 下一步取得H1純BBU收入／占比、BBU資料表、型號安規證書與客戶驗收日期。下次研究安排2026-10-13；公司披露日期未知，不把研究日期寫成公司事件。此批以外5個BBU未結案task及3211／4931在本task內的缺口未處理。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+AES、順達與新盛力11月方向分化；順達月增但年減，不能以題材總需求掩蓋。BBU純收入、電芯採購、認證、資本投入與收款仍須各自核查。
+
+### Fundamental confirmation / All-company coverage
+- 6781 AES-KY：2026-11營收18.50億元、月增+3.88%、年增+25.01%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681196)。季度稽核：dated_corroboration_partial；[日期來源](https://finance.biggo.com.tw/news/TW_6781.TW_2026-11-06)（2026-11-06）。公司數字不等於題材收入。
+- 3211 順達：2026-11營收12.05億元、月增+45.51%、年增-18.88%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6682722)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/11074/9847570)（2026-10-30）。公司數字不等於題材收入。
+- 4931 新盛力：2026-11營收5.52億元、月增+2.25%、年增+97.74%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683243)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=8d5d7d43-bb81-4a17-9bea-4ab794355346)（2026-11-24）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-05](https://news.cnyes.com/news/print/6681196)
+- [2026-12-07](https://news.cnyes.com/news/print/6682722)
+- [2026-12-07](https://news.cnyes.com/news/print/6683243)
+- [2026-11-06](https://finance.biggo.com.tw/news/TW_6781.TW_2026-11-06)
+- [2026-10-30](https://money.udn.com/money/story/11074/9847570)
+- [2026-11-24](https://moneydj.com/KMDJ/News/NewsViewer.aspx?a=8d5d7d43-bb81-4a17-9bea-4ab794355346)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

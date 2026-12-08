@@ -279,3 +279,29 @@ H1營業現金流36.095億元，較同期淨利29.636億元高；購置設備1.1
 2026-10-12 monitor：裕民官網9/15永豐金Q3論壇清單可驗活動日期，但IMG001741原PDF取件逾時，未把受阻寫成未披露；9/14及9/29市場spot二手報告只作背景且明確排除actual TCE。沒有新同期間公司實現TCE/船日分母，維持at_risk + waiting_event。
 
 歷史增量：history/theme-research/2026-10-12-BULK_SHIPPING-bulk-monitor-round2.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+三家公司營收已更新；運價、租約覆蓋、船型與賣船利益仍須分開。BDI或單月營收上升不直接代表已鎖定未來獲利與現金流。
+
+### Fundamental confirmation / All-company coverage
+- 2606 裕民：2026-10營收21.77億元、月增+21.02%、年增+56.87%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655827)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/2606/earnings-calls/434)（日期未核足）。公司數字不等於題材收入。
+- 2637 慧洋-KY：2026-11營收21.70億元、月增-3.75%、年增+30.15%；日期佐證2026-12-03。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_1.html)；[發布日期佐證](https://news.cnyes.com/news/print/6679525)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=1ece875f-32d6-4c6b-9b40-35b275bbe55e)（2026-11-13）。公司數字不等於題材收入。
+- 5608 四維航：2026-11營收3.86億元、月增-0.91%、年增+36.11%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683271)。季度稽核：dated_corroboration_partial；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4d4b95a8-6a70-45c7-96e1-e21c37b5d71a)（2026-11-10）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6655827)
+- [2026-12-03](https://news.cnyes.com/news/print/6679525)
+- [2026-12-07](https://news.cnyes.com/news/print/6683271)
+- [2026-11-13](https://moneydj.com/kmdj/news/newsviewer.aspx?a=1ece875f-32d6-4c6b-9b40-35b275bbe55e)
+- [2026-11-10](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4d4b95a8-6a70-45c7-96e1-e21c37b5d71a)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

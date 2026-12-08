@@ -505,3 +505,28 @@ last_checked_at=2026-10-11T22:13:39.000+08:00；三父task next_check_at=2026-10
 - [MoneyDJ（2026-09-14）](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e1fcf0b0-e869-44be-8d2f-a2a7f7d5bc32)重申50m／月與capex；[台視轉載（2026-09-22）](https://www.ttv.com.tw/finance/view/092026221027D90445CCA4E745ABA24B6996B326323893EC/587)稱Q4起才討論2027–2029客戶配置，再依訂單決定設備投資。結案需有設備驗收、試產良率、連續2–3個月實際50m及2027客戶長約／最低量／預付款或不可撤銷訂單與取消補償。
 
 本批查核時間：2026-10-12T02:02:10+08:00；下一次研究重查：2026-10-19。來源、未知值與狀態同步於 `state/research-queue.json`、`state/theme-research.json`；另新增唯一 append-only history。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+欣興、南電、景碩的合併收入延續，但高階ABF、BT及光學混合口徑不能直接橫比。欣興前三季EPS17.85元是實績；原2027產能預約、經常性利益、股數與估值假設仍須逐一驗收。
+
+### Fundamental confirmation / All-company coverage
+- 3037 欣興：2026-10營收189.86億元、月增+1.79%、年增+67.61%；日期佐證2026-11-06。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6651070)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6638686)（2026-10-27）。公司數字不等於題材收入。
+- 8046 南電：2026-11營收66.88億元、月增+6.34%、年增+89.22%；日期佐證2026-12-03。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6679528)。季度稽核：cutoff_verification_incomplete；[日期來源](https://augustine.website/n-p-c-8046-2026q3-earnings)（2026-11-06）。公司數字不等於題材收入。
+- 3189 景碩：2026-11營收54.72億元、月增+1.94%、年增+55.39%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681309)。季度稽核：cutoff_verification_incomplete；[日期來源](https://finance.biggo.com.tw/quote/3189.TW/earnings-call/TW_3189.TW_2026-11-24)（2026-11-24）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-06](https://news.cnyes.com/news/print/6651070)
+- [2026-12-03](https://news.cnyes.com/news/print/6679528)
+- [2026-12-05](https://news.cnyes.com/news/print/6681309)
+- [2026-10-27](https://news.cnyes.com/news/print/6638686)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

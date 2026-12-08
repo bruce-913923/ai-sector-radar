@@ -811,3 +811,38 @@ p36明示股票股利基準日7/29，比較期EPS追溯調整：2025H1基本13.1
 本批共3 task scopes：6139 outlook monitor unknown/waiting_event；gap03日期澄清及gap04既有model補錄皆partial/in_progress。0 EPS新增、0 resolved；保留各task原status、next_check、result/history前綴與所有既有primary模型。
 
 歷史增量：history/theme-research/2026-10-12-FAB_ENGINEERING-fab-monitor-final.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+七家公司工程收入更新不能替代在手訂單轉換、合約資產與現金回收。和淞Q3原件與截止日前數字仍未取得，保留Unknown；不能以工程認列時點差異排名AI純度。
+
+### Fundamental confirmation / All-company coverage
+- 2404 漢唐：2026-10營收97.76億元、月增+19.68%、年增+55.99%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656327)。季度稽核：cutoff_verification_incomplete；[日期來源](https://augustine.website/uis-2404-2026q3-earnings)（2026-11-21）。公司數字不等於題材收入。
+- 6139 亞翔：2026-10營收114.96億元、月增+7.47%、年增+62.59%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656370)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5607/9865394)（2026-11-09）。公司數字不等於題材收入。
+- 5536 聖暉*：2026-10營收51.08億元、月增-7.35%、年增+59.55%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655063)。季度稽核：cutoff_verification_incomplete；[日期來源](https://ctee.com.tw/topic/stock-fs-2026q3/20261028700525-431501)（日期未核足）。公司數字不等於題材收入。
+- 6691 洋基工程：2026-10營收47.23億元、月增+2.79%、年增+136.25%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653816)。季度稽核：cutoff_verification_incomplete；[日期來源](https://gate.com/zh-tw/news/detail/yankee-engineering-order-backlog-hits-63b-twd-targets-revenue-doubling-in-25498258)（日期未核足）。公司數字不等於題材收入。
+- 6196 帆宣：2026-11營收78.07億元、月增+6.44%、年增+43.15%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683222)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=6bc2a79a-31c8-458f-ab9b-87963e8a49dc)（2026-11-06）。公司數字不等於題材收入。
+- 6944 兆聯實業：2026-10營收25.83億元、月增-1.84%、年增+68.74%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654412)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=b399e0c6-c453-4c1e-aa22-734379c5b669)（2026-11-05）。公司數字不等於題材收入。
+- 6826 和淞：2026-10營收26.57億元、月增+21.98%、年增+127.61%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/rotc/t21sc03_115_10_0.html)；[發布日期佐證](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%92%8C%E6%B7%9E-2026%E5%B9%B410%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B626-57%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E127-092336099.html)。季度稽核：cutoff_verification_incomplete；[日期來源](https://signova.tw/stock/6826)（日期未核足）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6656327)
+- [2026-11-10](https://news.cnyes.com/news/print/6656370)
+- [2026-11-10](https://news.cnyes.com/news/print/6655063)
+- [2026-11-09](https://news.cnyes.com/news/print/6653816)
+- [2026-12-07](https://news.cnyes.com/news/print/6683222)
+- [2026-11-09](https://news.cnyes.com/news/print/6654412)
+- [2026-11-09](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%92%8C%E6%B7%9E-2026%E5%B9%B410%E6%9C%88%E5%90%88%E4%BD%B5%E7%87%9F%E6%94%B626-57%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E127-092336099.html)
+- [2026-11-09](https://money.udn.com/money/story/5607/9865394)
+- [2026-11-06](https://moneydj.com/kmdj/news/newsviewer.aspx?a=6bc2a79a-31c8-458f-ab9b-87963e8a49dc)
+- [2026-11-05](https://moneydj.com/kmdj/news/newsviewer.aspx?a=b399e0c6-c453-4c1e-aa22-734379c5b669)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

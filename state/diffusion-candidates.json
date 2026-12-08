@@ -1,32 +1,185 @@
 {
   "schema_version": "1.1",
-  "as_of": "2026-10-16",
+  "as_of": "2026-12-07",
   "market": "TW",
-  "source_active_as_of": "2026-10-16",
-  "rotation_as_of": "2026-10-16",
+  "source_active_as_of": "2026-12-07",
+  "rotation_as_of": "2026-12-07",
   "methodology": "registry/methodology.md",
   "theme_scans": [
     {
-      "theme_id": "T_GLASS",
+      "theme_id": "AI_ASIC",
       "scan_status": "Deferred",
       "market_status": "Confirmed",
       "leader": {
-        "ticker": "1815",
-        "name": "富喬",
-        "repo_price_state": "READY"
+        "ticker": "3661",
+        "name": "世芯-KY",
+        "role": "Leader"
       },
-      "role_map": {
-        "leader": "1815 富喬",
-        "indicator": "5340 建榮（特殊玻纖小批／設備）",
-        "primary_beneficiary": null,
-        "secondary_beneficiary": "1802 台玻／5340 建榮／5475 德宏",
-        "supply_chain_watch": "1303 南亞"
+      "leader_check": "Partial",
+      "trigger_reason": "世芯20D原始價格+31.35%、相對TWII+38.01個百分點；創意5D+15.46%，三家已有不同專案主受惠機制。聯發科5D落後，但僅共同AI需求，不證明世芯訂單移轉；不把已列primary重複包裝為補漲。",
+      "diffusion_state": "沒有足以新立A/B的額外公司；C類亦不補數量",
+      "candidate_conclusion": "世芯20D原始價格+31.35%、相對TWII+38.01個百分點；創意5D+15.46%，三家已有不同專案主受惠機制。聯發科5D落後，但僅共同AI需求，不證明世芯訂單移轉；不把已列primary重複包裝為補漲。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00",
+      "sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json",
+        "https://news.cnyes.com/news/print/6657202",
+        "https://money.udn.com/money/story/5710/9925687?from=edn_subcatelist_cate",
+        "https://news.cnyes.com/news/print/6657018"
+      ],
+      "company_price_comparison": [
+        {
+          "ticker": "3661",
+          "as_of": "2026-12-07",
+          "close": 4085.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": 3.42,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": 8.85,
+          "return_20d_pct": 31.35,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 38.01,
+          "return_60d_pct": 1.36,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": 19.2
+        },
+        {
+          "ticker": "3443",
+          "as_of": "2026-12-07",
+          "close": 6460.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": 15.46,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": 20.89,
+          "return_20d_pct": -3.65,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 3.01,
+          "return_60d_pct": 8.39,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": 26.22
+        },
+        {
+          "ticker": "2454",
+          "as_of": "2026-12-07",
+          "close": 3725.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": -6.76,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": -1.33,
+          "return_20d_pct": 0.0,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 6.66,
+          "return_60d_pct": -20.91,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": -3.08
+        }
+      ]
+    },
+    {
+      "theme_id": "AI_NETWORKING",
+      "scan_status": "Deferred",
+      "market_status": "Confirmed",
+      "leader": {
+        "ticker": "2345",
+        "name": "智邦",
+        "role": "Leader"
       },
-      "trigger_reason": "富喬有5%配股及跨期價格口徑待核，本批不採其20日／60日衍生報酬與其他公司比較；未建立可比價格的持續龍頭先行。低Dk、低CTE、石英布與南亞混合電子材料分母亦不同，不能只按同題材漲幅建立A/B。",
-      "leader_check": "Unverified",
-      "diffusion_state": "初次Active複核：龍頭可比價格與同材料路線的獲利敏感度尚未核足。",
-      "candidate_conclusion": "沒有A／B新增；不因價格落後或共有玻纖名稱而升級。既有小批／認證與材料別收入、毛利缺口保留。",
-      "reviewed_at": "2026-10-16"
+      "leader_check": "Not Confirmed",
+      "trigger_reason": "智邦與啟碁5D分別-9.84%／-8.33%，均落後TWII -5.43%；高60D相對強度不等於當期龍頭先行，暫緩新增A/B。",
+      "diffusion_state": "沒有足以新立A/B的額外公司；C類亦不補數量",
+      "candidate_conclusion": "智邦與啟碁5D分別-9.84%／-8.33%，均落後TWII -5.43%；高60D相對強度不等於當期龍頭先行，暫緩新增A/B。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00",
+      "sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json",
+        "https://news.cnyes.com/news/print/6683171",
+        "https://news.cnyes.com/news/print/6651340"
+      ],
+      "company_price_comparison": [
+        {
+          "ticker": "2345",
+          "as_of": "2026-12-07",
+          "close": 1455.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": -9.84,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": -4.41,
+          "return_20d_pct": 3.56,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 10.22,
+          "return_60d_pct": -25.58,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": -7.74
+        },
+        {
+          "ticker": "6285",
+          "as_of": "2026-12-07",
+          "close": 198.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": -8.33,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": -2.9,
+          "return_20d_pct": 9.7,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 16.36,
+          "return_60d_pct": -16.1,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": 1.73
+        }
+      ]
     },
     {
       "theme_id": "CCL",
@@ -35,57 +188,126 @@
       "leader": {
         "ticker": "2383",
         "name": "台光電",
-        "repo_price_state": "轉弱"
+        "role": "Leader"
       },
-      "role_map": {
-        "leader": "2383 台光電",
-        "indicator": "6274 台燿（M8/M9出貨 / 高階材料 mix）",
-        "primary_beneficiary": "6274 台燿",
-        "secondary_beneficiary": "6213 聯茂",
-        "supply_chain_watch": "1303 南亞"
-      },
-      "trigger_reason": "10/16台光電20日+0.98%，低於台燿+17.88%、聯茂+49.13%、南亞+38.60%；台光電近5日-13.92%。尚無龍頭先行證據，不能把其他股票較強認定為A/B補漲。 所列為原始收盤價變化，非調整後／含息總報酬，公司行動未全面獨立核驗。",
-      "leader_check": "Not passed",
-      "deferred_names": [
+      "leader_check": "Not Confirmed",
+      "trigger_reason": "聯茂5D+18.12%、60D+3.53%，領先台光電+1.51%／-24.63%；原Leader並非可比期間持續領先。台燿5D-6.75%且20D-22.45%，不能用價格落後必補漲。",
+      "diffusion_state": "沒有足以新立A/B的額外公司；C類亦不補數量",
+      "candidate_conclusion": "聯茂5D+18.12%、60D+3.53%，領先台光電+1.51%／-24.63%；原Leader並非可比期間持續領先。台燿5D-6.75%且20D-22.45%，不能用價格落後必補漲。",
+      "reviewed_at": "2026-12-08T11:04:34+08:00",
+      "sources": [
+        "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json",
+        "https://news.cnyes.com/news/print/6680556",
+        "https://news.cnyes.com/news/print/6681160",
+        "https://news.cnyes.com/news/print/6680566",
+        "https://news.cnyes.com/news/print/6675668"
+      ],
+      "company_price_comparison": [
+        {
+          "ticker": "2383",
+          "as_of": "2026-12-07",
+          "close": 4025.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": 1.51,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": 6.94,
+          "return_20d_pct": -1.11,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 5.56,
+          "return_60d_pct": -24.63,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": -6.79
+        },
         {
           "ticker": "6274",
-          "name": "台燿",
-          "reason": "尚未建立龍頭持續領先與未反映的公司獲利／估值證據，保留研究。"
+          "as_of": "2026-12-07",
+          "close": 746.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": -6.75,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": -1.32,
+          "return_20d_pct": -22.45,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": -15.79,
+          "return_60d_pct": -44.54,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": -26.7
         },
         {
           "ticker": "6213",
-          "name": "聯茂",
-          "reason": "尚未建立龍頭持續領先與未反映的公司獲利／估值證據，保留研究。"
+          "as_of": "2026-12-07",
+          "close": 528.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": 18.12,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": 23.55,
+          "return_20d_pct": -0.56,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": 6.1,
+          "return_60d_pct": 3.53,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": 21.36
         },
         {
           "ticker": "1303",
-          "name": "南亞",
-          "reason": "尚未建立龍頭持續領先與未反映的公司獲利／估值證據，保留研究。"
+          "as_of": "2026-12-07",
+          "close": 237.0,
+          "close_as_of": "2026-12-07",
+          "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "path": "data/market_history.json",
+              "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+            }
+          ],
+          "return_5d_pct": -8.49,
+          "return_5d_start_date": "2026-11-30",
+          "twii_return_5d_pct": -5.43,
+          "relative_to_twii_5d_pct_point": -3.06,
+          "return_20d_pct": -9.89,
+          "return_20d_start_date": "2026-11-09",
+          "twii_return_20d_pct": -6.66,
+          "relative_to_twii_20d_pct_point": -3.22,
+          "return_60d_pct": 0.85,
+          "return_60d_start_date": "2026-09-08",
+          "twii_return_60d_pct": -17.83,
+          "relative_to_twii_60d_pct_point": 18.68
         }
-      ],
-      "reviewed_at": "2026-10-16",
-      "candidate_conclusion": "當期無可靠新增A／B／C擴散候選；保留公司研究。"
-    },
-    {
-      "theme_id": "MLCC",
-      "scan_status": "Deferred",
-      "market_status": "Confirmed",
-      "leader": {
-        "ticker": "2327",
-        "name": "國巨",
-        "repo_price_state": "轉弱"
-      },
-      "role_map": {
-        "leader": "2327 國巨",
-        "indicator": "2492 華新科",
-        "primary_beneficiary": null,
-        "secondary_beneficiary": "2492 華新科",
-        "supply_chain_watch": "4760 勤凱"
-      },
-      "trigger_reason": "國巨存在股本／面額與跨期價格可比性限制，本批不採其20日／60日衍生報酬與華新科、勤凱直接比較。國巨現價在月線下，同組表現分化；尚未證明可比口徑的龍頭先行，毛利與收現反證亦未解除。",
-      "leader_check": "Unverified",
-      "candidate_conclusion": "當期無可靠新增A／B／C擴散候選；保留公司研究。",
-      "reviewed_at": "2026-10-16"
+      ]
     }
   ],
   "candidates": [],
@@ -95,18 +317,13 @@
     "downgraded": [],
     "removed": [],
     "deferred": [
-      "T_GLASS：富喬有5%配股及跨期價格口徑待核，本批不採其20日／60日衍生報酬與其他公司比較；未建立可比價格的持續龍頭先行。低Dk、低CTE、石英布與南亞混合電子材料分母亦不同，不能只按同題材漲幅建立A/B。",
-      "CCL：10/16台光電20日+0.98%，低於台燿+17.88%、聯茂+49.13%、南亞+38.60%；台光電近5日-13.92%。尚無龍頭先行證據，不能把其他股票較強認定為A/B補漲。 所列為原始收盤價變化，非調整後／含息總報酬，公司行動未全面獨立核驗。",
-      "MLCC：國巨存在股本／面額與跨期價格可比性限制，本批不採其20日／60日衍生報酬與華新科、勤凱直接比較。國巨現價在月線下，同組表現分化；尚未證明可比口徑的龍頭先行，毛利與收現反證亦未解除。"
+      "AI_ASIC：世芯20D原始價格+31.35%、相對TWII+38.01個百分點；創意5D+15.46%，三家已有不同專案主受惠機制。聯發科5D落後，但僅共同AI需求，不證明世芯訂單移轉；不把已列primary重複包裝為補漲。",
+      "AI_NETWORKING：智邦與啟碁5D分別-9.84%／-8.33%，均落後TWII -5.43%；高60D相對強度不等於當期龍頭先行，暫緩新增A/B。",
+      "CCL：聯茂5D+18.12%、60D+3.53%，領先台光電+1.51%／-24.63%；原Leader並非可比期間持續領先。台燿5D-6.75%且20D-22.45%，不能用價格落後必補漲。"
     ],
-    "upstream_coverage_gap": [
-      "T_GLASS各材料量產、毛利與現金轉換尚未逐家公司完整驗收；該缺口不由相對價格補足。"
-    ],
-    "universe_change": {
-      "added_theme": "T_GLASS",
-      "removed_theme": "ABF",
-      "reason": "依10/16經複核Active研究主線變更，舊snapshot與所有底稿保留。"
-    }
+    "universe_change": [
+      "T_GLASS／MLCC退出；AI_ASIC／AI_NETWORKING進入，歷史保留。"
+    ]
   },
   "counts": {
     "A": 0,
@@ -115,10 +332,11 @@
   },
   "notes": "僅分析當期Active Themes；沒有可靠新增擴散證據時不硬湊候選。",
   "price_source": {
-    "as_of": "2026-10-16",
-    "url": "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json",
-    "return_basis": "原始收盤價比較，非調整後／含息總報酬；20期起點2026-09-15、5期起點2026-10-08。國巨／富喬股本及公司行動可比性未核，未採其跨期衍生報酬。"
+    "as_of": "2026-12-07",
+    "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json",
+    "return_basis": "原始收盤價，非公司行動調整後總報酬"
   },
-  "previous_as_of": "2026-10-07",
-  "review_scope": "三個Active龍頭相對價格與最新既有公司研究皆已讀；領頭條件未通過，因此未進行新的全供應鏈A/B公司逐項授益確認。不是宣稱不存在未來擴散。"
+  "previous_as_of": "2026-10-16",
+  "review_scope": "三個Active逐家價格、收入與可核商業原件已比對。未新增A/B/C，並非宣稱產業不存在擴散。",
+  "updated_at": "2026-12-08T11:04:34+08:00"
 }

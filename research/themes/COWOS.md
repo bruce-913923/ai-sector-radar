@@ -359,3 +359,39 @@ LEAP packaging/testing納入排除、Q2/H1原單位實績、與ATM及CoWoS委外
 2026-10-12日期元資料澄清：本輪只追加4筆日期元資料澄清：既有動態頁的2026-10-12是查核／取讀日，不是已核發布日。4筆publication_date均未知（null）；TSMC行事曆event_date保留2026-10-15、14:00台北，Latest News與ASE Press Room的check-type event_date為null；SPIL milestone event_date為null、僅保留event_year=2026。未保存原HTML，不新增原件核實宣稱；沒有重新收證或新增交付。原baseline、RC、evidence、history、排程及unknown/waiting_event判定保留。
 
 歷史增量：history/theme-research/2026-10-12-COWOS-cowos-date-clarification.json。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+台積電及日月光公司層級成長支持需求背景，但晶圓製程、封測與EMS分母不同。產能投資與合作公告不能替代可交付CoWoS有效產出及封裝專屬利潤。
+
+### Fundamental confirmation / All-company coverage
+- 2330 台積電：2026-10營收5868.90億元、月增+14.65%、年增+59.70%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655580)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6656875)（2026-11-10）。公司數字不等於題材收入。
+- 3711 日月光投控：2026-10營收886.15億元、月增+0.55%、年增+47.12%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656350)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6640534)（2026-10-29）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-10](https://news.cnyes.com/news/print/6655580)
+- [2026-11-10](https://news.cnyes.com/news/print/6656350)
+- [2026-11-10](https://news.cnyes.com/news/print/6656875)
+- [2026-10-29](https://news.cnyes.com/news/print/6640534)
+- [2026-12-05](https://www.cna.com.tw/news/afe/202612050183.aspx)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
+
+
+### 12/8 追加季度原件與到期待辦驗收
+
+實查 2026-12-08T11:04:35+08:00，截止仍為12/7。
+
+台積電公司合併季度結果不能換算本題材專屬收入或產能。
+
+- {"period": "2026Q3", "as_of": "2026-10-15", "source": "https://pr.tsmc.com/english/news/3346", "revenue_million_twd": 1494240, "revenue_million_usd": 46720, "gross_margin_pct": 66.4, "operating_margin_pct": 58.7, "diluted_eps_twd": 29.43, "wafer_revenue_mix_pct": {"N2": 8, "N3": 33, "N5": 28, "N7": 10}, "note": "官方頁面Issued on與正文均10/15；機器metadata誤為1970不採。Q3美元收入467.2億高於7/16指引446–458億，毛利66.4%在65–67%內；Q4收入523–543億、毛利65–67%為指引，非實績。", "checked_at": "2026-12-08T11:04:35+08:00"}
+
+台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-10-16",
-  "previous_as_of": "2026-10-07",
+  "as_of": "2026-12-07",
+  "previous_as_of": "2026-10-16",
   "market": "TW",
   "methodology": "registry/methodology.md#expectation-gap",
   "source_universe": {
@@ -13,15 +13,11 @@
       "B Early Fundamental Confirmation"
     ],
     "active_theme_ids": [
-      "T_GLASS",
-      "MLCC",
+      "AI_ASIC",
+      "AI_NETWORKING",
       "CCL"
     ],
-    "notes": [
-      "依10/16 Active納入T_GLASS富喬、MLCC國巨及CCL台光電；三者為registry／theme-research明確Leader。",
-      "A/B擴散候選為0；High Beta及供應鏈watch不自動視為Primary Beneficiary。",
-      "ABF退出當期Active，欣興與南電退出現行預期差宇宙，原評估保留歷史；未宣稱公司論點失效。"
-    ]
+    "notes": "新增AI_ASIC primary有官方商業原件；無A/B額外納入，不擴成全市場便宜股篩選。"
   },
   "classifications": [
     "Positive Gap",
@@ -32,6 +28,293 @@
   ],
   "candidates": [
     {
+      "ticker": "3661",
+      "company_name": "世芯-KY",
+      "theme_id": "AI_ASIC",
+      "role": "Leader",
+      "valuation_history": [],
+      "classification": "Insufficient Data",
+      "previous_classification": null,
+      "fundamental_momentum": {
+        "summary": "雲端客製晶片已出現量產收入證據：創意10月Turnkey占82%，聯發科10/30確認9月開始小量出貨；2027約160億美元目標及2028Q1第二專案是管理層展望。不同CSP專案、NRE及量產收入的毛利槓桿不能混同；世芯、創意當年EPS預估亦有下修。 3661 世芯-KY：2026-10營收102.60億元、月增+2.82%、年增+515.80%；日期佐證2026-11-10",
+        "as_of": "2026-11-10",
+        "reviewed_at": "2026-12-08T11:04:34+08:00",
+        "sources": [
+          "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_1.html",
+          "https://news.cnyes.com/news/print/6657202",
+          "https://news.cnyes.com/news/print/6670093"
+        ]
+      },
+      "price_reaction": {
+        "as_of": "2026-12-07",
+        "close": 4085.0,
+        "close_as_of": "2026-12-07",
+        "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+        "sources": [
+          {
+            "date": "2026-12-07",
+            "path": "data/market_history.json",
+            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+          }
+        ],
+        "return_5d_pct": 3.42,
+        "return_5d_start_date": "2026-11-30",
+        "twii_return_5d_pct": -5.43,
+        "relative_to_twii_5d_pct_point": 8.85,
+        "return_20d_pct": 31.35,
+        "return_20d_start_date": "2026-11-09",
+        "twii_return_20d_pct": -6.66,
+        "relative_to_twii_20d_pct_point": 38.01,
+        "return_60d_pct": 1.36,
+        "return_60d_start_date": "2026-09-08",
+        "twii_return_60d_pct": -17.83,
+        "relative_to_twii_60d_pct_point": 19.2
+      },
+      "valuation": {
+        "as_of": "2026-12-07",
+        "current_price": 4085.0,
+        "price_as_of": "2026-12-07",
+        "forward_eps": 219.12,
+        "forward_eps_year": 2027,
+        "forward_pe": 18.64,
+        "forward_eps_source": "https://news.cnyes.com/news/print/6670093",
+        "forward_eps_as_of": "2026-11-23",
+        "historical_pe_range": null,
+        "peer_pe_range": null,
+        "fair_value": null,
+        "verification": "Insufficient Data",
+        "note": "參考倍數只用當日股價除以有日期預估，非合理倍數；未核未來股數、當前歷史／同業範圍及公司行動，不由舊目標價推低估。較早模型保留valuation_history。"
+      },
+      "crowding_expectation": {
+        "as_of": "2026-12-07",
+        "status": "unknown",
+        "summary": "已有官方法人股數與成交注意，但無可比持倉擁擠度，不由敘事推精確分數",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json"
+        ]
+      },
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "3443",
+      "company_name": "創意",
+      "theme_id": "AI_ASIC",
+      "role": "Primary Beneficiary",
+      "valuation_history": [],
+      "classification": "Insufficient Data",
+      "previous_classification": null,
+      "fundamental_momentum": {
+        "summary": "雲端客製晶片已出現量產收入證據：創意10月Turnkey占82%，聯發科10/30確認9月開始小量出貨；2027約160億美元目標及2028Q1第二專案是管理層展望。不同CSP專案、NRE及量產收入的毛利槓桿不能混同；世芯、創意當年EPS預估亦有下修。 3443 創意：2026-11營收86.01億元、月增+1.99%、年增+118.52%；日期佐證2026-12-07",
+        "as_of": "2026-12-07",
+        "reviewed_at": "2026-12-08T11:04:34+08:00",
+        "sources": [
+          "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "https://money.udn.com/money/story/5710/9925687?from=edn_subcatelist_cate",
+          "https://news.cnyes.com/news/print/6679998"
+        ]
+      },
+      "price_reaction": {
+        "as_of": "2026-12-07",
+        "close": 6460.0,
+        "close_as_of": "2026-12-07",
+        "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+        "sources": [
+          {
+            "date": "2026-12-07",
+            "path": "data/market_history.json",
+            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+          }
+        ],
+        "return_5d_pct": 15.46,
+        "return_5d_start_date": "2026-11-30",
+        "twii_return_5d_pct": -5.43,
+        "relative_to_twii_5d_pct_point": 20.89,
+        "return_20d_pct": -3.65,
+        "return_20d_start_date": "2026-11-09",
+        "twii_return_20d_pct": -6.66,
+        "relative_to_twii_20d_pct_point": 3.01,
+        "return_60d_pct": 8.39,
+        "return_60d_start_date": "2026-09-08",
+        "twii_return_60d_pct": -17.83,
+        "relative_to_twii_60d_pct_point": 26.22
+      },
+      "valuation": {
+        "as_of": "2026-12-07",
+        "current_price": 6460.0,
+        "price_as_of": "2026-12-07",
+        "forward_eps": 165.55,
+        "forward_eps_year": 2027,
+        "forward_pe": 39.02,
+        "forward_eps_source": "https://news.cnyes.com/news/print/6679998",
+        "forward_eps_as_of": "2026-12-04",
+        "historical_pe_range": null,
+        "peer_pe_range": null,
+        "fair_value": null,
+        "verification": "Insufficient Data",
+        "note": "參考倍數只用當日股價除以有日期預估，非合理倍數；未核未來股數、當前歷史／同業範圍及公司行動，不由舊目標價推低估。較早模型保留valuation_history。"
+      },
+      "crowding_expectation": {
+        "as_of": "2026-12-07",
+        "status": "unknown",
+        "summary": "已有官方法人股數與成交注意，但無可比持倉擁擠度，不由敘事推精確分數",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json"
+        ]
+      },
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "2454",
+      "company_name": "聯發科",
+      "theme_id": "AI_ASIC",
+      "role": "Primary Beneficiary",
+      "valuation_history": [],
+      "classification": "Insufficient Data",
+      "previous_classification": null,
+      "fundamental_momentum": {
+        "summary": "雲端客製晶片已出現量產收入證據：創意10月Turnkey占82%，聯發科10/30確認9月開始小量出貨；2027約160億美元目標及2028Q1第二專案是管理層展望。不同CSP專案、NRE及量產收入的毛利槓桿不能混同；世芯、創意當年EPS預估亦有下修。 2454 聯發科：2026-10營收550.26億元、月增-0.67%、年增+5.76%；日期佐證2026-11-10",
+        "as_of": "2026-11-10",
+        "reviewed_at": "2026-12-08T11:04:34+08:00",
+        "sources": [
+          "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
+          "https://news.cnyes.com/news/print/6657018",
+          "https://news.cnyes.com/news/print/6676443"
+        ]
+      },
+      "price_reaction": {
+        "as_of": "2026-12-07",
+        "close": 3725.0,
+        "close_as_of": "2026-12-07",
+        "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+        "sources": [
+          {
+            "date": "2026-12-07",
+            "path": "data/market_history.json",
+            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+          }
+        ],
+        "return_5d_pct": -6.76,
+        "return_5d_start_date": "2026-11-30",
+        "twii_return_5d_pct": -5.43,
+        "relative_to_twii_5d_pct_point": -1.33,
+        "return_20d_pct": 0.0,
+        "return_20d_start_date": "2026-11-09",
+        "twii_return_20d_pct": -6.66,
+        "relative_to_twii_20d_pct_point": 6.66,
+        "return_60d_pct": -20.91,
+        "return_60d_start_date": "2026-09-08",
+        "twii_return_60d_pct": -17.83,
+        "relative_to_twii_60d_pct_point": -3.08
+      },
+      "valuation": {
+        "as_of": "2026-12-07",
+        "current_price": 3725.0,
+        "price_as_of": "2026-12-07",
+        "forward_eps": 152.44,
+        "forward_eps_year": 2027,
+        "forward_pe": 24.44,
+        "forward_eps_source": "https://news.cnyes.com/news/print/6676443",
+        "forward_eps_as_of": "2026-12-01",
+        "historical_pe_range": null,
+        "peer_pe_range": null,
+        "fair_value": null,
+        "verification": "Insufficient Data",
+        "note": "參考倍數只用當日股價除以有日期預估，非合理倍數；未核未來股數、當前歷史／同業範圍及公司行動，不由舊目標價推低估。較早模型保留valuation_history。"
+      },
+      "crowding_expectation": {
+        "as_of": "2026-12-07",
+        "status": "unknown",
+        "summary": "已有官方法人股數與成交注意，但無可比持倉擁擠度，不由敘事推精確分數",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json"
+        ]
+      },
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
+      "ticker": "2345",
+      "company_name": "智邦",
+      "theme_id": "AI_NETWORKING",
+      "role": "Leader",
+      "valuation_history": [],
+      "classification": "Insufficient Data",
+      "previous_classification": null,
+      "fundamental_momentum": {
+        "summary": "智邦官方11月美元收入年增95.75%，與台幣年增106.61%不能混算；啟碁11/4官方前三季EPS10.10元、毛利150.92億元支持公司成長。高速交換器、一般網通與衛星產品仍須分開，速率別出貨及OCS收入未核足。 2345 智邦：2026-11營收465.99億元、月增+4.33%、年增+106.60%；日期佐證2026-12-07",
+        "as_of": "2026-12-07",
+        "reviewed_at": "2026-12-08T11:04:34+08:00",
+        "sources": [
+          "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "https://news.cnyes.com/news/print/6683171"
+        ]
+      },
+      "price_reaction": {
+        "as_of": "2026-12-07",
+        "close": 1455.0,
+        "close_as_of": "2026-12-07",
+        "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
+        "sources": [
+          {
+            "date": "2026-12-07",
+            "path": "data/market_history.json",
+            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
+          }
+        ],
+        "return_5d_pct": -9.84,
+        "return_5d_start_date": "2026-11-30",
+        "twii_return_5d_pct": -5.43,
+        "relative_to_twii_5d_pct_point": -4.41,
+        "return_20d_pct": 3.56,
+        "return_20d_start_date": "2026-11-09",
+        "twii_return_20d_pct": -6.66,
+        "relative_to_twii_20d_pct_point": 10.22,
+        "return_60d_pct": -25.58,
+        "return_60d_start_date": "2026-09-08",
+        "twii_return_60d_pct": -17.83,
+        "relative_to_twii_60d_pct_point": -7.74
+      },
+      "valuation": {
+        "as_of": "2026-12-07",
+        "current_price": 1455.0,
+        "price_as_of": "2026-12-07",
+        "forward_eps": null,
+        "forward_eps_year": null,
+        "forward_pe": null,
+        "forward_eps_source": null,
+        "forward_eps_as_of": null,
+        "historical_pe_range": null,
+        "peer_pe_range": null,
+        "fair_value": null,
+        "verification": "Insufficient Data",
+        "note": "參考倍數只用當日股價除以有日期預估，非合理倍數；未核未來股數、當前歷史／同業範圍及公司行動，不由舊目標價推低估。較早模型保留valuation_history。"
+      },
+      "crowding_expectation": {
+        "as_of": "2026-12-07",
+        "status": "unknown",
+        "summary": "已有官方法人股數與成交注意，但無可比持倉擁擠度，不由敘事推精確分數",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json"
+        ]
+      },
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
+    },
+    {
       "ticker": "2383",
       "company_name": "台光電",
       "theme_id": "CCL",
@@ -39,58 +322,64 @@
       "classification": "Insufficient Data",
       "previous_classification": "Insufficient Data",
       "fundamental_momentum": {
-        "summary": "重讀官方9月收入215.3223億元，Q3月報加總608.84517億元，收入延續成立；HSBC9/18單一2027 EPS266.44為既有已核模型，不與8/12共識跨來源算上修。M9純收入、成本轉嫁及Q3利潤仍未由本批確認。",
-        "as_of": "2026-10-05",
-        "reviewed_at": "2026-10-16",
+        "summary": "公司收入與季度獲利支持高速材料需求，但M8/M9/M10等級、基礎建設應用與低損耗分類的分母不同。聯茂官方Q3毛利率34.33%、基礎建設收入占74%，應收244.06億元、存貨88.87億元及短借68.11億元同步增加；不能以毛利擴張單獨證明成本全數轉嫁。 2383 台光電：2026-11營收265.12億元、月增+8.33%、年增+226.13%；日期佐證2026-12-04",
+        "as_of": "2026-12-04",
+        "reviewed_at": "2026-12-08T11:04:34+08:00",
         "sources": [
-          "https://www.emctw.com/upload/media/New_Investors/Financial_Information/Monthly_Revenue/EN/2026_Monthly_revenue_EN9.pdf",
-          "https://www.oilgoldalpha.com/report-file?path=reports%2Fforeign%2F2383_HSBC_20260918.pdf"
+          "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+          "https://news.cnyes.com/news/print/6680556"
         ]
       },
       "price_reaction": {
-        "as_of": "2026-10-16",
-        "close": 5165,
-        "return_20d_pct": 0.98,
-        "return_60d_pct": 6.94,
-        "return_20d_start_date": "2026-09-15",
-        "return_60d_start_date": "2026-07-21",
-        "close_as_of": "2026-10-16",
-        "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動可比性未獨立核驗。",
-        "twii_return_20d_pct": 3.52,
-        "twii_return_60d_pct": 6.51,
-        "relative_to_twii_20d_pct_point": -2.54,
-        "relative_to_twii_60d_pct_point": 0.43,
-        "repo_price_state": "轉弱",
-        "repo_state_as_of": "2026-10-16",
+        "as_of": "2026-12-07",
+        "close": 4025.0,
+        "close_as_of": "2026-12-07",
+        "return_basis": "原始收盤價變化，非調整後／含息總報酬；公司行動未全面獨立核查",
         "sources": [
           {
-            "date": "2026-10-16",
+            "date": "2026-12-07",
             "path": "data/market_history.json",
-            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json"
+            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/85e222088f8542f319c9f813f8b9e73b8ee05dc1/data/market_history.json"
           }
-        ]
+        ],
+        "return_5d_pct": 1.51,
+        "return_5d_start_date": "2026-11-30",
+        "twii_return_5d_pct": -5.43,
+        "relative_to_twii_5d_pct_point": 6.94,
+        "return_20d_pct": -1.11,
+        "return_20d_start_date": "2026-11-09",
+        "twii_return_20d_pct": -6.66,
+        "relative_to_twii_20d_pct_point": 5.56,
+        "return_60d_pct": -24.63,
+        "return_60d_start_date": "2026-09-08",
+        "twii_return_60d_pct": -17.83,
+        "relative_to_twii_60d_pct_point": -6.79
       },
       "valuation": {
-        "forward_pe_2026": null,
-        "forward_pe_2027": 19.39,
-        "reference_eps": 266.44,
-        "eps_source": "https://www.oilgoldalpha.com/report-file?path=reports%2Fforeign%2F2383_HSBC_20260918.pdf",
-        "eps_as_of": "2026-09-18",
-        "estimate_type": "broker_estimate",
-        "trailing_pe": null,
-        "peer_trailing_pe": null,
-        "historical_percentile": null,
-        "as_of": "2026-10-16",
-        "note": "僅以10/16收盤除既有已核HSBC9/18年度模型；不是10月共識或合理價。未來股數與完整同業／歷史估值仍缺，不以股價下跌直接判Positive Gap。",
-        "forecaster": "HSBC"
+        "as_of": "2026-12-07",
+        "current_price": 4025.0,
+        "price_as_of": "2026-12-07",
+        "forward_eps": null,
+        "forward_eps_year": null,
+        "forward_pe": null,
+        "forward_eps_source": null,
+        "forward_eps_as_of": null,
+        "historical_pe_range": null,
+        "peer_pe_range": null,
+        "fair_value": null,
+        "verification": "Insufficient Data",
+        "note": "參考倍數只用當日股價除以有日期預估，非合理倍數；未核未來股數、當前歷史／同業範圍及公司行動，不由舊目標價推低估。較早模型保留valuation_history。"
       },
       "crowding_expectation": {
-        "status": "insufficient_valuation_evidence",
-        "note": "股價強弱不等同估值過高或低估；材料／產品歸因、未來年度股數及完整可比估值仍不足，維持Insufficient Data。",
-        "as_of": "2026-10-16",
+        "as_of": "2026-12-07",
+        "status": "unknown",
+        "summary": "已有官方法人股數與成交注意，但無可比持倉擁擠度，不由敘事推精確分數",
         "sources": [
-          "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json",
-          "state/theme-research.json"
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json"
         ]
       },
       "valuation_history": [
@@ -107,202 +396,71 @@
           "as_of": "2026-10-07",
           "note": "參考本益比僅為目前repo收盤除以指定來源EPS；股本可比、正常化獲利、歷史／同業合理倍數未完成，不構成合理價。",
           "archive_reason": "10/16採用最新main已核9/18 HSBC獨立年度模型，與8/12 FactSet分開保留，不計跨來源revision。"
-        }
-      ],
-      "reviewed_at": "2026-10-16"
-    },
-    {
-      "ticker": "2327",
-      "company_name": "國巨",
-      "theme_id": "MLCC",
-      "role": "Leader",
-      "classification": "Insufficient Data",
-      "previous_classification": "Insufficient Data",
-      "fundamental_momentum": {
-        "summary": "重讀國巨7/29官方Q2簡報：收入444.56億元、營益年增66.8%、EPS4.59元，支持集團改善；AI與MLCC為不同產品／應用分類，不能把集團獲利全歸AI MLCC。MS9/30的2027 EPS32.11為預估，材料別新訂單與利潤仍未完整。",
-        "as_of": "2026-07-29",
-        "sources": [
-          "https://yageogroup.com/content/Resource%20Library/Financial/YAGEO%202Q26_Earnings%20Conference%20Presentation_CH.pdf",
-          "https://www.oilgoldalpha.com/report-file?path=reports%2Fforeign%2F2327_MS_20260930.pdf"
-        ],
-        "reviewed_at": "2026-10-16"
-      },
-      "price_reaction": {
-        "as_of": "2026-10-16",
-        "close": 567,
-        "return_20d_pct": null,
-        "return_60d_pct": null,
-        "return_20d_start_date": "2026-09-15",
-        "return_60d_start_date": "2026-07-21",
-        "close_as_of": "2026-10-16",
-        "return_basis": "Unknown：已知股本／面額或配股口徑風險，尚未建立調整前後可比價格，跨期與相對報酬保持null；僅當日收盤已核。",
-        "twii_return_20d_pct": 3.52,
-        "twii_return_60d_pct": 6.51,
-        "relative_to_twii_20d_pct_point": null,
-        "relative_to_twii_60d_pct_point": null,
-        "repo_price_state": "轉弱",
-        "repo_state_as_of": "2026-10-16",
-        "sources": [
-          {
-            "date": "2026-10-16",
-            "path": "data/market_history.json",
-            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json"
-          }
-        ]
-      },
-      "valuation": {
-        "forward_pe_2026": null,
-        "forward_pe_2027": 17.66,
-        "reference_eps": 32.11,
-        "eps_source": "https://www.oilgoldalpha.com/report-file?path=reports%2Fforeign%2F2327_MS_20260930.pdf",
-        "eps_as_of": "2026-09-30",
-        "estimate_type": "broker_estimate",
-        "trailing_pe": null,
-        "peer_trailing_pe": null,
-        "historical_percentile": null,
-        "as_of": "2026-10-16",
-        "note": "10/16收盤除MS9/30的2027 EPS32.11，僅條件式參照；既有10/7原件核對以原報550元除模型EPS可重現表列P/E，沒有再除4。未來加權股數及剩餘收益完整參數未完成，仍非合理價；歷史報酬因公司行動可比性未核保持null。"
-      },
-      "crowding_expectation": {
-        "status": "insufficient_valuation_evidence",
-        "note": "股價強弱不等同估值過高或低估；材料／產品歸因、未來年度股數及完整可比估值仍不足，維持Insufficient Data。",
-        "as_of": "2026-10-16",
-        "sources": [
-          "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json",
-          "state/theme-research.json"
-        ]
-      },
-      "valuation_history": [
+        },
         {
-          "forward_pe_2026": null,
-          "forward_pe_2027": 20.15,
-          "reference_eps": 32.11,
-          "eps_source": "https://www.oilgoldalpha.com/report-file?path=reports%2Fforeign%2F2327_MS_20260930.pdf",
-          "eps_as_of": "2026-09-30",
-          "estimate_type": "broker_estimate",
-          "trailing_pe": null,
-          "peer_trailing_pe": null,
-          "historical_percentile": null,
-          "as_of": "2026-10-07",
-          "note": "股本及剩餘收益參數未釐清；條件式參照不是本站合理價。",
-          "archive_reason": "更新10/16價格，沿用明確日期的9/30單券商EPS，未宣稱新模型。"
+          "as_of": "2026-10-16",
+          "valuation": {
+            "forward_pe_2026": null,
+            "forward_pe_2027": 19.39,
+            "reference_eps": 266.44,
+            "eps_source": "https://www.oilgoldalpha.com/report-file?path=reports%2Fforeign%2F2383_HSBC_20260918.pdf",
+            "eps_as_of": "2026-09-18",
+            "estimate_type": "broker_estimate",
+            "trailing_pe": null,
+            "peer_trailing_pe": null,
+            "historical_percentile": null,
+            "as_of": "2026-10-16",
+            "note": "僅以10/16收盤除既有已核HSBC9/18年度模型；不是10月共識或合理價。未來股數與完整同業／歷史估值仍缺，不以股價下跌直接判Positive Gap。",
+            "forecaster": "HSBC"
+          },
+          "classification": "Insufficient Data"
         }
       ],
-      "reviewed_at": "2026-10-16"
-    },
-    {
-      "ticker": "1815",
-      "company_name": "富喬",
-      "theme_id": "T_GLASS",
-      "role": "Leader",
-      "classification": "Insufficient Data",
-      "previous_classification": null,
-      "fundamental_momentum": {
-        "summary": "最新main已核H1玻纖布收入年增66.0%、Q2本業毛利改善；但金融資產利益約占H1稅前38.7%，營運現金低於設備支出，不能將全部EPS成長歸於FLE／高階玻纖。10/8具名媒體報導統一2027 EPS9.3元尚未取得原始模型及配股調節，不作完整預期差分母。",
-        "as_of": "2026-10-12",
-        "reviewed_at": "2026-10-16",
-        "sources": [
-          "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=1815&year=115&mtype=A",
-          "https://mopsov.twse.com.tw/nas/STR/181520251231M001.pdf",
-          "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=0033&SN=6323653001",
-          "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/research/themes/T_GLASS.md"
-        ]
-      },
-      "price_reaction": {
-        "as_of": "2026-10-16",
-        "close": 140,
-        "return_20d_pct": null,
-        "return_60d_pct": null,
-        "return_20d_start_date": "2026-09-15",
-        "return_60d_start_date": "2026-07-21",
-        "close_as_of": "2026-10-16",
-        "return_basis": "Unknown：已知股本／面額或配股口徑風險，尚未建立調整前後可比價格，跨期與相對報酬保持null；僅當日收盤已核。",
-        "twii_return_20d_pct": 3.52,
-        "twii_return_60d_pct": 6.51,
-        "relative_to_twii_20d_pct_point": null,
-        "relative_to_twii_60d_pct_point": null,
-        "repo_price_state": "READY",
-        "repo_state_as_of": "2026-10-16",
-        "sources": [
-          {
-            "date": "2026-10-16",
-            "path": "data/market_history.json",
-            "url": "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json"
-          }
-        ]
-      },
-      "valuation": {
-        "forward_pe_2026": null,
-        "forward_pe_2027": null,
-        "reference_eps": null,
-        "eps_source": null,
-        "eps_as_of": null,
-        "estimate_type": null,
-        "trailing_pe": null,
-        "peer_trailing_pe": null,
-        "historical_percentile": null,
-        "as_of": "2026-10-16",
-        "note": "2027 EPS9.3為具名媒體候選，原模型日期與5%配股調節未核；不計當前forward P/E、不用目標價反推EPS。",
-        "unverified_forecast_candidate": {
-          "year": 2027,
-          "eps": 9.3,
-          "currency": "TWD",
-          "forecaster": "統一投顧",
-          "source": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=0033&SN=6323653001",
-          "as_of": "2026-10-08",
-          "original_model_date": null,
-          "share_basis": null
-        }
-      },
-      "crowding_expectation": {
-        "status": "insufficient_valuation_evidence",
-        "note": "股價強弱不等同估值過高或低估；材料／產品歸因、未來年度股數及完整可比估值仍不足，維持Insufficient Data。",
-        "as_of": "2026-10-16",
-        "sources": [
-          "https://github.com/bruce-913923/ai-sector-radar/blob/245fe1f5de20df596d3a5cfd0bc48de0675a5347/data/market_history.json",
-          "state/theme-research.json"
-        ]
-      },
-      "reviewed_at": "2026-10-16"
+      "reviewed_at": "2026-12-08T11:04:34+08:00"
     }
   ],
   "changes": {
     "added": [
       {
-        "ticker": "1815",
-        "reason": "T_GLASS進入Active，依Leader資格納入，Insufficient Data。"
+        "ticker": "3661",
+        "reason": "新Active Leader／有官方商業原件的primary"
+      },
+      {
+        "ticker": "3443",
+        "reason": "新Active Leader／有官方商業原件的primary"
+      },
+      {
+        "ticker": "2454",
+        "reason": "新Active Leader／有官方商業原件的primary"
+      },
+      {
+        "ticker": "2345",
+        "reason": "新Active Leader／有官方商業原件的primary"
       }
     ],
     "removed": [
       {
-        "ticker": "3037",
-        "reason": "ABF移出Active，非公司論點失效。"
+        "ticker": "2327",
+        "reason": "原主題退出Active，歷史保留，非論點自動失效"
       },
       {
-        "ticker": "8046",
-        "reason": "ABF移出Active，非公司論點失效。"
+        "ticker": "1815",
+        "reason": "原主題退出Active，歷史保留，非論點自動失效"
       }
     ],
     "classification_changes": [],
     "retained": [
-      {
-        "ticker": "2383",
-        "classification": "Insufficient Data"
-      },
-      {
-        "ticker": "2327",
-        "classification": "Insufficient Data"
-      }
+      "2383"
     ]
   },
   "initialized_at": "2026-09-28",
-  "updated_at": "2026-10-16T15:14:00+08:00",
-  "notes": "僅當期Active Leader／已確認Primary Beneficiary與A/B；本期3家公司全部Insufficient Data。前期宇宙與估值版本留在append-only history及valuation_history，不補造10/8–15結論。",
+  "updated_at": "2026-12-08T11:04:34+08:00",
+  "notes": "截止12/7證據於12/8實查；不回填正式推薦。",
   "review_scope": {
-    "reviewed_at": "2026-10-16",
+    "reviewed_at": "2026-12-08T11:04:34+08:00",
     "current_price_verified": true,
     "company_action_adjustments_independently_verified": false,
     "new_complete_valuation_models": 0,
-    "note": "本批重讀當期Active與最新main研究、指定官方來源及當日價格；未全面重取所有未來年度估值原件或全市場事件。原件日期、既有研究查核日與本批複核日分開。"
+    "note": "5家皆Insufficient Data；可核新預估水準不等於估值研究完成。"
   }
 }

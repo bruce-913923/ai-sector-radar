@@ -508,3 +508,33 @@ History：history/theme-research/2026-10-12-PSU-gap04-2301-sharebridge-052705.js
 - 只做新增：eps_revisions新增10筆；既有項目，包括對方剛補的，都沒有改值。
 - coverage更新：future_eps×5、commercial_link×5、fundamentals×5、counterevidence×5、6412 valuation。這些格子對方都沒有更新過。
 - 歷史快照：history/theme-research/2026-10-12-psu-batch2-ext-merge-eps-pairs-product-stages-cost-cash.json
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+台達、光寶、群電、金寶與康舒的營收方向不同；群電11月年減仍是反證。高功率PSU、Power Shelf、BBU、800VDC與一般電源各有量產及成本條件，不能用集團成長通案升級。
+
+### Fundamental confirmation / All-company coverage
+- 2308 台達電：2026-10營收746.66億元、月增+14.16%、年增+30.11%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653659)。季度稽核：cutoff_verification_incomplete；[日期來源](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2bd000be-5f25-4e77-94bd-9c9b8493d9ee)（2026-10-29）。公司數字不等於題材收入。
+- 2301 光寶科：2026-10營收200.71億元、月增+6.48%、年增+32.01%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6653557)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6641795)（2026-10-30）。公司數字不等於題材收入。
+- 6412 群電：2026-11營收24.31億元、月增+26.45%、年增-5.58%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681163)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6646957)（2026-11-04）。公司數字不等於題材收入。
+- 2312 金寶：2026-10營收169.38億元、月增-23.64%、年增+8.28%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654886)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/2312/earnings-calls/572)（日期未核足）。公司數字不等於題材收入。
+- 6282 康舒：2026-10營收34.53億元、月增-9.90%、年增+32.30%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6656838)。季度稽核：cutoff_verification_incomplete；[日期來源](https://tw.stock.yahoo.com/news/%E7%87%83%E6%96%99%E9%9B%BB%E6%B1%A0-%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E9%9B%BB%E6%BA%90%E9%9C%80%E6%B1%82%E6%97%BA-%E5%BA%B7%E8%88%92q3%E7%87%9F%E6%94%B6%E7%AA%81%E7%A0%B4108%E5%84%84-%E8%91%A3%E5%BA%A7%E6%8F%AD%E9%AB%98%E5%A3%93%E7%9B%B4%E6%B5%81%E9%9B%BB%E6%BA%90%E9%87%8F%E7%94%A2%E9%80%B2%E7%A8%8B-054000157.html)（2026-11-11）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-11-09](https://news.cnyes.com/news/print/6653659)
+- [2026-11-09](https://news.cnyes.com/news/print/6653557)
+- [2026-12-05](https://news.cnyes.com/news/print/6681163)
+- [2026-11-10](https://news.cnyes.com/news/print/6654886)
+- [2026-11-10](https://news.cnyes.com/news/print/6656838)
+- [2026-10-30](https://news.cnyes.com/news/print/6641795)
+- [2026-11-04](https://news.cnyes.com/news/print/6646957)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

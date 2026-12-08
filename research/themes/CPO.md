@@ -466,3 +466,36 @@ MOPS-origin的2026年9月合併營收公告（10/8發布，第三方頁面保留
 - 波若威法人說明會：https://www.browave.com/Investors/category/15
 - 波若威董事會：https://www.browave.com/Investors/category/6
 - 光聖 EZconn 月營收／財報：https://www.ezconn.com/en/investor/financial?financial-tab=monthly
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+上詮10月自結轉盈只是單月，前三季虧損仍為反證。FAU、ELS、COSA、AOC及封裝路線不混用；新產線預算與展示不直接變成可認列量產收入。
+
+### Fundamental confirmation / All-company coverage
+- 3363 上詮：2026-11營收2.14億元、月增-6.26%、年增+70.95%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683130)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6648864)（2026-11-05）。公司數字不等於題材收入。
+- 3081 聯亞：2026-11營收6.36億元、月增+11.55%、年增+202.43%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680559)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6639816)（2026-10-28）。公司數字不等於題材收入。
+- 6442 光聖：2026-10營收18.37億元、月增-10.86%、年增+82.56%；日期佐證2026-11-30。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6676030)。季度稽核：cutoff_verification_incomplete；[日期來源](https://news.cnyes.com/news/print/6660813)（2026-11-12）。公司數字不等於題材收入。
+- 6451 訊芯-KY：2026-10營收7.99億元、月增+11.47%、年增+10.52%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_1.html)；[發布日期佐證](https://news.cnyes.com/news/print/6655077)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=9b64b3db-d50e-48bc-a5ed-3f6efc95910a)（2026-11-10）。公司數字不等於題材收入。
+- 3163 波若威：2026-10營收2.07億元、月增-14.46%、年增+11.35%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654895)。季度稽核：cutoff_verification_incomplete；[日期來源](https://stockwon.tw/stock/3163)（日期未核足）。公司數字不等於題材收入。
+- 3450 聯鈞：2026-11營收12.18億元、月增-0.19%、年增+92.95%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683199)。季度稽核：cutoff_verification_incomplete；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=26da987b-b41d-42a8-b52d-2cf150eae864)（2026-11-10）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683130)
+- [2026-12-04](https://news.cnyes.com/news/print/6680559)
+- [2026-11-30](https://news.cnyes.com/news/print/6676030)
+- [2026-11-10](https://news.cnyes.com/news/print/6655077)
+- [2026-11-10](https://news.cnyes.com/news/print/6654895)
+- [2026-12-07](https://news.cnyes.com/news/print/6683199)
+- [2026-11-05](https://news.cnyes.com/news/print/6648864)
+- [2026-10-28](https://news.cnyes.com/news/print/6639816)
+- [2026-11-10](https://moneydj.com/kmdj/news/newsviewer.aspx?a=9b64b3db-d50e-48bc-a5ed-3f6efc95910a)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

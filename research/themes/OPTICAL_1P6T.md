@@ -331,3 +331,33 @@ OPTICAL_1P6T-gap-02已於既有佇列結案，五家公司磊晶／光源／封�
 - 補值：CB轉換價1,757.9（聯亞一）／2,168.8（聯亞二）元；9月轉換0張；轉換期自11/13、11/14起；無重設、賣回、贖回；全數轉換上限1,511千股（公開說明書p.61）。新RSA實發100,000股、基準日9/3、2027／2028各既得50%。
 - 限制股註銷：以MOPS 2/9的4,100股對帳，p17「41千股」屬文件內部不一致；原status值保留。私募≤450萬股授權（至2027-05-26）未定價。
 - 已發行101,869,004股＝92,521,377−4,100＋9,251,727＋100,000（推算加總）。年度加權股數與稀釋分子仍null；估值task狀態不變（OPTICAL_1P6T-3081 next 10/13）。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+五家公司收入與獲利分化，聯亞、光聖、華星光、波若威與聯鈞產品路線不同。1.6T平台收入、EML／SiPh LD良率、客戶認證與成本不能由光通訊合計數反推。
+
+### Fundamental confirmation / All-company coverage
+- 3081 聯亞：2026-11營收6.36億元、月增+11.55%、年增+202.43%；日期佐證2026-12-04。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6680559)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6639816)（2026-10-28）。公司數字不等於題材收入。
+- 6442 光聖：2026-10營收18.37億元、月增-10.86%、年增+82.56%；日期佐證2026-11-30。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6676030)。季度稽核：cutoff_verification_incomplete；[日期來源](https://news.cnyes.com/news/print/6660813)（2026-11-12）。公司數字不等於題材收入。
+- 4979 華星光：2026-10營收5.58億元、月增-2.83%、年增+75.42%；日期佐證2026-11-09。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654250)。季度稽核：dated_corroboration_partial；[日期來源](https://news.cnyes.com/news/print/6652470)（2026-11-08）。公司數字不等於題材收入。
+- 3163 波若威：2026-10營收2.07億元、月增-14.46%、年增+11.35%；日期佐證2026-11-10。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6654895)。季度稽核：cutoff_verification_incomplete；[日期來源](https://stockwon.tw/stock/3163)（日期未核足）。公司數字不等於題材收入。
+- 3450 聯鈞：2026-11營收12.18億元、月增-0.19%、年增+92.95%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683199)。季度稽核：cutoff_verification_incomplete；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=26da987b-b41d-42a8-b52d-2cf150eae864)（2026-11-10）。公司數字不等於題材收入。
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-04](https://news.cnyes.com/news/print/6680559)
+- [2026-11-30](https://news.cnyes.com/news/print/6676030)
+- [2026-11-09](https://news.cnyes.com/news/print/6654250)
+- [2026-11-10](https://news.cnyes.com/news/print/6654895)
+- [2026-12-07](https://news.cnyes.com/news/print/6683199)
+- [2026-10-28](https://news.cnyes.com/news/print/6639816)
+- [2026-11-08](https://news.cnyes.com/news/print/6652470)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。

@@ -1,0 +1,75 @@
+{
+  "evidence_cutoff": "2026-12-07",
+  "validated_at": "2026-12-08T11:10:25+08:00",
+  "base_sha": "85e222088f8542f319c9f813f8b9e73b8ee05dc1",
+  "repository_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "status": "passed",
+    "tests": 91,
+    "log": "tests.log"
+  },
+  "research_ui_regression": {
+    "command": "node tests/test_research_ui.js",
+    "status": "passed",
+    "stdout": "Structured research UI regression checks passed"
+  },
+  "cutoff_market_validation": {
+    "status": "passed",
+    "expected_market_date": "2026-12-07",
+    "configured_stocks": 104,
+    "fresh_stocks": 104,
+    "official_index_close": 38886.28,
+    "regime_close_equal": true,
+    "history_benchmark_close_equal": true,
+    "registered_but_unconfigured": [
+      "6826"
+    ],
+    "checked_at": "2026-12-08T11:06:06+08:00",
+    "type": "explicit_cutoff_validation_not_current_date_freshness",
+    "source": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=json&date=20261201"
+  },
+  "current_date_market_validator": {
+    "command": "python scripts/validate_market_data.py",
+    "status": "failed_external_calendar_year",
+    "error": "Official holiday calendar missing requested year; cannot assume holiday",
+    "details": "12/8上午尚無12/8收盤列，官方holidaySchedule回傳2027年度而缺所需2026年。保留fail-closed行為，不改引擎。這與明確指定12/7的核驗不同。",
+    "source": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
+    "log": "market-current-date-validation.log"
+  },
+  "browser_checks": {
+    "status": "passed",
+    "scope": "localhost only; not deployed",
+    "checked_at": "2026-12-08T11:10:25+08:00",
+    "observations": [
+      "行情12/7、Bear最大20%保持原狀",
+      "Active #1 AI_ASIC、#2 AI_NETWORKING、#3 CCL",
+      "技術初選3、研究完整0、正式推薦歷史無新增",
+      "ASIC新EPS水準與來源日期可見；研究時間12/8與資料截止12/7分開",
+      "非Active PACKAGING_EQUIP仍顯示8家公司含6438迅得與Unknown",
+      "覆蓋報告130列；6438篩選顯示1/130，取消篩選恢復",
+      "台積電Q3實績及新季度毛利66.4%可見；已驗收gap-01的舊未來事件描述已移入歷史",
+      "抽查頁面console error為0"
+    ],
+    "limitation": "priority-candidates.json是原流程生成的既有預覽，本次未重建；新assessments要由後續獲授權的現行流程另行消化，不回填歷史推薦"
+  },
+  "published_remote_writes": false,
+  "data_and_scope_invariants": {
+    "status": "passed",
+    "json_parsed": 633,
+    "themes": 36,
+    "issuers": 105,
+    "registry_links": 130,
+    "coverage_entries_preserved": 136,
+    "missing_registry_links_restored": 1,
+    "current_coverage_entries": 137,
+    "verified_monthly": 105,
+    "november": 43,
+    "protected_files_byte_identical": 592,
+    "task_ids_preserved": 416,
+    "deferred_task_dates_unchanged": 232,
+    "newly_resolved_tasks": [
+      "ADVANCED_NODE-gap-01"
+    ],
+    "official_recommendation_files_unchanged": true
+  }
+}

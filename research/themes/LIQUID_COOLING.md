@@ -451,3 +451,31 @@ PDF/紙面第1頁及第14頁確認12個月NT$2,000是券商目標；第7頁的22
 - 高力五（面額25億元、轉換價1,656元）已於2026-10-07在MOPS公告收足債款2,537,500,000元；櫃買10/5同意上櫃，櫃檯買賣開始日2026-10-12。實際劃撥與首日交易截至查核時未證實。
 - 本段更新上文「截至10/7尚非已發行或已轉股」之敘述；全數轉換約1,509,661股（約1.6%）為推算，仍不可直接加入2027加權稀釋股數。
 - 來源：MOPS重大訊息（co_id=8996，10/7）、MOPS t59sb08、TPEx最近上櫃轉(交)換公司債；同步自CDU_HEAT_EXCHANGER（commit e9c793b）。
+
+
+## 2026-12-08 補更：證據截止 2026-12-07（非當日核查）
+
+實際研究時間：2026-12-08T11:04:34+08:00。原底稿與預估版本保留；本批不是全因果鏈研究完成。
+
+### Current thesis / Industry synthesis
+三家公司11月收入均有增長證據，但冷板／CDU／熱交換器及燃料電池產品不同。高力官方Q3毛利28.28%、EPS5.70元支持公司獲利改善，未證明全數來自AI液冷；雙鴻11月新高只驗收到一個月份，12月指引尚未到期。
+
+### Fundamental confirmation / All-company coverage
+- 3017 奇鋐：2026-11營收241.31億元、月增+9.17%、年增+38.82%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683182)。季度稽核：dated_corroboration_partial；[日期來源](https://money.udn.com/money/story/5612/9869791)（2026-11-10）。公司數字不等於題材收入。
+- 3324 雙鴻：2026-11營收41.86億元、月增+24.15%、年增+71.31%；日期佐證2026-12-05。[官方金額](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6681091)。季度稽核：dated_corroboration_partial；[日期來源](https://moneydj.com/kmdj/news/newsviewer.aspx?a=804d82a4-712d-4107-a872-8d9b57d098cd)（2026-11-12）。公司數字不等於題材收入。
+- 8996 高力：2026-11營收17.66億元、月增+16.49%、年增+158.93%；日期佐證2026-12-07。[官方金額](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html)；[發布日期佐證](https://news.cnyes.com/news/print/6683408)。季度稽核：cutoff_verification_incomplete；[日期來源](https://statementdog.com/analysis/8996/earnings-calls)（日期未核足）。公司數字不等於題材收入。
+  - 新官方財務原件：{"period": "2026Q3", "revenue_million_twd": 3742.709, "gross_profit_million_twd": 1058.572, "gross_margin_pct": 28.28, "operating_profit_million_twd": 664.28, "net_income_parent_million_twd": 530.117, "basic_eps_twd": 5.7, "source": "https://mopsov.twse.com.tw/nas/STR/899620261113M001.pdf", "as_of": "2026-11-13", "scope": "公司合併，含熱交換器及熱能／燃料電池；非AI液冷專屬"}
+
+### Causal chain / Outlook / Contradictory evidence
+營收節點只確認公司申報；訂單、有效產能、ASP、產品毛利、現金與未來EPS的傳導仍Partial／Unverified，保留各舊節點原日期。既有2–4季展望為原版本，未因日期前進宣告實現。
+
+比較與反證來源：
+- [2026-12-07](https://news.cnyes.com/news/print/6683182)
+- [2026-12-05](https://news.cnyes.com/news/print/6681091)
+- [2026-12-07](https://news.cnyes.com/news/print/6683408)
+- [2026-11-10](https://money.udn.com/money/story/5612/9869791)
+- [2026-11-12](https://moneydj.com/kmdj/news/newsviewer.aspx?a=804d82a4-712d-4107-a872-8d9b57d098cd)
+- [2026-11-13](https://mopsov.twse.com.tw/nas/STR/899620261113M001.pdf)
+
+### Open questions / Change log
+逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
