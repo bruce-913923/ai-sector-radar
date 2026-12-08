@@ -464,3 +464,27 @@ Ex11／Ex17均列Diluted EPS，損益表列Reported EPS(TW GAAP)，但年度Dilu
 - {"period": "2026Q3", "as_of": "2026-10-15", "source": "https://pr.tsmc.com/english/news/3346", "revenue_million_twd": 1494240, "revenue_million_usd": 46720, "gross_margin_pct": 66.4, "operating_margin_pct": 58.7, "diluted_eps_twd": 29.43, "wafer_revenue_mix_pct": {"N2": 8, "N3": 33, "N5": 28, "N7": 10}, "note": "官方頁面Issued on與正文均10/15；機器metadata誤為1970不採。Q3美元收入467.2億高於7/16指引446–458億，毛利66.4%在65–67%內；Q4收入523–543億、毛利65–67%為指引，非實績。", "checked_at": "2026-12-08T11:04:35+08:00"}
 
 台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。
+
+
+## 2026-12-08 增量研究：證據截止 2026-12-07
+
+實查時間：2026-12-08T12:10:30+08:00。本次不重跑正式行情、不回填正式推薦；原底稿及預估版本保留。
+
+### 原季度實績、現金與成長反證
+- 2449 京元電子：原Q3財報基本EPS2.06、前三季EPS5.78元；只核明列欄位，產品歸因、未來股數及估值仍未結案。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2449&year=115)；發布／上傳日2026-11-10。
+- 新增預估版本 3711：{"ticker": "3711", "published_on": "2026-10-27", "source": "https://news.cnyes.com/news/print/6638062", "forecaster": "FactSet via dated Cnyes reprint", "statistic": "median", "headline_sample_size": 18, "sample_size_scope": "headline current fiscal year only; future-year sample not separately disclosed", "estimates": [{"year": 2026, "value": 19.17}, {"year": 2027, "value": 30.25}, {"year": 2028, "value": 38.68}], "change_pct": null, "future_share_basis": null, "note": "找到的日期版本，非保證截止日最後一版；前值日期、樣本成分與未來股數未核足，不計可比revision。"}
+
+### 尚未解決及後續觸發
+公司層級季度與現金資料不能代替產品別訂單／毛利、合格產能、客戶驗收、未來股數或原券商合理倍數。逐項實際查詢、採用／排除與觸發條件見 `research/backfills/2026-12-07-incremental/task-disposition.json`；未達原驗收條件不結案。
+
+
+### 本輪逐項處置索引（232項增量批次之本題材部分）
+
+實查2026-12-08T12:14:28+08:00；證據截止12/7。完整查詢字串、來源日期／採用排除、原件欄位與剩餘條件保存在 `research/backfills/2026-12-07-incremental/task-disposition.json`，與queue逐項一致。
+
+- `HBM_EXTENSION-gap-01`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `HBM_EXTENSION-gap-02`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `HBM_EXTENSION-gap-03`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `HBM_EXTENSION-gap-04`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `HBM_EXTENSION-3711-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `HBM_EXTENSION-2449-valuation-evidence`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。

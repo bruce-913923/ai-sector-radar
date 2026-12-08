@@ -530,3 +530,34 @@ last_checked_at=2026-10-11T22:13:39.000+08:00；三父task next_check_at=2026-10
 
 ### Open questions / Change log
 逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
+
+
+## 2026-12-08 增量研究：證據截止 2026-12-07
+
+實查時間：2026-12-08T12:10:30+08:00。本次不重跑正式行情、不回填正式推薦；原底稿及預估版本保留。
+
+### 原季度實績、現金與成長反證
+- 8046 南電：原Q3財報基本EPS5.1、前三季EPS10.63元；只核明列欄位，產品歸因、未來股數及估值仍未結案。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=8046&year=115)；發布／上傳日2026-11-05。
+- 3189 景碩：原Q3財報基本EPS4.6、前三季EPS8.38元；只核明列欄位，產品歸因、未來股數及估值仍未結案。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3189&year=115)；發布／上傳日2026-11-05。
+
+### 尚未解決及後續觸發
+公司層級季度與現金資料不能代替產品別訂單／毛利、合格產能、客戶驗收、未來股數或原券商合理倍數。逐項實際查詢、採用／排除與觸發條件見 `research/backfills/2026-12-07-incremental/task-disposition.json`；未達原驗收條件不結案。
+
+
+### 本輪逐項處置索引（232項增量批次之本題材部分）
+
+實查2026-12-08T12:14:28+08:00；證據截止12/7。完整查詢字串、來源日期／採用排除、原件欄位與剩餘條件保存在 `research/backfills/2026-12-07-incremental/task-disposition.json`，與queue逐項一致。
+
+- `ABF-gap-01`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `ABF-gap-02`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `ABF-gap-03`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `ABF-quarterly-validation-2026Q3`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `ABF-valuation-model-and-share-basis`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+
+
+## 2026-12-08 實查補證｜資料截止 2026-12-07
+
+景碩（3189）與 NVIDIA 雙方公告確認青年廠具名多年產能承諾：景碩稱 NVIDIA 投資逾 US$1B；NVIDIA 專屬高階 ABF 產能目標逾目前 3.5 倍，預計 2027 下半年開始生產、2028 第三季新增產能。屬規劃與承諾，不是已投產、最低採購量、營收保證或全公司產能倍數；相關待辦不結案。
+
+- [2026-11-18 原始公告](https://www.kinsus.com.tw/en/news/newsroom/detail/news_category1/news_20261118)：景碩公開表示 NVIDIA 投資逾 US$1B，支持桃園青年廠擴充高階載板產能。
+- [2026-11-17 原始公告](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx)：NVIDIA 證實與景碩簽訂多年協議，NVIDIA 專屬高階 ABF 載板產能目標逾現有 3.5 倍；預計 2027 下半年開始生產，新增產能目標為 2028 第三季。

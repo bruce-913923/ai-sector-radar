@@ -396,3 +396,29 @@ NVIDIA 8/31官方公告確認35億美元可轉債投資，合作涵蓋NVLink Fus
 - {"period": "2026Q3", "as_of": "2026-11-06", "source": "https://www.alchip.com/upload/2026_11_06/3_20261106141752m3nf79bP60.pdf", "revenue_million_usd": 819.314, "gross_profit_million_usd": 147.468, "operating_profit_million_usd": 113.975, "net_income_million_usd": 102.009, "presentation_eps_twd": 37.7, "gross_margin_pct": 18.0, "operating_margin_pct": 13.91, "eps_basis": "原簡報註明concurrent shares outstanding and FX；不稱同口徑TIFRS基本或稀釋EPS", "note": "第1頁明列11/6；第5頁損益表原PDF目視核對。N3 accelerator放量為公司歸因；2027主要收入與N2即將tapeout屬當時展望。", "pdf_pages": [1, 5, 9], "sha256": "c14bf116f9c4655249689f465fac9c29e12c40fbfad9f47ec085e52d0fb8f680", "checked_at": "2026-12-08T11:04:35+08:00"}
 
 台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。
+
+
+## 2026-12-08 增量研究：證據截止 2026-12-07
+
+實查時間：2026-12-08T12:10:30+08:00。本次不重跑正式行情、不回填正式推薦；原底稿及預估版本保留。
+
+### 原季度實績、現金與成長反證
+- 3661 世芯-KY：原合併財報Q3基本／稀釋EPS37.68／37.18元、前三季75.94／72.12元；Q3基本／稀釋加權股數86.283／87.446百萬股。前三季營業現金流淨流出165.29億元；9M不是Q3單季，原簡報EPS37.7也不是統一重算的稀釋EPS。未來加權／稀釋股數仍Unknown。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3661&year=115)；發布／上傳日2026-11-11。
+- 3443 創意：Q3原合併財報EPS16.95、前三季40.84元；前三季營業現金流42.51億元。先進封裝保證金總額3,750萬美元，9/30已付2,000萬美元，高於H1的1,250萬美元；退還仍取決於未公開門檻的利用率。12/4下午FactSet年度EPS61.72／164.10／281.97是較早同日版本之後的新水準，樣本由15變16，revision維持null。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3443&year=115)；發布／上傳日2026-10-29。
+- 2454 聯發科：Q3基本EPS17.50、前三季47.94元；前三季營業現金流23.38億元，低於上年同期982.73億元。須逐項橋接存貨、應收、稅款與客戶預付款，不能由合併現金流直接量化ASIC專案現金貢獻。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2454&year=115)；發布／上傳日2026-11-13。
+- 新增預估版本 3443：{"ticker": "3443", "published_on": "2026-12-04", "published_at": "2026-12-04T16:11:07+08:00", "source": "https://news.cnyes.com/news/id/6680441", "mirror_source": "https://fr.tradingview.com/news/cnyes:b3a8f6e25acdf:0/", "forecaster": "FactSet via Cnyes/TradingView", "statistic": "median", "headline_sample_size": 16, "sample_size_scope": "2026 headline; 2027/28 sample sizes unknown", "estimates": [{"year": 2026, "value": 61.72}, {"year": 2027, "value": 164.1}, {"year": 2028, "value": 281.97}], "change_pct": null, "future_share_basis": null, "note": "12/4下午晚於既有同日早版62.05／165.55；樣本由15變16，不當同口徑修訂。12/8之62.41排除。"}
+
+### 尚未解決及後續觸發
+公司層級季度與現金資料不能代替產品別訂單／毛利、合格產能、客戶驗收、未來股數或原券商合理倍數。逐項實際查詢、採用／排除與觸發條件見 `research/backfills/2026-12-07-incremental/task-disposition.json`；未達原驗收條件不結案。
+
+- AI_ASIC-outlook-monitor-01：創意原Q3 EPS16.95、9M40.84及9M CFO4,251.192百萬元已核；Turnkey合併成長無法單獨驗證2nm HBM4E IP的2027出貨／royalty。保留產品級客戶交付缺口，不因原財報取得而結案。（原件及日期見本批逐項處置；實查2026-12-08T12:10:31+08:00）。
+
+
+### 本輪逐項處置索引（232項增量批次之本題材部分）
+
+實查2026-12-08T12:14:28+08:00；證據截止12/7。完整查詢字串、來源日期／採用排除、原件欄位與剩餘條件保存在 `research/backfills/2026-12-07-incremental/task-disposition.json`，與queue逐項一致。
+
+- `AI_ASIC-3661-valuation-evidence`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ASIC-3443-valuation-evidence`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ASIC-2454-valuation-evidence`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ASIC-3443-capacity-deposit-monitor`：Q3原合併財報EPS16.95、前三季40.84元；前三季營業現金流42.51億元。先進封裝保證金總額3,750萬美元，9/30已付2,000萬美元，高於H1的1,250萬美元；退還仍取決於未公開門檻的利用率。12/4下午FactSet年度EPS61.72／164.10／281.97是較早同日版本之後的新水準，樣本由15變16，revision維持null。 目前未取得年度利用率、退還或損失金額；觀察期未結束。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。

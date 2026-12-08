@@ -303,3 +303,10 @@ AI運算效能/功耗要求推動客戶採用先進節點，合格產能與設�
 - {"period": "2026Q3", "as_of": "2026-10-15", "source": "https://pr.tsmc.com/english/news/3346", "revenue_million_twd": 1494240, "revenue_million_usd": 46720, "gross_margin_pct": 66.4, "operating_margin_pct": 58.7, "diluted_eps_twd": 29.43, "wafer_revenue_mix_pct": {"N2": 8, "N3": 33, "N5": 28, "N7": 10}, "note": "官方頁面Issued on與正文均10/15；機器metadata誤為1970不採。Q3美元收入467.2億高於7/16指引446–458億，毛利66.4%在65–67%內；Q4收入523–543億、毛利65–67%為指引，非實績。", "checked_at": "2026-12-08T11:04:35+08:00"}
 
 台積電Q3實績對7/16固定指引已回答，ADVANCED_NODE-gap-01於實查日結案；2027模型、N2／海外廠毛利橋接及其餘產品訂單待辦仍依各自驗收條件處理。
+
+
+### 本輪逐項處置索引（232項增量批次之本題材部分）
+
+實查2026-12-08T12:14:28+08:00；證據截止12/7。完整查詢字串、來源日期／採用排除、原件欄位與剩餘條件保存在 `research/backfills/2026-12-07-incremental/task-disposition.json`，與queue逐項一致。
+
+- `ADVANCED_NODE-gap-04`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。

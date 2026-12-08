@@ -1,0 +1,2351 @@
+{
+  "schema_version": "1.3",
+  "as_of": "2026-12-04",
+  "market": "TW",
+  "methodology": "registry/methodology.md",
+  "snapshot_role": "historical_reconstruction",
+  "reconstructed_at": "2026-12-08T12:14:04+08:00",
+  "actual_publication_at": null,
+  "was_published_on_as_of": false,
+  "publication_note": "12/8事後回溯重建；不是當時已發出的市場評級、Active或正式推薦。",
+  "source_base_sha": "78c92d00f1e1a8f4c99259c6140578bab74cb81d",
+  "evidence_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json",
+  "market_context": {
+    "benchmark_close": 40963.46,
+    "benchmark_close_as_of": "2026-12-04",
+    "regime": null,
+    "note": "不重建或改寫deterministic regime；僅重建題材研究描述。"
+  },
+  "top_main_themes": [
+    {
+      "rank": 1,
+      "id": "AI_ASIC",
+      "status": "Confirmed",
+      "change": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 97.14、動能42.86、廣度100%、熱度1.41；5日法人5658485股。相對強度領先，量產已有季度及管理層出貨證據；現金占用與不同專案毛利不能忽略。"
+    },
+    {
+      "rank": 2,
+      "id": "AI_NETWORKING",
+      "status": "Confirmed",
+      "change": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 91.43、動能34.29、廣度100%、熱度1.42；5日法人-101063股。相對排名及廣度高而短動能降溫，維持確認；未使用12/7智邦11月收入。"
+    },
+    {
+      "rank": 3,
+      "id": "CCL",
+      "status": "Accelerating",
+      "change": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 94.29、動能100.0、廣度100%、熱度1.21；5日法人2574343股。相對排名、動能及廣度維持領先；原料成本、現金與M9收入歸因仍未核足。"
+    }
+  ],
+  "research_priority_role": "counterfactual_reconstructed_focus_not_published_active_record",
+  "themes": [
+    {
+      "id": "ADVANCED_NODE",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 77.14,
+        "momentum_percentile": 5.71,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.33
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 77.14、動能5.71、廣度100%、熱度1.33；5日法人210325股。價格仍強且成分站上20日線，短動能偏弱；先進製程公司實績不等同各節點獨立獲利。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 210325,
+        "covered_tickers": [
+          "2330"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2330"
+        ],
+        "monthly_issuers": [
+          "2330"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "AI_ASIC",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 97.14,
+        "momentum_percentile": 42.86,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.41
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 97.14、動能42.86、廣度100%、熱度1.41；5日法人5658485股。相對強度領先，量產已有季度及管理層出貨證據；現金占用與不同專案毛利不能忽略。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 5658485,
+        "covered_tickers": [
+          "2454",
+          "3443",
+          "3661"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2454",
+          "3443",
+          "3661"
+        ],
+        "monthly_issuers": [
+          "2454",
+          "3443",
+          "3661"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "HBM_EXTENSION",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 80.0,
+        "momentum_percentile": 54.29,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.07
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 80.0、動能54.29、廣度100%、熱度1.07；5日法人1007876股。價格與廣度支持已形成主題；HBM為關聯曝險，不能由公司收入直接量化HBM收益。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 1007876,
+        "covered_tickers": [
+          "2330",
+          "2449",
+          "3711"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2330",
+          "2449",
+          "3711"
+        ],
+        "monthly_issuers": [
+          "2330",
+          "2449",
+          "3711"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "SERVER_DRAM",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 25.71,
+        "momentum_percentile": 80.0,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.5
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 25.71、動能80.0、廣度100%、熱度0.5；5日法人14011247股。短動能高、廣度改善但相對排名與成交熱度仍低，保留早期形成描述。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 14011247,
+        "covered_tickers": [
+          "2344",
+          "2408"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2344",
+          "2408"
+        ],
+        "monthly_issuers": [
+          "2344",
+          "2408"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "AI_STORAGE",
+      "status": "Cooling",
+      "direction": null,
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 42.86,
+        "momentum_percentile": 37.14,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.76
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 42.86、動能37.14、廣度100%、熱度0.76；5日法人4171333股。相對排名及動能仍偏弱；儲存分類不等同純AI訂單。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 4171333,
+        "covered_tickers": [
+          "3260",
+          "8299"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3260",
+          "8299"
+        ],
+        "monthly_issuers": [
+          "8299"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "ABF",
+      "status": "Cooling",
+      "direction": null,
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 14.29,
+        "momentum_percentile": 60.0,
+        "breadth_above_ma20_pct": 33,
+        "heat": 0.99
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 14.29、動能60.0、廣度33%、熱度0.99；5日法人-752206股。相對排名低且廣度不穩；公司季度改善不能直接證明高階ABF同口徑供需收緊。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -752206,
+        "covered_tickers": [
+          "3037",
+          "3189",
+          "8046"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3037",
+          "3189",
+          "8046"
+        ],
+        "monthly_issuers": [
+          "3037",
+          "3189",
+          "8046"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "T_GLASS",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 85.71,
+        "momentum_percentile": 77.14,
+        "breadth_above_ma20_pct": 60,
+        "heat": 1.44
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 85.71、動能77.14、廣度60%、熱度1.44；5日法人45347719股。相對排名高，廣度需持續追蹤；Low-Dk與Low-CTE分類、認證及收入分開，不把規劃當合格產出。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 45347719,
+        "covered_tickers": [
+          "1303",
+          "1802",
+          "1815",
+          "5340",
+          "5475"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "1303",
+          "1802",
+          "1815",
+          "5340",
+          "5475"
+        ],
+        "monthly_issuers": [
+          "1303",
+          "1802",
+          "1815",
+          "5340",
+          "5475"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "CCL",
+      "status": "Accelerating",
+      "direction": null,
+      "previous_status": "Accelerating",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 94.29,
+        "momentum_percentile": 100.0,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.21
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 94.29、動能100.0、廣度100%、熱度1.21；5日法人2574343股。相對排名、動能及廣度維持領先；原料成本、現金與M9收入歸因仍未核足。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 2574343,
+        "covered_tickers": [
+          "1303",
+          "2383",
+          "6213",
+          "6274"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "1303",
+          "2383",
+          "6213",
+          "6274"
+        ],
+        "monthly_issuers": [
+          "1303",
+          "2383",
+          "6213",
+          "6274"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "HVLP",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 22.86,
+        "momentum_percentile": 91.43,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.73
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 22.86、動能91.43、廣度100%、熱度0.73；5日法人-4459972股。短動能及廣度較好，但相對排名與量能仍弱；銅箔與集團收益不混算。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -4459972,
+        "covered_tickers": [
+          "8358"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "8358"
+        ],
+        "monthly_issuers": [
+          "8358"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "AI_PCB",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 88.57,
+        "momentum_percentile": 48.57,
+        "breadth_above_ma20_pct": 75,
+        "heat": 1.08
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 88.57、動能48.57、廣度75%、熱度1.08；5日法人34410563股。相對強度及廣度支持已形成主題，短動能逐步回落；產品／應用兩種分類不同。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 34410563,
+        "covered_tickers": [
+          "2313",
+          "2368",
+          "3044",
+          "4958"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2313",
+          "2368",
+          "3044",
+          "4958"
+        ],
+        "monthly_issuers": [
+          "2313",
+          "2368",
+          "3044",
+          "4958"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "COWOS",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 82.86,
+        "momentum_percentile": 31.43,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.2
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 82.86、動能31.43、廣度100%、熱度1.2；5日法人8760115股。相對強度及廣度支持主題；封測集團季度數與有效CoWoS產出不是同一分母。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 8760115,
+        "covered_tickers": [
+          "2330",
+          "3711"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2330",
+          "3711"
+        ],
+        "monthly_issuers": [
+          "2330",
+          "3711"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "PACKAGING_EQUIP",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 34.29,
+        "momentum_percentile": 74.29,
+        "breadth_above_ma20_pct": 88,
+        "heat": 0.62
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 34.29、動能74.29、廣度88%、熱度0.62；5日法人5132998股。廣度較好但相對排名及成交熱度仍低；設備接單、交付、驗收與收款需分開。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 5132998,
+        "covered_tickers": [
+          "2464",
+          "2467",
+          "3131",
+          "3583",
+          "6187",
+          "6196",
+          "6438",
+          "6640"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2464",
+          "2467",
+          "3131",
+          "3583",
+          "6187",
+          "6196",
+          "6438",
+          "6640"
+        ],
+        "monthly_issuers": [
+          "2464",
+          "2467",
+          "3131",
+          "3583",
+          "6187",
+          "6196",
+          "6438",
+          "6640"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "PROBE",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 100.0,
+        "momentum_percentile": 88.57,
+        "breadth_above_ma20_pct": 50,
+        "heat": 0.92
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 100.0、動能88.57、廣度50%、熱度0.92；5日法人538350股。相對強度領先，擴產目標尚非實現收入；單日廣度變動不機械升降描述性狀態。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 538350,
+        "covered_tickers": [
+          "6223",
+          "6510"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "6223",
+          "6510"
+        ],
+        "monthly_issuers": [
+          "6223",
+          "6510"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "TEST_SOCKET",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 31.43,
+        "momentum_percentile": 68.57,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.79
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 31.43、動能68.57、廣度67%、熱度0.79；5日法人-436438股。短動能改善但相對排名與廣度未穩定領先；測試介面各路線不可互代。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -436438,
+        "covered_tickers": [
+          "6510",
+          "6515",
+          "6683"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "6510",
+          "6515",
+          "6683"
+        ],
+        "monthly_issuers": [
+          "6510",
+          "6683"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "HANDLER",
+      "status": "Dormant",
+      "direction": null,
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 0.0,
+        "momentum_percentile": 40.0,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.88
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 0.0、動能40.0、廣度0%、熱度0.88；5日法人-447182股。相對排名持續尾端且廣度反覆，單日廣度跳升不足確認主線。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -447182,
+        "covered_tickers": [
+          "7769"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "7769"
+        ],
+        "monthly_issuers": [
+          "7769"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "LIQUID_COOLING",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 65.71,
+        "momentum_percentile": 97.14,
+        "breadth_above_ma20_pct": 67,
+        "heat": 1.05
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 65.71、動能97.14、廣度67%、熱度1.05；5日法人2138126股。短動能強、廣度較昨日收窄，維持確認並記分歧；公司既有散熱收入不能全當AI液冷。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 2138126,
+        "covered_tickers": [
+          "3017",
+          "3324",
+          "8996"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3017",
+          "3324",
+          "8996"
+        ],
+        "monthly_issuers": [
+          "3017",
+          "3324"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "HEAT_SPREADER",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 51.43,
+        "momentum_percentile": 28.57,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.43
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 51.43、動能28.57、廣度100%、熱度1.43；5日法人-430365股。價格廣度維持，短動能變化需追蹤，並區分既有產品與新平台成長。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -430365,
+        "covered_tickers": [
+          "3653"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3653"
+        ],
+        "monthly_issuers": [],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "CDU_HEAT_EXCHANGER",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 62.86,
+        "momentum_percentile": 94.29,
+        "breadth_above_ma20_pct": 67,
+        "heat": 1.05
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 62.86、動能94.29、廣度67%、熱度1.05；5日法人2138126股。動能維持而廣度收窄，維持確認；燃料電池與AI液冷的產能分開。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 2138126,
+        "covered_tickers": [
+          "3017",
+          "3324",
+          "8996"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3017",
+          "3324",
+          "8996"
+        ],
+        "monthly_issuers": [
+          "3017",
+          "3324"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "MLCC",
+      "status": "Cooling",
+      "direction": "↓",
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 37.14,
+        "momentum_percentile": 71.43,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.64
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 37.14、動能71.43、廣度67%、熱度0.64；5日法人-5332298股。相對排名與廣度較昨日下降，描述降溫；高容／車用／AI應用不可相加。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -5332298,
+        "covered_tickers": [
+          "2327",
+          "2492",
+          "4760"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2327",
+          "2492",
+          "4760"
+        ],
+        "monthly_issuers": [
+          "2327",
+          "2492",
+          "4760"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "PSU",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 48.57,
+        "momentum_percentile": 65.71,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.63
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 48.57、動能65.71、廣度100%、熱度0.63；5日法人-7427594股。廣度改善而相對排名及成交熱度仍偏弱，尚未足以列領先主線。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -7427594,
+        "covered_tickers": [
+          "2301",
+          "2308",
+          "2312",
+          "6282",
+          "6412"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2301",
+          "2308",
+          "2312",
+          "6282",
+          "6412"
+        ],
+        "monthly_issuers": [
+          "2301",
+          "2308",
+          "2312",
+          "6282"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "HVDC_800V",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 57.14,
+        "momentum_percentile": 62.86,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.82
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 57.14、動能62.86、廣度100%、熱度0.82；5日法人-8711673股。相對強度與廣度較穩定；路線或展示不是付費量產與產品別毛利。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -8711673,
+        "covered_tickers": [
+          "2301",
+          "2308",
+          "3665",
+          "6282"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2301",
+          "2308",
+          "3665",
+          "6282"
+        ],
+        "monthly_issuers": [
+          "2301",
+          "2308",
+          "3665",
+          "6282"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "BBU",
+      "status": "Cooling",
+      "direction": null,
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 11.43,
+        "momentum_percentile": 57.14,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.5
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 11.43、動能57.14、廣度67%、熱度0.5；5日法人-1564846股。相對排名偏弱且量能低，未由單月合併成長推論題材全面改善。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -1564846,
+        "covered_tickers": [
+          "3211",
+          "4931",
+          "6781"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3211",
+          "4931",
+          "6781"
+        ],
+        "monthly_issuers": [
+          "3211",
+          "4931",
+          "6781"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "OPTICAL_1P6T",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 17.14,
+        "momentum_percentile": 85.71,
+        "breadth_above_ma20_pct": 60,
+        "heat": 0.67
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 17.14、動能85.71、廣度60%、熱度0.67；5日法人-1712021股。動能回升但相對排名低、廣度分歧，維持早期形成。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -1712021,
+        "covered_tickers": [
+          "3081",
+          "3163",
+          "3450",
+          "4979",
+          "6442"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3081",
+          "3163",
+          "3450",
+          "4979",
+          "6442"
+        ],
+        "monthly_issuers": [
+          "3081",
+          "3163",
+          "3450",
+          "4979",
+          "6442"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "CPO",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 8.57,
+        "momentum_percentile": 82.86,
+        "breadth_above_ma20_pct": 50,
+        "heat": 0.59
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 8.57、動能82.86、廣度50%、熱度0.59；5日法人-3185907股。動能續升但相對排名與成交熱度低，維持早期形成；未證明付費量產。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -3185907,
+        "covered_tickers": [
+          "3081",
+          "3163",
+          "3363",
+          "3450",
+          "6442",
+          "6451"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3081",
+          "3163",
+          "3363",
+          "3450",
+          "6442",
+          "6451"
+        ],
+        "monthly_issuers": [
+          "3081",
+          "3163",
+          "3363",
+          "3450",
+          "6442",
+          "6451"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "AI_NETWORKING",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 91.43,
+        "momentum_percentile": 34.29,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.42
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 91.43、動能34.29、廣度100%、熱度1.42；5日法人-101063股。相對排名及廣度高而短動能降溫，維持確認；未使用12/7智邦11月收入。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -101063,
+        "covered_tickers": [
+          "2345",
+          "6285"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2345",
+          "6285"
+        ],
+        "monthly_issuers": [
+          "6285"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "CONNECTOR",
+      "status": "Cooling",
+      "direction": "↓",
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 45.71,
+        "momentum_percentile": 17.14,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.97
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 45.71、動能17.14、廣度67%、熱度0.97；5日法人-175143股。相對排名與動能下降，描述降溫；設計導入未直接等於收入。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -175143,
+        "covered_tickers": [
+          "3533",
+          "3665",
+          "6197"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3533",
+          "3665",
+          "6197"
+        ],
+        "monthly_issuers": [
+          "3533",
+          "3665",
+          "6197"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "AI_ODM",
+      "status": "Cooling",
+      "direction": null,
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 28.57,
+        "momentum_percentile": 0.0,
+        "breadth_above_ma20_pct": 11,
+        "heat": 0.78
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 28.57、動能0.0、廣度11%、熱度0.78；5日法人-25577425股。相對強度、短動能及廣度偏弱；AI服務器成長與合併毛利／現金流分開。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -25577425,
+        "covered_tickers": [
+          "2317",
+          "2324",
+          "2356",
+          "2357",
+          "2376",
+          "2382",
+          "3231",
+          "3706",
+          "6669"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2317",
+          "2324",
+          "2356",
+          "2357",
+          "2376",
+          "2382",
+          "3231",
+          "3706",
+          "6669"
+        ],
+        "monthly_issuers": [
+          "2317",
+          "2324",
+          "2356",
+          "2357",
+          "2376",
+          "2382",
+          "3231",
+          "3706",
+          "6669"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "CHASSIS",
+      "status": "Dormant",
+      "direction": null,
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 5.71,
+        "momentum_percentile": 22.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.58
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 5.71、動能22.86、廣度0%、熱度0.58；5日法人342135股。相對排名低、廣度0%，產品路線展望未形成廣泛價格參與。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 342135,
+        "covered_tickers": [
+          "3013",
+          "8210"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "3013",
+          "8210"
+        ],
+        "monthly_issuers": [
+          "3013",
+          "8210"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "RAIL",
+      "status": "Dormant",
+      "direction": null,
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 2.86,
+        "momentum_percentile": 20.0,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.96
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 2.86、動能20.0、廣度100%、熱度0.96；5日法人-490495股。相對排名低，單一成分與單日短動能不足形成廣泛主線。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -490495,
+        "covered_tickers": [
+          "2059"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2059"
+        ],
+        "monthly_issuers": [
+          "2059"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "FAB_ENGINEERING",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 60.0,
+        "momentum_percentile": 45.71,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.62
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 60.0、動能45.71、廣度100%、熱度0.62；5日法人707057股。廣度較高但量能與短動能偏低；工程承諾不是已認列收入，6826缺價格及Q3原件。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 707057,
+        "covered_tickers": [
+          "2404",
+          "5536",
+          "6139",
+          "6196",
+          "6691",
+          "6944"
+        ],
+        "uncovered_tickers": [
+          "6826"
+        ],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2404",
+          "5536",
+          "6139",
+          "6196",
+          "6691",
+          "6944"
+        ],
+        "monthly_issuers": [
+          "2404",
+          "5536",
+          "6139",
+          "6196",
+          "6691",
+          "6826",
+          "6944"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "EDGE_AI",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 71.43,
+        "momentum_percentile": 8.57,
+        "breadth_above_ma20_pct": 100,
+        "heat": 1.02
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 71.43、動能8.57、廣度100%、熱度1.02；5日法人2926464股。相對強度及廣度仍高，但短動能低，續觀察排名；既有產品收入與新平台量產分開。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 2926464,
+        "covered_tickers": [
+          "2395",
+          "2454"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2395",
+          "2454"
+        ],
+        "monthly_issuers": [
+          "2395",
+          "2454"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "PHYSICAL_AI",
+      "status": "Emerging",
+      "direction": null,
+      "previous_status": "Emerging",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 74.29,
+        "momentum_percentile": 51.43,
+        "breadth_above_ma20_pct": 100,
+        "heat": 0.66
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 74.29、動能51.43、廣度100%、熱度0.66；5日法人8757402股。成分站上均線，但仍需連續觀察相對與動能，商業化歸因未核足。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 8757402,
+        "covered_tickers": [
+          "2049",
+          "2233",
+          "2359",
+          "2385",
+          "2395",
+          "2464"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2049",
+          "2233",
+          "2359",
+          "2385",
+          "2395",
+          "2464"
+        ],
+        "monthly_issuers": [
+          "2049",
+          "2233",
+          "2359",
+          "2385",
+          "2395",
+          "2464"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "GRID_POWER_EQUIPMENT",
+      "status": "Cooling",
+      "direction": null,
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 40.0,
+        "momentum_percentile": 11.43,
+        "breadth_above_ma20_pct": 33,
+        "heat": 0.53
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 40.0、動能11.43、廣度33%、熱度0.53；5日法人5442408股。相對排名及廣度未支持重新確認；在手工程不是已收款。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 5442408,
+        "covered_tickers": [
+          "1503",
+          "1504",
+          "1513",
+          "1514",
+          "1519",
+          "2371"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "1503",
+          "1504",
+          "1513",
+          "1514",
+          "1519",
+          "2371"
+        ],
+        "monthly_issuers": [
+          "1503",
+          "1504",
+          "1513",
+          "1514",
+          "1519",
+          "2371"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "DEFENSE_UNMANNED_SYSTEMS",
+      "status": "Dormant",
+      "direction": null,
+      "previous_status": "Dormant",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 20.0,
+        "momentum_percentile": 14.29,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.5
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 20.0、動能14.29、廣度0%、熱度0.5；5日法人2766443股。相對及廣度偏弱；本次只看公開公司層級一般營收，不研究武器技術、能力或部署。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 2766443,
+        "covered_tickers": [
+          "2208",
+          "2634",
+          "3718",
+          "8033"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2208",
+          "2634",
+          "3718",
+          "8033"
+        ],
+        "monthly_issuers": [
+          "2208",
+          "2634",
+          "3718",
+          "8033"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "LEO_SATELLITE",
+      "status": "Confirmed",
+      "direction": null,
+      "previous_status": "Confirmed",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 68.57,
+        "momentum_percentile": 25.71,
+        "breadth_above_ma20_pct": 75,
+        "heat": 0.97
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 68.57、動能25.71、廣度75%、熱度0.97；5日法人79046360股。相對排名與多數成分參與支持確認，短動能偏低；網通與衛星收入不混。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": 79046360,
+        "covered_tickers": [
+          "2301",
+          "2312",
+          "2313",
+          "2412",
+          "3491",
+          "4904",
+          "6285",
+          "6412"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2301",
+          "2312",
+          "2313",
+          "2412",
+          "3491",
+          "4904",
+          "6285",
+          "6412"
+        ],
+        "monthly_issuers": [
+          "2301",
+          "2312",
+          "2313",
+          "2412",
+          "4904",
+          "6285"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    },
+    {
+      "id": "BULK_SHIPPING",
+      "status": "Cooling",
+      "direction": null,
+      "previous_status": "Cooling",
+      "metrics_as_of": "2026-12-04",
+      "metrics": {
+        "rs_percentile": 54.29,
+        "momentum_percentile": 2.86,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.57
+      },
+      "review_reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 54.29、動能2.86、廣度67%、熱度0.57；5日法人-894090股。相對排名尚可但短動能持續偏低，租約與營運現金及船舶處分收益需分開。",
+      "qualitative_reviewed_at": "2026-12-08T12:14:04+08:00",
+      "qualitative_review_status": "retrospective_partial_reconstruction",
+      "capital_confirmation": {
+        "as_of": "2026-12-04",
+        "window_start": "2026-11-30",
+        "dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "unit": "shares",
+        "five_session_net_shares": -894090,
+        "covered_tickers": [
+          "2606",
+          "2637",
+          "5608"
+        ],
+        "uncovered_tickers": [],
+        "note": "TWSE及TPEx原表三大法人合計淨股數，非淨金額；只加總完整5日公司，跨公司不能視為資金規模排名。",
+        "sources": [
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F11%2F30&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261201&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F01&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261202&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F02&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261203&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F03&type=Daily&sect=EW&response=json",
+          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?date=2026%2F12%2F04&type=Daily&sect=EW&response=json"
+        ]
+      },
+      "fundamental_evidence": {
+        "quarterly_issuers": [
+          "2606",
+          "2637",
+          "5608"
+        ],
+        "monthly_issuers": [
+          "2606",
+          "2637"
+        ],
+        "scope": "公司實績；產品／題材歸因未全面核足，詳逐日證據清單"
+      },
+      "sources_manifest": "research/backfills/2026-12-07-incremental/historical-evidence-2026-12-04.json"
+    }
+  ],
+  "material_changes": [
+    {
+      "theme_id": "MLCC",
+      "from": "Confirmed",
+      "to": "Cooling",
+      "direction": "↓",
+      "reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 37.14、動能71.43、廣度67%、熱度0.64；5日法人-5332298股。相對排名與廣度較昨日下降，描述降溫；高容／車用／AI應用不可相加。"
+    },
+    {
+      "theme_id": "CONNECTOR",
+      "from": "Confirmed",
+      "to": "Cooling",
+      "direction": "↓",
+      "reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 45.71、動能17.14、廣度67%、熱度0.97；5日法人-175143股。相對排名與動能下降，描述降溫；設計導入未直接等於收入。"
+    }
+  ],
+  "limitations": [
+    "104/105現行獨立公司有行情；6826未在config。",
+    "原方法歷史量能仍為混合來源；2345除權差異只在研究副本用官方OHLCV處理。",
+    "描述性狀態由同一methodology人工判斷，不新增交易門檻、不影響正式技術初選或推薦。",
+    "來源按各日日期篩選；未取得產品別毛利、完整訂單與歷史當時券商模型的維度保留Unknown。"
+  ]
+}

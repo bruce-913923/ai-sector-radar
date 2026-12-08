@@ -1,0 +1,120 @@
+{
+  "run_id": "2026-12-08-asof-20261207-incremental",
+  "base_sha": "78c92d00f1e1a8f4c99259c6140578bab74cb81d",
+  "evidence_cutoff": "2026-12-07",
+  "researched_at": "2026-12-08T12:10:30+08:00",
+  "quarterly_originals_obtained": 34,
+  "quarterly_gap_before": 23,
+  "quarterly_gap_after": 1,
+  "remaining_quarterly_issuers": [
+    "6826"
+  ],
+  "previously_deferred_tasks_searched": 232,
+  "substantive_partial_evidence_tasks": 94,
+  "old_tasks_resolved": 0,
+  "new_forecast_tickers": [
+    "2376",
+    "6669",
+    "2382",
+    "3711",
+    "3443"
+  ],
+  "changed_research_themes": [
+    "ABF",
+    "AI_ASIC",
+    "AI_NETWORKING",
+    "AI_ODM",
+    "BULK_SHIPPING",
+    "CCL",
+    "CDU_HEAT_EXCHANGER",
+    "CHASSIS",
+    "CONNECTOR",
+    "COWOS",
+    "CPO",
+    "EDGE_AI",
+    "FAB_ENGINEERING",
+    "GRID_POWER_EQUIPMENT",
+    "HANDLER",
+    "HBM_EXTENSION",
+    "HEAT_SPREADER",
+    "HVDC_800V",
+    "HVLP",
+    "LEO_SATELLITE",
+    "LIQUID_COOLING",
+    "MLCC",
+    "OPTICAL_1P6T",
+    "PACKAGING_EQUIP",
+    "PROBE",
+    "PSU",
+    "TEST_SOCKET",
+    "T_GLASS"
+  ],
+  "publication": "local_only_not_pushed_or_deployed",
+  "validation": {
+    "repository_tests_passed": 91,
+    "research_ui": "passed",
+    "rendered_data_without_browser": "passed",
+    "cutoff_market_stocks_passed": 104,
+    "historical_official_close_checks": 416,
+    "historical_breadth_checks": 144,
+    "scope_and_date_invariants": "passed",
+    "browser_visual": "blocked_by_automatic_approval_review",
+    "full_results_ref": "research/backfills/2026-12-07-incremental/validation-results.json"
+  },
+  "additional_active_tasks_checked": 5,
+  "last_refined_at": "2026-12-08T12:10:31+08:00",
+  "finalized_at": "2026-12-08T12:23:30+08:00",
+  "attempted_research_themes": 36,
+  "notebooks_with_substantive_new_facts": 28,
+  "historical_reconstruction_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "historical_reconstruction_role": "retrospective_20261208_not_published_on_historical_dates",
+  "sources_registered": 93,
+  "stages": [
+    {
+      "stage": 1,
+      "name": "題材庫與公司缺口",
+      "status": "preserved_no_new_admission",
+      "change": "不重跑已驗收的上一批市場注意度盤點；既有registry 36題材／105家公司、候選覆蓋缺口全部保留。新原件不構成新增公司商業連結，未改taxonomy或config。"
+    },
+    {
+      "stage": 2,
+      "name": "Active主線與歷史缺日",
+      "status": "incremental_evidence_completed_with_limits",
+      "change": "保留ASIC／網通／CCL三條Active；補公司現金反證、產能版本與議程。12/1–4四日各以當日資料重建36題材，標明12/8回溯，非歷史實際發布。"
+    },
+    {
+      "stage": 3,
+      "name": "季度與全體專項待辦",
+      "status": "partial_substantive_progress_not_full_resolution",
+      "quarterly_originals": 34,
+      "tracked_originals_this_run": 30,
+      "legacy_originals": 4,
+      "quarterly_gaps_before": 23,
+      "quarterly_gaps_after": 1,
+      "previous_deferred_searched": 232,
+      "partial_progress": 94,
+      "search_attempt_without_substantive_new_evidence": 138,
+      "extra_active_checks": 5,
+      "newly_resolved": 0,
+      "notebooks_with_new_facts": 28,
+      "notebooks_with_attempt_ledger": 36
+    },
+    {
+      "stage": 4,
+      "name": "A/B/C擴散",
+      "status": "reviewed_no_candidates",
+      "change": "新增原季度與現金反證；不把主受惠者重複當擴散，A/B/C皆0。"
+    },
+    {
+      "stage": 5,
+      "name": "預期差與優先研究",
+      "status": "incremental_assessment_only",
+      "change": "五家預期差保留Insufficient Data；創意採12/4較晚EPS版本並調參考倍數，優先assessments僅改3443；技術初選、推薦與候選預覽保留新main既有內容。"
+    }
+  ]
+}

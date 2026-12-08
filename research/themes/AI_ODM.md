@@ -794,3 +794,42 @@ Change log：本兩task維持in_progress；新增官方口徑/股數、三份年
 
 ### Open questions / Change log
 逐家尚缺：產品歸因、最新原始Q3附註／現金流、未來加權及稀釋股數、同年度估值情境。全量核查結果及排除來源見 `research/backfills/2026-12-07/company-evidence.json`。所有未完成舊task保留，本批履行範圍見research-queue的backfill_review。
+
+
+## 2026-12-08 增量研究：證據截止 2026-12-07
+
+實查時間：2026-12-08T12:10:30+08:00。本次不重跑正式行情、不回填正式推薦；原底稿及預估版本保留。
+
+### 原季度實績、現金與成長反證
+- 2357 華碩：原合併財報Q3基本EPS29.13、前三季67.96元，前三季營業現金流淨流出1,388.65億元。品牌未經查核簡報的EPS29.1、收入與庫存另有口徑；兩者不能拼接成同一獲利／現金模型。 [原來源](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2357&year=115)；發布／上傳日2026-11-12。
+- 新增預估版本 2376：{"ticker": "2376", "published_on": "2026-11-23", "source": "https://news.cnyes.com/news/print/6670095", "forecaster": "FactSet via dated Cnyes reprint", "statistic": "median", "headline_sample_size": 9, "sample_size_scope": "headline current fiscal year only; future-year sample not separately disclosed", "estimates": [{"year": 2026, "value": 40.68}, {"year": 2027, "value": 39.54}, {"year": 2028, "value": 44.92}], "change_pct": null, "future_share_basis": null, "note": "找到的日期版本，非保證截止日最後一版；前值日期、樣本成分與未來股數未核足，不計可比revision。"}
+- 新增預估版本 2382：{"ticker": "2382", "published_on": "2026-11-18", "source": "https://news.cnyes.com/news/print/6665792", "forecaster": "FactSet via dated Cnyes reprint", "statistic": "median", "headline_sample_size": 21, "sample_size_scope": "headline current fiscal year only; future-year sample not separately disclosed", "estimates": [{"year": 2026, "value": 26.43}, {"year": 2027, "value": 31.62}, {"year": 2028, "value": 37.62}], "change_pct": null, "future_share_basis": null, "note": "找到的日期版本，非保證截止日最後一版；前值日期、樣本成分與未來股數未核足，不計可比revision。"}
+- 新增預估版本 6669：{"ticker": "6669", "published_on": "2026-11-09", "source": "https://news.cnyes.com/news/print/6652878", "forecaster": "FactSet via dated Cnyes reprint", "statistic": "median", "headline_sample_size": 15, "sample_size_scope": "headline current fiscal year only; future-year sample not separately disclosed", "estimates": [{"year": 2026, "value": 134.92}, {"year": 2027, "value": 197.75}, {"year": 2028, "value": 243.74}], "change_pct": null, "future_share_basis": null, "note": "找到的日期版本，非保證截止日最後一版；前值日期、樣本成分與未來股數未核足，不計可比revision。"}
+
+### 尚未解決及後續觸發
+公司層級季度與現金資料不能代替產品別訂單／毛利、合格產能、客戶驗收、未來股數或原券商合理倍數。逐項實際查詢、採用／排除與觸發條件見 `research/backfills/2026-12-07-incremental/task-disposition.json`；未達原驗收條件不結案。
+
+- 增量專項：11/11具名法說採訪：Q3毛利率4.2%與Q2持平、EPS0.71；9M EPS2.47。管理層稱缺料無需提列、短料到貨後可出貨，是當時說法，仍需季度存貨周轉、減損及收款驗證。2027–2028新專案及L10收入增加為展望，不能由L層級推出統一毛利。 [來源](https://money.udn.com/money/story/5710/9870108)；發布2026-11-11，實查2026-12-08T12:10:31+08:00。
+
+
+### 本輪逐項處置索引（232項增量批次之本題材部分）
+
+實查2026-12-08T12:14:28+08:00；證據截止12/7。完整查詢字串、來源日期／採用排除、原件欄位與剩餘條件保存在 `research/backfills/2026-12-07-incremental/task-disposition.json`，與queue逐項一致。
+
+- `AI_ODM-gap-01`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-gap-02`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-gap-03`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-gap-04`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-3231-post-gds-eps-basis`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-6669-forward-verification`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2382-forward-verification`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2356-forward-verification`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 11/11具名法說採訪：Q3毛利率4.2%與Q2持平、EPS0.71；9M EPS2.47。管理層稱缺料無需提列、短料到貨後可出貨，是當時說法，仍需季度存貨周轉、減損及收款驗證。2027–2028新專案及L10收入增加為展望，不能由L層級推出統一毛利。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2357-forward-verification`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2376-forward-verification`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-3706-forward-verification`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-6669-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2382-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2317-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2356-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2357-valuation-evidence`：已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+- `AI_ODM-2376-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
