@@ -23,7 +23,7 @@ class DatedReplayTests(unittest.TestCase):
             push = {"ref": "refs/heads/main", "head_commit": {"modified": ["ops/market-data-watchdog.json"]}}
             payload.write_text(json.dumps(push))
             with patch.object(update_data, "ROOT", root), patch.dict(os.environ, {
-                "GITHUB_EVENT_NAME": "push", "GITHUB_EVENT_PATH": str(payload)
+                "GITHUB_EVENT_NAME": "push", "GITHUB_EVENT_PATH": str(payload), "GITHUB_SHA": ""
             }):
                 self.assertEqual(update_data.replay_market_date(today), "2026-12-07")
                 with patch.dict(os.environ, {"GITHUB_EVENT_NAME": "schedule"}):

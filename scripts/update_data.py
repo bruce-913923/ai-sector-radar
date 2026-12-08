@@ -510,8 +510,7 @@ def validate_replay_date(target, official_dates, persisted_market_date=None):
         raise ValueError("A newer completed market date exists; refusing to regress the live dashboard")
 
 
-def update_history(config):
-    target = replay_market_date()
+def update_history(config, target=None):
     history = read_json(HISTORY_PATH, {"benchmark": {}, "stocks": {}})
     benchmark = history.get("benchmark") or {}
     benchmark_symbol = benchmark.get("symbol") or "^TWII"
@@ -793,7 +792,7 @@ def main():
     config = read_json(CONFIG_PATH)
     if not config or not config.get("sectors"):
         raise RuntimeError("config/sectors.json is empty")
-    history = update_history(config)
+    history = update_history(config, target=replay_market_date())
     rotation = build_rotation(config, history)
     if len(rotation["sectors"]) < 3:
         raise RuntimeError("rotation build produced too few sectors")
