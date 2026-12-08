@@ -40,3 +40,16 @@ const malicious=ctx.forecastDetails([{metric:'<script>',period:'2027',value:1}])
 assert(!malicious.includes('<script>'));
 assert(source.includes("queue: '../state/research-queue.json'"));
 console.log('Structured research UI regression checks passed');
+const flowStart=source.indexOf('function capitalFlowHtml(');
+const flowEnd=source.indexOf('function detailHtml(',flowStart);
+assert(flowStart>=0&&flowEnd>flowStart);
+vm.runInContext(source.slice(flowStart,flowEnd),ctx);
+const map=JSON.parse(fs.readFileSync('state/market-theme-map.json','utf8'));
+const sample=map.themes.find(x=>x.capital_confirmation?.by_market?.TWSE&&x.capital_confirmation?.by_market?.TPEx?.covered_tickers?.length);
+if(sample){
+  const vis=ctx.capitalFlowHtml(sample);
+  assert(vis.includes('上市')&&vis.includes('上櫃')&&vis.includes('當日')&&vis.includes('五日'));
+}
+const partial=ctx.capitalFlowHtml({capital_confirmation:{as_of:'2026-12-08',window_start:'2026-12-02',unit:'shares',uncovered_tickers:['1234'],covered_tickers:[]}});
+assert(partial.includes('1 檔待確認')&&!partial.includes('0 股'));
+assert.strictEqual(ctx.capitalFlowHtml({}), '');

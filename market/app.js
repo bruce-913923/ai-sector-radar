@@ -457,6 +457,22 @@ function dimRow([key, label, hint], fiveDim) {
   return `<div class="dim"><span>${label}</span><span class="dots" title="${esc(text)}">${dots}</span><span class="exp">${esc(text)} · ${hint}</span></div>`;
 }
 
+function capitalFlowHtml(mkt) {
+  const c = mkt?.capital_confirmation;
+  if (!c?.as_of || c.unit !== 'shares') return '';
+  const qty = n => Number.isSafeInteger(n) ? `${n > 0 ? '+' : ''}${n.toLocaleString('zh-TW')} 股` : '待確認';
+  const listed = c.by_market?.TWSE;
+  const otc = c.by_market?.TPEx ?? (c.covered_tickers?.length ? c : null);
+  const partial = c.uncovered_tickers?.length > 0;
+  const lines = [
+    listed ? `上市（${listed.covered_tickers.length} 檔）：當日 ${qty(listed.daily_net_shares)}，五日 ${qty(listed.five_session_net_shares)}` : '',
+    otc?.covered_tickers?.length ? `上櫃（${otc.covered_tickers.length} 檔）：五日 ${qty(otc.five_session_net_shares)}` : '',
+    partial ? `${c.uncovered_tickers.length} 檔待確認，未納入小計` : ''
+  ].filter(Boolean);
+  if (!lines.length) return '';
+  return `<h4 style="margin-top:14px">三大法人買賣超 <small>${esc(c.window_start)} 至 ${esc(c.as_of)}</small></h4>${lines.map(line => `<p class="note">${esc(line)}</p>`).join('')}`;
+}
+
 function detailHtml(t) {
   const c = t.current;
   const reg = registryTheme(t.id) || {};
@@ -503,6 +519,7 @@ function detailHtml(t) {
         <div class="waves">${waves || '<span class="note">一年內沒有強勢波段</span>'}</div>
         <h4 style="margin-top:14px">研究判斷 <small>研究排程給的等第（高／中高／中／低／無），格數是頁面換算，不是公式分數</small></h4>
         ${DIMS.map(d => dimRow(d, mkt.five_dim)).join('') || '<div class="note">尚無研究評分</div>'}
+        ${capitalFlowHtml(mkt)}
       </div>
       <div>
         <h4>族群內公司</h4>
