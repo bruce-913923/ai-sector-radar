@@ -887,3 +887,9 @@ p36明示股票股利基準日7/29，比較期EPS追溯調整：2025H1基本13.1
 - [查詢來源](https://www.selaw.com.tw/Chinese/LawDetail/LawArticleReference?lawDataid=16823479)
 - [查詢來源](https://www.twse.com.tw/rwd/zh/company/applylisting?response=html)
 - [2026-12-08](https://www.tpex.org.tw/www/zh-tw/company/applicant?date=2026&response=json)
+
+## 2026-12-09｜公司原公告核對（不更新量價）
+
+- [兆聯逐股公告](https://tw.stock.yahoo.com/quote/6944.TW/announcement)、[同期交叉核對](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f37e087-dba9-41e7-8611-c4bc13521884)：兆聯2026年11月合併營收26.10834億元，月增1.08%、年增44.22%；前11月年增43.62%。逐股公告轉載與金額交叉一致；非AI專屬收入，未證明工程回款。 單季現金流與應收原因須待原財報，不用媒體訂單數補欄。
+- [洋基12/3公告轉載](https://news.ustv.com.tw/companynews/274490)：洋基12/3澄清未發布2027年度財務預測；媒體所述營收再倍增不是公司財測。
+- [洋基12/7公告轉載](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a6376637-60dc-44ce-86c3-160a45f4a2ad)：洋基12/7澄清未發布2026Q4財務預測；媒體所述第四季單月45至50億元不是公司財測。 現金轉換、討論中的接單與候選評級維持原狀。
