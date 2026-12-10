@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
-  "mode": "historical_close_replay",
+  "mode": "daily_watchdog",
   "requested_for": "2026-12-10",
-  "attempt": 15,
-  "reason": "Scheduled close maintenance: no active Update Market Data run and published market still December 9; replay only the date-pinned December 10 official close",
+  "attempt": 16,
+  "reason": "Same-day Taipei verified close; historical mode only accepts prior Taipei dates and stopped before generating data. Correct once via normal same-day mode.",
   "evidence": {
     "official_index_date": "2026-12-10",
     "official_index_close": 38880.12,
@@ -12,8 +12,7 @@
     "main_market_date": "2026-12-09",
     "public_market_date": "2026-12-09",
     "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48448083508",
-    "latest_failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48400806609"
+    "latest_failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48492742808"
   },
-  "requested_at": "2026-12-10T07:05:11.444Z",
-  "replay_for": "2026-12-10"
+  "requested_at": "2026-12-10T07:07:02.736Z"
 }
