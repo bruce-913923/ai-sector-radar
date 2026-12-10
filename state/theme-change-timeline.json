@@ -12,13 +12,111 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
-  ],
-  "missing_snapshot_dates": [
+    "2026-12-08",
     "2026-12-09"
   ],
+  "missing_snapshot_dates": [],
   "snapshot_dates_without_material_changes": [],
   "themes": [
+    {
+      "theme_id": "CCL",
+      "events": [
+        {
+          "date": "2026-12-03",
+          "from_status": "Confirmed",
+          "to_status": "Accelerating",
+          "direction": "↑",
+          "reason": "12/8回溯重建2026-12-03收盤後視角（非當時發布）：RS 85.71、動能100.0、廣度100%、熱度1.2；5日法人5852777股。相對排名續升且廣度達100%，參與增強，描述為加速；擴產規劃不等同合格產出。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-08-asof-20261203-historical-reconstruction.json"
+        },
+        {
+          "date": "2026-12-09",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↓",
+          "reason": "12/9 市場觀察：動能分位 91.43→57.14、廣度仍 50%；上市淨買主要來自南亞，不當成全題材資金一致或狀態降級。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-03",
+      "latest_date": "2026-12-09",
+      "material_change_count": 2,
+      "has_reversal": true
+    },
+    {
+      "theme_id": "LIQUID_COOLING",
+      "events": [
+        {
+          "date": "2026-12-03",
+          "from_status": "Emerging",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/8回溯重建2026-12-03收盤後視角（非當時發布）：RS 71.43、動能91.43、廣度100%、熱度1.03；5日法人1035942股。相對與廣度連續改善，描述為已形成主題；產品別收入仍不足。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-08-asof-20261203-historical-reconstruction.json"
+        },
+        {
+          "date": "2026-12-07",
+          "from_status": "Mature",
+          "to_status": "Emerging",
+          "direction": "↑",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-09",
+          "from_status": "Emerging",
+          "to_status": "Emerging",
+          "direction": "↓",
+          "reason": "12/9 市場觀察：動能分位 88.57→37.14；與 CDU 同三檔，不當作兩組獨立證據，不改狀態。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-03",
+      "latest_date": "2026-12-09",
+      "material_change_count": 2,
+      "has_reversal": true
+    },
+    {
+      "theme_id": "OPTICAL_1P6T",
+      "events": [
+        {
+          "date": "2026-12-03",
+          "from_status": "Cooling",
+          "to_status": "Emerging",
+          "direction": "↑",
+          "reason": "12/8回溯重建2026-12-03收盤後視角（非當時發布）：RS 17.14、動能51.43、廣度100%、熱度0.65；5日法人1846789股。廣度與動能改善，只作早期形成；量產歸因未核足。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-08-asof-20261203-historical-reconstruction.json"
+        },
+        {
+          "date": "2026-12-07",
+          "from_status": "Emerging",
+          "to_status": "Cooling",
+          "direction": "↓",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-09",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↑",
+          "reason": "12/9 市場觀察：站上月線從 1/5 增至 3/5，動能分位從 74.29 升至 91.43；僅量價變化，不改質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-03",
+      "latest_date": "2026-12-09",
+      "material_change_count": 2,
+      "has_reversal": false
+    },
     {
       "theme_id": "AI_NETWORKING",
       "events": [
@@ -39,11 +137,20 @@
           "reason": "12/8 相對強度分位 88.57、動能分位 51.43、月線上廣度 100%（前日 50%）、成交熱度 1.49。 其餘質化證據仍沿用前次，單日量價不足以改狀態。 這是廣度變動，不是分類升降。",
           "baseline": false,
           "source": "history/theme-map/2026-12-08-daily-research.json"
+        },
+        {
+          "date": "2026-12-09",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/9 市場觀察：相對強度分位 88.57→100、兩檔皆在月線上；上市單日淨賣、近五日仍淨買，維持研究等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
         }
       ],
       "first_date": "2026-12-08",
-      "latest_date": "2026-12-08",
-      "material_change_count": 1,
+      "latest_date": "2026-12-09",
+      "material_change_count": 2,
       "has_reversal": false
     },
     {
@@ -488,51 +595,6 @@
       "has_reversal": false
     },
     {
-      "theme_id": "CCL",
-      "events": [
-        {
-          "date": "2026-12-03",
-          "from_status": "Confirmed",
-          "to_status": "Accelerating",
-          "direction": "↑",
-          "reason": "12/8回溯重建2026-12-03收盤後視角（非當時發布）：RS 85.71、動能100.0、廣度100%、熱度1.2；5日法人5852777股。相對排名續升且廣度達100%，參與增強，描述為加速；擴產規劃不等同合格產出。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-asof-20261203-historical-reconstruction.json"
-        }
-      ],
-      "first_date": "2026-12-03",
-      "latest_date": "2026-12-03",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "LIQUID_COOLING",
-      "events": [
-        {
-          "date": "2026-12-03",
-          "from_status": "Emerging",
-          "to_status": "Confirmed",
-          "direction": "↑",
-          "reason": "12/8回溯重建2026-12-03收盤後視角（非當時發布）：RS 71.43、動能91.43、廣度100%、熱度1.03；5日法人1035942股。相對與廣度連續改善，描述為已形成主題；產品別收入仍不足。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-asof-20261203-historical-reconstruction.json"
-        },
-        {
-          "date": "2026-12-07",
-          "from_status": "Mature",
-          "to_status": "Emerging",
-          "direction": "↑",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-03",
-      "latest_date": "2026-12-03",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
       "theme_id": "CDU_HEAT_EXCHANGER",
       "events": [
         {
@@ -549,33 +611,6 @@
           "from_status": "Mature",
           "to_status": "Emerging",
           "direction": "↑",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-03",
-      "latest_date": "2026-12-03",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "OPTICAL_1P6T",
-      "events": [
-        {
-          "date": "2026-12-03",
-          "from_status": "Cooling",
-          "to_status": "Emerging",
-          "direction": "↑",
-          "reason": "12/8回溯重建2026-12-03收盤後視角（非當時發布）：RS 17.14、動能51.43、廣度100%、熱度0.65；5日法人1846789股。廣度與動能改善，只作早期形成；量產歸因未核足。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-asof-20261203-historical-reconstruction.json"
-        },
-        {
-          "date": "2026-12-07",
-          "from_status": "Emerging",
-          "to_status": "Cooling",
-          "direction": "↓",
           "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
           "baseline": true,
           "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
