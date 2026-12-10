@@ -561,3 +561,7 @@ last_checked_at=2026-10-11T22:13:39.000+08:00；三父task next_check_at=2026-10
 
 - [2026-11-18 原始公告](https://www.kinsus.com.tw/en/news/newsroom/detail/news_category1/news_20261118)：景碩公開表示 NVIDIA 投資逾 US$1B，支持桃園青年廠擴充高階載板產能。
 - [2026-11-17 原始公告](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx)：NVIDIA 證實與景碩簽訂多年協議，NVIDIA 專屬高階 ABF 載板產能目標逾現有 3.5 倍；預計 2027 下半年開始生產，新增產能目標為 2028 第三季。
+
+
+### 2026-12-10 原件增量查核
+- 公開資訊觀測站 115/11 合併營收：欣興 197.51418 億元（年增 71.14%），南電 66.87764 億元（年增 89.22%），景碩 54.72054 億元（年增 55.40%）。營收均上升，但 ABF／BT／其他產品組合分母不同，不能據此重算 2027 經常性 EPS 或合理倍數。 [原件 1](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11.csv)

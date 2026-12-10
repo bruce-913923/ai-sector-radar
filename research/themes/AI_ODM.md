@@ -840,3 +840,7 @@ Change log：本兩task維持in_progress；新增官方口徑/股數、三份年
 仁寶12/8原件：11月自結合併營收764.52億元、月減12.3%、年增21.4%；前11月8,459.79億元、年增22.3%。月減與年增並存，合併值不可代替 AI 伺服器的出貨、毛利或現金轉換。
 
 - [2026-12-08](https://www.compal.com/zh-hant/media/368/ren-bao-dian-nao-min-guo-115nian-shi-yi-yue-fen)
+
+
+### 2026-12-10 原件增量查核
+- 鴻海 11 月未經查核合併營收 12,607.97140 億元，月減 3.41%、年增 49.33%；前 11 月年增 41.44%。出貨與產品組合仍需原件分項，單靠集團營收無法估算 AI 機櫃銷量、毛利或年度稀釋 EPS。 [原件 1](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11.csv) [原件 2](https://www.honhai.com/en-us/press-center/press-releases/latest-news/2169)
