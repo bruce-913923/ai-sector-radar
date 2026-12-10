@@ -2,18 +2,18 @@
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "historical_close_replay",
-  "requested_for": "2026-12-09",
-  "attempt": 14,
-  "reason": "Approved December 9 recovery on December 10 Taipei; replay the exact official December 9 close without advancing the date or replacing newer market data",
+  "requested_for": "2026-12-10",
+  "attempt": 15,
+  "reason": "Scheduled close maintenance: no active Update Market Data run and published market still December 9; replay only the date-pinned December 10 official close",
   "evidence": {
-    "official_index_date": "2026-12-09",
-    "official_index_close": 38633.29,
-    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261209&response=json",
-    "main_market_date": "2026-12-08",
-    "public_market_date": "2026-12-08",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48007586169",
+    "official_index_date": "2026-12-10",
+    "official_index_close": 38880.12,
+    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261210&response=json",
+    "main_market_date": "2026-12-09",
+    "public_market_date": "2026-12-09",
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48448083508",
     "latest_failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48400806609"
   },
-  "requested_at": "2026-12-10T01:23:57.535Z",
-  "replay_for": "2026-12-09"
+  "requested_at": "2026-12-10T07:05:11.444Z",
+  "replay_for": "2026-12-10"
 }
