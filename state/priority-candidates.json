@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "market_as_of": "2026-12-11",
-  "evaluated_at": "2026-12-11T07:03:45.364366+00:00",
-  "mode": "research_preview_not_backdated",
+  "evaluated_at": "2026-12-11T07:09:09.643885+00:00",
+  "mode": "live",
   "criteria_status": "owner_approved_initial_baseline",
   "candidates": [
     {
@@ -1121,10 +1121,29 @@
         "trigger_level": 1494.3332,
         "setup": "ma20_reclaim"
       },
-      "fundamental": {},
-      "risk": {},
-      "research_readiness": {},
-      "research_readiness_state": "not_started",
+      "fundamental": {
+        "status": "leading_evidence",
+        "summary": "11 月公司美元營收約 14.17 億美元，年增 95.75%；既有台幣營收資料獨立口徑。",
+        "sources": [
+          "https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
+      },
+      "risk": {
+        "status": "unknown",
+        "summary": "未核定產品／客戶毛利、營運資金轉換、客供料認列及新版逐年EPS分母；新營收不可取代舊模型。",
+        "sources": [
+          "https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
+      },
+      "research_readiness": {
+        "status": "in_progress",
+        "reason": "未核定產品／客戶毛利、營運資金轉換、客供料認列及新版逐年EPS分母；新營收不可取代舊模型。"
+      },
+      "research_readiness_state": "in_progress",
       "recommendation_case": {},
       "recommendation_gate": {
         "ready": false,
@@ -1832,28 +1851,26 @@
         "setup": "ma20_reclaim"
       },
       "fundamental": {
-        "status": "verified_improvement",
-        "summary": "中華電 11/4 原件：Q3合併營收675.9億元、年增16.7%，EPS1.57元。11/10原件：10月自結合併營收237.5億元、年增13.4%，EPS0.46元，資通訊營收年增39.9%。手機銷售、核心電信、資通訊及子公司均有貢獻；不可當成低軌衛星收入或毛利，本次未核得其獨立貢獻及合約回收。",
-        "reviewed_at": "2026-12-08T15:32:07+08:00",
-        "valid_until": "2026-12-08",
+        "status": "leading_evidence",
+        "summary": "11 月合併營收 233.4 億、年增 8.8%，單月 EPS 0.40、前 11 月 5.11，公司層級實績。",
         "sources": [
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340",
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610"
-        ]
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1210-1620"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
       },
       "risk": {
         "status": "unknown",
-        "summary": "未核得11月原件、低軌個別合約及收入回收、同口徑估值，不把集團增長視為低軌題材獲利或核過風險。",
-        "reviewed_at": "2026-12-08T15:32:07+08:00",
-        "valid_until": "2026-12-08",
+        "summary": "衛星／IDC 驗收收款、個別業務毛利和新版估值未足，技術通過不代表推薦。",
         "sources": [
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340",
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610"
-        ]
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1210-1620"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
       },
       "research_readiness": {
         "status": "in_progress",
-        "reason": "經技術初選，但商業歸因和風險未完成，不進正式推薦。"
+        "reason": "衛星／IDC 驗收收款、個別業務毛利和新版估值未足，技術通過不代表推薦。"
       },
       "research_readiness_state": "in_progress",
       "recommendation_case": {},
@@ -6234,6 +6251,11 @@
     {
       "market_date": "2026-12-08",
       "evaluated_at": "2026-12-08T07:06:30.284400+00:00",
+      "tickers": []
+    },
+    {
+      "market_date": "2026-12-11",
+      "evaluated_at": "2026-12-11T07:09:09.643885+00:00",
       "tickers": []
     }
   ],
