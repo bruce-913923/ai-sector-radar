@@ -1,24 +1,177 @@
 {
   "schema_version": "1.0",
-  "market_as_of": "2026-12-10",
+  "market_as_of": "2026-12-11",
   "trading_dates": [
-    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+  ],
+  "available_snapshot_dates": [
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10"
   ],
-  "available_snapshot_dates": [
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09"
-  ],
   "missing_snapshot_dates": [
-    "2026-12-10"
+    "2026-12-11"
   ],
   "snapshot_dates_without_material_changes": [],
   "themes": [
+    {
+      "theme_id": "AI_STORAGE",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "from_status": "Cooling",
+          "to_status": "Emerging",
+          "direction": "→",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-10",
+          "from_status": "Emerging",
+          "to_status": "Emerging",
+          "direction": "↑",
+          "reason": "12/10 相對強度 65.71→65.71；動能 60.0→71.43；月線上廣度 50%→100%；熱度 0.74。此為收盤量價對照，既有質化等第未重評。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-10-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "COWOS",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "from_status": "Accelerating",
+          "to_status": "Cooling",
+          "direction": "↓",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-10",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↑",
+          "reason": "12/10 相對強度 74.29→71.43；動能 25.71→34.29；月線上廣度 0%→50%；熱度 1.12。此為收盤量價對照，既有質化等第未重評。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-10-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "HEAT_SPREADER",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "from_status": "Mature",
+          "to_status": "Cooling",
+          "direction": "↓",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-10",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↑",
+          "reason": "12/10 相對強度 45.71→85.71；動能 48.57→85.71；月線上廣度 0%→100%；熱度 0.99。此為收盤量價對照，既有質化等第未重評。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-10-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "MLCC",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "from_status": "Confirmed",
+          "to_status": "Cooling",
+          "direction": "↓",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-10",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↑",
+          "reason": "12/10 相對強度 34.29→45.71；動能 14.29→31.43；月線上廣度 0%→100%；熱度 0.57。此為收盤量價對照，既有質化等第未重評。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-10-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "DEFENSE_UNMANNED_SYSTEMS",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "from_status": "Cooling",
+          "to_status": "Dormant",
+          "direction": "↓",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        },
+        {
+          "date": "2026-12-10",
+          "from_status": "Dormant",
+          "to_status": "Dormant",
+          "direction": "↑",
+          "reason": "12/10 相對強度 51.43→57.14；動能 97.14→100.0；月線上廣度 50%→100%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-10-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "TEST_SOCKET",
+      "events": [
+        {
+          "date": "2026-12-10",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↑",
+          "reason": "12/10 相對強度 11.43→20.0；動能 11.43→11.43；月線上廣度 0%→67%；熱度 0.7。此為收盤量價對照，既有質化等第未重評。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-10-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
     {
       "theme_id": "AI_NETWORKING",
       "events": [
@@ -182,24 +335,6 @@
       "has_reversal": false
     },
     {
-      "theme_id": "AI_STORAGE",
-      "events": [
-        {
-          "date": "2026-12-07",
-          "from_status": "Cooling",
-          "to_status": "Emerging",
-          "direction": "→",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-07",
-      "latest_date": "2026-12-07",
-      "material_change_count": 0,
-      "has_reversal": false
-    },
-    {
       "theme_id": "T_GLASS",
       "events": [
         {
@@ -254,24 +389,6 @@
       "has_reversal": false
     },
     {
-      "theme_id": "COWOS",
-      "events": [
-        {
-          "date": "2026-12-07",
-          "from_status": "Accelerating",
-          "to_status": "Cooling",
-          "direction": "↓",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-07",
-      "latest_date": "2026-12-07",
-      "material_change_count": 0,
-      "has_reversal": false
-    },
-    {
       "theme_id": "PACKAGING_EQUIP",
       "events": [
         {
@@ -279,24 +396,6 @@
           "from_status": "Emerging",
           "to_status": "Cooling",
           "direction": "→",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-07",
-      "latest_date": "2026-12-07",
-      "material_change_count": 0,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "HEAT_SPREADER",
-      "events": [
-        {
-          "date": "2026-12-07",
-          "from_status": "Mature",
-          "to_status": "Cooling",
-          "direction": "↓",
           "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
           "baseline": true,
           "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
@@ -385,6 +484,24 @@
         {
           "date": "2026-12-07",
           "from_status": "Emerging",
+          "to_status": "Cooling",
+          "direction": "↓",
+          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
+          "baseline": true,
+          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
+        }
+      ],
+      "first_date": "2026-12-07",
+      "latest_date": "2026-12-07",
+      "material_change_count": 0,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "CONNECTOR",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "from_status": "Accelerating",
           "to_status": "Cooling",
           "direction": "↓",
           "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
@@ -506,24 +623,6 @@
       "has_reversal": false
     },
     {
-      "theme_id": "DEFENSE_UNMANNED_SYSTEMS",
-      "events": [
-        {
-          "date": "2026-12-07",
-          "from_status": "Cooling",
-          "to_status": "Dormant",
-          "direction": "↓",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-07",
-      "latest_date": "2026-12-07",
-      "material_change_count": 0,
-      "has_reversal": false
-    },
-    {
       "theme_id": "LEO_SATELLITE",
       "events": [
         {
@@ -539,60 +638,6 @@
       "first_date": "2026-12-07",
       "latest_date": "2026-12-07",
       "material_change_count": 0,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "MLCC",
-      "events": [
-        {
-          "date": "2026-12-04",
-          "from_status": "Confirmed",
-          "to_status": "Cooling",
-          "direction": "↓",
-          "reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 37.14、動能71.43、廣度67%、熱度0.64；5日法人-5332298股。相對排名與廣度較昨日下降，描述降溫；高容／車用／AI應用不可相加。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-asof-20261204-historical-reconstruction.json"
-        },
-        {
-          "date": "2026-12-07",
-          "from_status": "Confirmed",
-          "to_status": "Cooling",
-          "direction": "↓",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-04",
-      "latest_date": "2026-12-04",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "CONNECTOR",
-      "events": [
-        {
-          "date": "2026-12-04",
-          "from_status": "Confirmed",
-          "to_status": "Cooling",
-          "direction": "↓",
-          "reason": "12/8回溯重建2026-12-04收盤後視角（非當時發布）：RS 45.71、動能17.14、廣度67%、熱度0.97；5日法人-175143股。相對排名與動能下降，描述降溫；設計導入未直接等於收入。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-asof-20261204-historical-reconstruction.json"
-        },
-        {
-          "date": "2026-12-07",
-          "from_status": "Accelerating",
-          "to_status": "Cooling",
-          "direction": "↓",
-          "reason": "12/8回溯研究截至12/7；前次10/16至本次的跨度比較，不是12/7當日升降級或連續每日研究紀錄。",
-          "baseline": true,
-          "source": "history/theme-map/2026-12-08-asof-20261207-research-backfill.json"
-        }
-      ],
-      "first_date": "2026-12-04",
-      "latest_date": "2026-12-04",
-      "material_change_count": 1,
       "has_reversal": false
     }
   ]
