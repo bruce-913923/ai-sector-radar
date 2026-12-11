@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-08",
-  "review_policy": "12/8僅新增當日唯一技術通過2412研究，重大風險仍Unknown；不延長其他gate、不寫正式推薦歷史。",
+  "as_of": "2026-12-11",
+  "review_policy": "只覆核 12/11 機器技術通過者；重大歸因與估值仍不完整，不延長其他公司門檻。",
   "companies": [
     {
       "ticker": "3231",
@@ -2102,45 +2102,65 @@
       "ticker": "2412",
       "company_name": "中華電",
       "fundamental": {
-        "status": "verified_improvement",
-        "summary": "中華電 11/4 原件：Q3合併營收675.9億元、年增16.7%，EPS1.57元。11/10原件：10月自結合併營收237.5億元、年增13.4%，EPS0.46元，資通訊營收年增39.9%。手機銷售、核心電信、資通訊及子公司均有貢獻；不可當成低軌衛星收入或毛利，本次未核得其獨立貢獻及合約回收。",
-        "reviewed_at": "2026-12-08T15:32:07+08:00",
-        "valid_until": "2026-12-08",
+        "status": "leading_evidence",
+        "summary": "11 月合併營收 233.4 億、年增 8.8%，單月 EPS 0.40、前 11 月 5.11，公司層級實績。",
         "sources": [
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340",
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610"
-        ]
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1210-1620"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
       },
       "risk": {
         "status": "unknown",
-        "summary": "未核得11月原件、低軌個別合約及收入回收、同口徑估值，不把集團增長視為低軌題材獲利或核過風險。",
-        "reviewed_at": "2026-12-08T15:32:07+08:00",
-        "valid_until": "2026-12-08",
+        "summary": "衛星／IDC 驗收收款、個別業務毛利和新版估值未足，技術通過不代表推薦。",
         "sources": [
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340",
-          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610"
-        ]
+          "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1210-1620"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
       },
       "research_readiness": {
         "status": "in_progress",
-        "reason": "經技術初選，但商業歸因和風險未完成，不進正式推薦。"
+        "reason": "衛星／IDC 驗收收款、個別業務毛利和新版估值未足，技術通過不代表推薦。"
       },
       "recommendation_case": {}
+    },
+    {
+      "ticker": "2345",
+      "company_name": "智邦",
+      "fundamental": {
+        "status": "leading_evidence",
+        "summary": "11 月公司美元營收約 14.17 億美元，年增 95.75%；既有台幣營收資料獨立口徑。",
+        "sources": [
+          "https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
+      },
+      "risk": {
+        "status": "unknown",
+        "summary": "未核定產品／客戶毛利、營運資金轉換、客供料認列及新版逐年EPS分母；新營收不可取代舊模型。",
+        "sources": [
+          "https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/"
+        ],
+        "reviewed_at": "2026-12-11",
+        "valid_until": "2026-12-18"
+      },
+      "research_readiness": {
+        "status": "in_progress",
+        "reason": "未核定產品／客戶毛利、營運資金轉換、客供料認列及新版逐年EPS分母；新營收不可取代舊模型。"
+      }
     }
   ],
-  "evidence_cutoff": "2026-12-08",
-  "updated_at": "2026-12-08T15:32:07+08:00",
+  "evidence_cutoff": "2026-12-10",
+  "updated_at": "2026-12-11T15:05:40+08:00",
   "review_scope": {
-    "technical_market_as_of": "2026-12-07",
-    "reviewed_at": "2026-12-08T11:04:34+08:00",
     "technical_pass_tickers": [
-      "3037",
-      "3443",
-      "8996"
+      "2345",
+      "2412"
     ],
-    "fundamental_reviewed": 3,
-    "research_complete": 0,
-    "risk_unknown": 3,
-    "formal_recommendations_written": 0
+    "source_priority_date": "2026-12-11",
+    "full_company_review": false,
+    "formal_recommendation_expected": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "as_of": "2026-12-10",
-  "previous_as_of": "2026-12-09",
+  "as_of": "2026-12-11",
+  "previous_as_of": "2026-12-10",
   "market": "TW",
   "methodology": "registry/methodology.md",
   "rating_legend": {
@@ -16,11 +16,11 @@
   "market_context": {
     "regime": "Bear",
     "risk_budget_cap": 0.2,
-    "benchmark_close": 38880.12,
-    "rotation_as_of": "2026-12-10",
-    "analysis_as_of": "2026-12-10",
-    "benchmark_close_as_of": "2026-12-10",
-    "researched_at": "2026-12-10T15:09:08+08:00"
+    "benchmark_close": 36814.39,
+    "rotation_as_of": "2026-12-11",
+    "analysis_as_of": "2026-12-11",
+    "benchmark_close_as_of": "2026-12-11",
+    "researched_at": "2026-12-11T15:05:40+08:00"
   },
   "top_main_themes": [
     {
@@ -28,24 +28,24 @@
       "id": "AI_ASIC",
       "status": "Confirmed",
       "direction": "↑",
-      "change": "12/10 相對強度 91.43→94.29；動能 31.43→57.14；月線上廣度 67%→67%；熱度 1.26。此為收盤量價對照，既有質化等第未重評。",
-      "reviewed_at": "2026-12-10T15:09:08+08:00"
+      "change": "12/11 相對強度 94.29→88.57；動能 57.14→28.57；月線上廣度 67%→0%；熱度 1.19。僅收盤量價對照，未重評質化等第。",
+      "reviewed_at": "2026-12-11T15:05:40+08:00"
     },
     {
       "rank": 2,
       "id": "AI_NETWORKING",
       "status": "Confirmed",
       "direction": "↓",
-      "change": "12/10 相對強度 100.0→100.0；動能 77.14→65.71；月線上廣度 100%→100%；熱度 1.57。此為收盤量價對照，既有質化等第未重評。",
-      "reviewed_at": "2026-12-10T15:09:08+08:00"
+      "change": "12/11 相對強度 100.0→97.14；動能 65.71→88.57；月線上廣度 100%→100%；熱度 1.59。僅收盤量價對照，未重評質化等第。",
+      "reviewed_at": "2026-12-11T15:05:40+08:00"
     },
     {
       "rank": 3,
       "id": "CCL",
       "status": "Confirmed",
       "direction": "↑",
-      "change": "12/10 相對強度 71.43→62.86；動能 57.14→20.0；月線上廣度 50%→50%；熱度 1.08。此為收盤量價對照，既有質化等第未重評。",
-      "reviewed_at": "2026-12-10T15:09:08+08:00"
+      "change": "12/11 相對強度 62.86→48.57；動能 20.0→2.86；月線上廣度 50%→0%；熱度 1.03。僅收盤量價對照，未重評質化等第。",
+      "reviewed_at": "2026-12-11T15:05:40+08:00"
     }
   ],
   "themes": [
@@ -61,38 +61,32 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 77.14,
-        "momentum_percentile": 48.57,
+        "rs_percentile": 80.0,
+        "momentum_percentile": 42.86,
         "breadth_above_ma20_pct": 0,
         "heat": 1.28
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/10 相對強度 82.86→77.14；動能 20.0→48.57；月線上廣度 0%→0%；熱度 1.28。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 77.14→80.0；動能 48.57→42.86；月線上廣度 0%→0%；熱度 1.28。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-11-10",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -33167720,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2330"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -100,14 +94,12 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2330"
-            ],
-            "daily_net_shares": -5112736,
-            "five_session_net_shares": -33167720
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
       "prior_qualitative_review": {
         "market_as_of": "2026-12-07",
@@ -127,35 +119,29 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 94.29,
-        "momentum_percentile": 57.14,
-        "breadth_above_ma20_pct": 67,
-        "heat": 1.26
+        "rs_percentile": 88.57,
+        "momentum_percentile": 28.57,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.19
       },
       "previous_status": "Confirmed",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T12:10:30+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -281001,
-        "covered_tickers": [
-          "2454",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "3661",
           "3443",
-          "3661"
+          "2454"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -163,20 +149,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2454",
-              "3443",
-              "3661"
-            ],
-            "daily_net_shares": 1630743,
-            "five_session_net_shares": -281001
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 91.43→94.29；動能 31.43→57.14；月線上廣度 67%→67%；熱度 1.26。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 94.29→88.57；動能 57.14→28.57；月線上廣度 67%→0%；熱度 1.19。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -197,35 +179,29 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 68.57,
-        "momentum_percentile": 42.86,
-        "breadth_above_ma20_pct": 33,
-        "heat": 0.96
+        "rs_percentile": 60.0,
+        "momentum_percentile": 25.71,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.95
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -48752805,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2330",
-          "2449",
-          "3711"
+          "3711",
+          "2449"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -233,20 +209,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2330",
-              "2449",
-              "3711"
-            ],
-            "daily_net_shares": -5775795,
-            "five_session_net_shares": -48752805
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 62.86→68.57；動能 28.57→42.86；月線上廣度 0%→33%；熱度 0.96。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 68.57→60.0；動能 42.86→25.71；月線上廣度 33%→0%；熱度 0.95。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -267,34 +239,28 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 28.57,
-        "momentum_percentile": 54.29,
-        "breadth_above_ma20_pct": 50,
+        "rs_percentile": 37.14,
+        "momentum_percentile": 68.57,
+        "breadth_above_ma20_pct": 0,
         "heat": 0.5
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -21955985,
-        "covered_tickers": [
-          "2344",
-          "2408"
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "2408",
+          "2344"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -302,19 +268,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2344",
-              "2408"
-            ],
-            "daily_net_shares": -2009706,
-            "five_session_net_shares": -21955985
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 25.71→28.57；動能 40.0→54.29；月線上廣度 0%→50%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 28.57→37.14；動能 54.29→68.57；月線上廣度 50%→0%；熱度 0.5。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-04",
       "prior_qualitative_review": {
@@ -335,42 +298,42 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 65.71,
-        "momentum_percentile": 71.43,
-        "breadth_above_ma20_pct": 100,
-        "heat": 0.74
+        "rs_percentile": 71.43,
+        "momentum_percentile": 74.29,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.73
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "當期上櫃逐股，無上市成分。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上櫃使用本次已驗證五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 1300878,
+        "five_session_net_shares": 321122,
         "covered_tickers": [
-          "3260",
-          "8299"
+          "8299",
+          "3260"
         ],
         "uncovered_tickers": [],
         "sources": [
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "只納入當期已核對上櫃股數；上市待 17:00；不與舊窗或全市場總額相加。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
-              "3260",
-              "8299"
+              "8299",
+              "3260"
             ],
-            "daily_net_shares": 385894,
-            "five_session_net_shares": 1300878
+            "daily_net_shares": -493765,
+            "five_session_net_shares": 321122
           },
           "TWSE": {
             "covered_tickers": [],
@@ -378,11 +341,11 @@
             "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-tpex-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 65.71→65.71；動能 60.0→71.43；月線上廣度 50%→100%；熱度 0.74。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 65.71→71.43；動能 71.43→74.29；月線上廣度 100%→0%；熱度 0.73。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -404,39 +367,33 @@
       },
       "metrics": {
         "rs_percentile": 2.86,
-        "momentum_percentile": 22.86,
+        "momentum_percentile": 17.14,
         "breadth_above_ma20_pct": 0,
-        "heat": 0.93
+        "heat": 0.89
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/10 相對強度 8.57→2.86；動能 45.71→22.86；月線上廣度 0%→0%；熱度 0.93。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 2.86→2.86；動能 22.86→17.14；月線上廣度 0%→0%；熱度 0.89。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-05",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -12080211,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "3037",
-          "3189",
-          "8046"
+          "8046",
+          "3189"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -444,16 +401,12 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "3037",
-              "3189",
-              "8046"
-            ],
-            "daily_net_shares": -4649151,
-            "five_session_net_shares": -12080211
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
       "prior_qualitative_review": {
         "market_as_of": "2026-12-07",
@@ -473,47 +426,43 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 40.0,
-        "momentum_percentile": 2.86,
-        "breadth_above_ma20_pct": 40,
-        "heat": 1.0
+        "rs_percentile": 62.86,
+        "momentum_percentile": 22.86,
+        "breadth_above_ma20_pct": 20,
+        "heat": 0.96
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/10 相對強度 37.14→40.0；動能 2.86→2.86；月線上廣度 0%→40%；熱度 1.0。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 40.0→62.86；動能 2.86→22.86；月線上廣度 40%→20%；熱度 0.96。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-11-30",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -70232765,
+        "five_session_net_shares": -8756275,
         "covered_tickers": [
           "1815",
           "5340",
-          "5475",
-          "1303",
-          "1802"
+          "5475"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "1802",
+          "1303"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
@@ -521,19 +470,16 @@
               "5340",
               "5475"
             ],
-            "daily_net_shares": -3544208,
-            "five_session_net_shares": -25601206
+            "daily_net_shares": 2033404,
+            "five_session_net_shares": -8756275
           },
           "TWSE": {
-            "covered_tickers": [
-              "1303",
-              "1802"
-            ],
-            "daily_net_shares": 8998211,
-            "five_session_net_shares": -44631559
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
       "prior_qualitative_review": {
         "market_as_of": "2026-12-07",
@@ -553,65 +499,57 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 62.86,
-        "momentum_percentile": 20.0,
-        "breadth_above_ma20_pct": 50,
-        "heat": 1.08
+        "rs_percentile": 48.57,
+        "momentum_percentile": 2.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.03
       },
       "previous_status": "Confirmed",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T12:10:30+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/10 相對強度 71.43→62.86；動能 57.14→20.0；月線上廣度 50%→50%；熱度 1.08。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 62.86→48.57；動能 20.0→2.86；月線上廣度 50%→0%；熱度 1.03。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-05",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -5396681,
+        "five_session_net_shares": 2431939,
         "covered_tickers": [
-          "6274",
-          "1303",
-          "2383",
-          "6213"
+          "6274"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "2383",
+          "6213",
+          "1303"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "6274"
             ],
-            "daily_net_shares": -112566,
-            "five_session_net_shares": -810044
+            "daily_net_shares": -530348,
+            "five_session_net_shares": 2431939
           },
           "TWSE": {
-            "covered_tickers": [
-              "1303",
-              "2383",
-              "6213"
-            ],
-            "daily_net_shares": -3508495,
-            "five_session_net_shares": -4586637
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
       "prior_qualitative_review": {
         "market_as_of": "2026-12-07",
@@ -632,39 +570,39 @@
       },
       "metrics": {
         "rs_percentile": 5.71,
-        "momentum_percentile": 5.71,
+        "momentum_percentile": 11.43,
         "breadth_above_ma20_pct": 0,
-        "heat": 0.63
+        "heat": 0.59
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "當期上櫃逐股，無上市成分。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上櫃使用本次已驗證五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -5152527,
+        "five_session_net_shares": -1888301,
         "covered_tickers": [
           "8358"
         ],
         "uncovered_tickers": [],
         "sources": [
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "只納入當期已核對上櫃股數；上市待 17:00；不與舊窗或全市場總額相加。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "8358"
             ],
-            "daily_net_shares": -241913,
-            "five_session_net_shares": -5152527
+            "daily_net_shares": -749629,
+            "five_session_net_shares": -1888301
           },
           "TWSE": {
             "covered_tickers": [],
@@ -672,11 +610,11 @@
             "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-tpex-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 2.86→5.71；動能 8.57→5.71；月線上廣度 0%→0%；熱度 0.63。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 5.71→5.71；動能 5.71→11.43；月線上廣度 0%→0%；熱度 0.59。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-11-09",
       "prior_qualitative_review": {
@@ -697,37 +635,31 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 60.0,
-        "momentum_percentile": 8.57,
-        "breadth_above_ma20_pct": 50,
-        "heat": 1.06
+        "rs_percentile": 51.43,
+        "momentum_percentile": 14.29,
+        "breadth_above_ma20_pct": 25,
+        "heat": 1.03
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "change_note": "今日反彈／動能改善，仍需連續性確認，不因單日強勢直接升格主線。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -5536558,
-        "covered_tickers": [
-          "2313",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2368",
           "3044",
+          "2313",
           "4958"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -735,21 +667,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2313",
-              "2368",
-              "3044",
-              "4958"
-            ],
-            "daily_net_shares": 1851515,
-            "five_session_net_shares": -5536558
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 77.14→60.0；動能 5.71→8.57；月線上廣度 50%→50%；熱度 1.06。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 60.0→51.43；動能 8.57→14.29；月線上廣度 50%→25%；熱度 1.03。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-05",
       "prior_qualitative_review": {
@@ -770,34 +697,28 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 71.43,
-        "momentum_percentile": 34.29,
-        "breadth_above_ma20_pct": 50,
-        "heat": 1.12
+        "rs_percentile": 68.57,
+        "momentum_percentile": 31.43,
+        "breadth_above_ma20_pct": 0,
+        "heat": 1.11
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -38032005,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2330",
           "3711"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -805,19 +726,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2330",
-              "3711"
-            ],
-            "daily_net_shares": -5530137,
-            "five_session_net_shares": -38032005
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 74.29→71.43；動能 25.71→34.29；月線上廣度 0%→50%；熱度 1.12。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 71.43→68.57；動能 34.29→31.43；月線上廣度 50%→0%；熱度 1.11。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-11-10",
       "prior_qualitative_review": {
@@ -839,44 +757,40 @@
       },
       "metrics": {
         "rs_percentile": 25.71,
-        "momentum_percentile": 25.71,
-        "breadth_above_ma20_pct": 50,
-        "heat": 0.55
+        "momentum_percentile": 34.29,
+        "breadth_above_ma20_pct": 25,
+        "heat": 0.53
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -3966769,
+        "five_session_net_shares": 271799,
         "covered_tickers": [
           "3131",
           "6187",
-          "6640",
-          "2464",
-          "2467",
+          "6640"
+        ],
+        "uncovered_tickers": [
           "3583",
+          "2467",
           "6196",
+          "2464",
           "6438"
         ],
-        "uncovered_tickers": [],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
@@ -884,26 +798,20 @@
               "6187",
               "6640"
             ],
-            "daily_net_shares": 133292,
-            "five_session_net_shares": 37951
+            "daily_net_shares": 30757,
+            "five_session_net_shares": 271799
           },
           "TWSE": {
-            "covered_tickers": [
-              "2464",
-              "2467",
-              "3583",
-              "6196",
-              "6438"
-            ],
-            "daily_net_shares": -1789981,
-            "five_session_net_shares": -4004720
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 28.57→25.71；動能 42.86→25.71；月線上廣度 25%→50%；熱度 0.55。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 25.71→25.71；動能 25.71→34.29；月線上廣度 50%→25%；熱度 0.53。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -924,42 +832,42 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 31.43,
+        "rs_percentile": 28.57,
         "momentum_percentile": 0.0,
-        "breadth_above_ma20_pct": 50,
-        "heat": 0.84
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.77
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "當期上櫃逐股，無上市成分。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上櫃使用本次已驗證五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 259947,
+        "five_session_net_shares": 44421,
         "covered_tickers": [
           "6223",
           "6510"
         ],
         "uncovered_tickers": [],
         "sources": [
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "只納入當期已核對上櫃股數；上市待 17:00；不與舊窗或全市場總額相加。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "6223",
               "6510"
             ],
-            "daily_net_shares": 125901,
-            "five_session_net_shares": 259947
+            "daily_net_shares": -182469,
+            "five_session_net_shares": 44421
           },
           "TWSE": {
             "covered_tickers": [],
@@ -967,11 +875,11 @@
             "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-tpex-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 22.86→31.43；動能 0.0→0.0；月線上廣度 0%→50%；熱度 0.84。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 31.43→28.57；動能 0.0→0.0；月線上廣度 50%→0%；熱度 0.77。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-03",
       "prior_qualitative_review": {
@@ -992,62 +900,56 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 20.0,
-        "momentum_percentile": 11.43,
-        "breadth_above_ma20_pct": 67,
-        "heat": 0.7
+        "rs_percentile": 14.29,
+        "momentum_percentile": 20.0,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.67
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 15284,
+        "five_session_net_shares": 167360,
         "covered_tickers": [
           "6510",
-          "6683",
+          "6683"
+        ],
+        "uncovered_tickers": [
           "6515"
         ],
-        "uncovered_tickers": [],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "6510",
               "6683"
             ],
-            "daily_net_shares": 184362,
-            "five_session_net_shares": 82784
+            "daily_net_shares": -124182,
+            "five_session_net_shares": 167360
           },
           "TWSE": {
-            "covered_tickers": [
-              "6515"
-            ],
-            "daily_net_shares": -20428,
-            "five_session_net_shares": -67500
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 11.43→20.0；動能 11.43→11.43；月線上廣度 0%→67%；熱度 0.7。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 20.0→14.29；動能 11.43→20.0；月線上廣度 67%→0%；熱度 0.67。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1069,32 +971,26 @@
       },
       "metrics": {
         "rs_percentile": 0.0,
-        "momentum_percentile": 28.57,
+        "momentum_percentile": 45.71,
         "breadth_above_ma20_pct": 0,
-        "heat": 0.8
+        "heat": 0.79
       },
       "previous_status": "Dormant",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -164836,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "7769"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1102,18 +998,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "7769"
-            ],
-            "daily_net_shares": -2449,
-            "five_session_net_shares": -164836
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 0.0→0.0；動能 17.14→28.57；月線上廣度 0%→0%；熱度 0.8。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 0.0→0.0；動能 28.57→45.71；月線上廣度 0%→0%；熱度 0.79。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-11-09",
       "prior_qualitative_review": {
@@ -1134,62 +1028,55 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 37.14,
-        "momentum_percentile": 17.14,
-        "breadth_above_ma20_pct": 67,
-        "heat": 1.0
+        "rs_percentile": 34.29,
+        "momentum_percentile": 8.57,
+        "breadth_above_ma20_pct": 33,
+        "heat": 0.97
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 702910,
+        "five_session_net_shares": 83697,
         "covered_tickers": [
-          "3324",
+          "3324"
+        ],
+        "uncovered_tickers": [
           "3017",
           "8996"
         ],
-        "uncovered_tickers": [],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "3324"
             ],
-            "daily_net_shares": -32518,
-            "five_session_net_shares": -285407
+            "daily_net_shares": -277009,
+            "five_session_net_shares": 83697
           },
           "TWSE": {
-            "covered_tickers": [
-              "3017",
-              "8996"
-            ],
-            "daily_net_shares": -73099,
-            "five_session_net_shares": 988317
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 42.86→37.14；動能 37.14→17.14；月線上廣度 33%→67%；熱度 1.0。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 37.14→34.29；動能 17.14→8.57；月線上廣度 67%→33%；熱度 0.97。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1211,32 +1098,26 @@
       },
       "metrics": {
         "rs_percentile": 85.71,
-        "momentum_percentile": 85.71,
+        "momentum_percentile": 91.43,
         "breadth_above_ma20_pct": 100,
-        "heat": 0.99
+        "heat": 0.95
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 410880,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "3653"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1244,18 +1125,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "3653"
-            ],
-            "daily_net_shares": 76475,
-            "five_session_net_shares": 410880
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 45.71→85.71；動能 48.57→85.71；月線上廣度 0%→100%；熱度 0.99。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 85.71→85.71；動能 85.71→91.43；月線上廣度 100%→100%；熱度 0.95。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1276,62 +1155,55 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 34.29,
-        "momentum_percentile": 14.29,
-        "breadth_above_ma20_pct": 67,
-        "heat": 1.0
+        "rs_percentile": 31.43,
+        "momentum_percentile": 5.71,
+        "breadth_above_ma20_pct": 33,
+        "heat": 0.97
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 702910,
+        "five_session_net_shares": 83697,
         "covered_tickers": [
-          "3324",
-          "3017",
-          "8996"
+          "3324"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "8996",
+          "3017"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "3324"
             ],
-            "daily_net_shares": -32518,
-            "five_session_net_shares": -285407
+            "daily_net_shares": -277009,
+            "five_session_net_shares": 83697
           },
           "TWSE": {
-            "covered_tickers": [
-              "3017",
-              "8996"
-            ],
-            "daily_net_shares": -73099,
-            "five_session_net_shares": 988317
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 40.0→34.29；動能 34.29→14.29；月線上廣度 33%→67%；熱度 1.0。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 34.29→31.43；動能 14.29→5.71；月線上廣度 67%→33%；熱度 0.97。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1352,63 +1224,56 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 45.71,
-        "momentum_percentile": 31.43,
-        "breadth_above_ma20_pct": 100,
-        "heat": 0.57
+        "rs_percentile": 42.86,
+        "momentum_percentile": 48.57,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.53
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/10 相對強度 34.29→45.71；動能 14.29→31.43；月線上廣度 0%→100%；熱度 0.57。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 45.71→42.86；動能 31.43→48.57；月線上廣度 100%→0%；熱度 0.53。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-02",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -6481496,
+        "five_session_net_shares": 163593,
         "covered_tickers": [
-          "4760",
+          "4760"
+        ],
+        "uncovered_tickers": [
           "2327",
           "2492"
         ],
-        "uncovered_tickers": [],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "4760"
             ],
-            "daily_net_shares": 50903,
-            "five_session_net_shares": -62365
+            "daily_net_shares": 93593,
+            "five_session_net_shares": 163593
           },
           "TWSE": {
-            "covered_tickers": [
-              "2327",
-              "2492"
-            ],
-            "daily_net_shares": 2992003,
-            "five_session_net_shares": -6419131
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
       "prior_qualitative_review": {
         "market_as_of": "2026-12-07",
@@ -1428,37 +1293,31 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 51.43,
-        "momentum_percentile": 51.43,
-        "breadth_above_ma20_pct": 80,
-        "heat": 0.63
+        "rs_percentile": 54.29,
+        "momentum_percentile": 60.0,
+        "breadth_above_ma20_pct": 20,
+        "heat": 0.62
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -15742046,
-        "covered_tickers": [
-          "2301",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2308",
+          "2301",
+          "6412",
           "2312",
-          "6282",
-          "6412"
+          "6282"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1466,22 +1325,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2301",
-              "2308",
-              "2312",
-              "6282",
-              "6412"
-            ],
-            "daily_net_shares": 1570845,
-            "five_session_net_shares": -15742046
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 54.29→51.43；動能 62.86→51.43；月線上廣度 60%→80%；熱度 0.63。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 51.43→54.29；動能 51.43→60.0；月線上廣度 80%→20%；熱度 0.62。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-05",
       "prior_qualitative_review": {
@@ -1502,36 +1355,30 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 54.29,
+        "rs_percentile": 45.71,
         "momentum_percentile": 40.0,
-        "breadth_above_ma20_pct": 50,
-        "heat": 0.8
+        "breadth_above_ma20_pct": 25,
+        "heat": 0.79
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -5546169,
-        "covered_tickers": [
-          "2301",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2308",
+          "2301",
           "3665",
           "6282"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1539,21 +1386,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2301",
-              "2308",
-              "3665",
-              "6282"
-            ],
-            "daily_net_shares": -129033,
-            "five_session_net_shares": -5546169
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 60.0→54.29；動能 54.29→40.0；月線上廣度 50%→50%；熱度 0.8。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 54.29→45.71；動能 40.0→40.0；月線上廣度 50%→25%；熱度 0.79。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-04",
       "prior_qualitative_review": {
@@ -1575,61 +1417,55 @@
       },
       "metrics": {
         "rs_percentile": 22.86,
-        "momentum_percentile": 62.86,
-        "breadth_above_ma20_pct": 33,
+        "momentum_percentile": 65.71,
+        "breadth_above_ma20_pct": 0,
         "heat": 0.5
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -1700069,
+        "five_session_net_shares": -773062,
         "covered_tickers": [
           "3211",
-          "4931",
+          "4931"
+        ],
+        "uncovered_tickers": [
           "6781"
         ],
-        "uncovered_tickers": [],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "3211",
               "4931"
             ],
-            "daily_net_shares": 202547,
-            "five_session_net_shares": -1834853
+            "daily_net_shares": -406380,
+            "five_session_net_shares": -773062
           },
           "TWSE": {
-            "covered_tickers": [
-              "6781"
-            ],
-            "daily_net_shares": 113962,
-            "five_session_net_shares": 134784
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 20.0→22.86；動能 71.43→62.86；月線上廣度 0%→33%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 22.86→22.86；動能 62.86→65.71；月線上廣度 33%→0%；熱度 0.5。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1650,66 +1486,59 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 14.29,
-        "momentum_percentile": 60.0,
-        "breadth_above_ma20_pct": 60,
-        "heat": 0.71
+        "rs_percentile": 17.14,
+        "momentum_percentile": 51.43,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.67
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -8180806,
+        "five_session_net_shares": -3280954,
         "covered_tickers": [
           "3081",
-          "3163",
           "4979",
-          "3450",
-          "6442"
+          "3163"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "6442",
+          "3450"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "3081",
-              "3163",
-              "4979"
+              "4979",
+              "3163"
             ],
-            "daily_net_shares": -1869154,
-            "five_session_net_shares": -6472253
+            "daily_net_shares": -15359,
+            "five_session_net_shares": -3280954
           },
           "TWSE": {
-            "covered_tickers": [
-              "3450",
-              "6442"
-            ],
-            "daily_net_shares": -157018,
-            "five_session_net_shares": -1708553
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 31.43→14.29；動能 91.43→60.0；月線上廣度 60%→60%；熱度 0.71。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 14.29→17.14；動能 60.0→51.43；月線上廣度 60%→0%；熱度 0.67。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1730,68 +1559,60 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 8.57,
-        "momentum_percentile": 45.71,
-        "breadth_above_ma20_pct": 50,
-        "heat": 0.56
+        "rs_percentile": 11.43,
+        "momentum_percentile": 54.29,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.52
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -4132409,
+        "five_session_net_shares": -333058,
         "covered_tickers": [
-          "3081",
-          "3163",
           "3363",
-          "3450",
-          "6442",
-          "6451"
+          "3081",
+          "3163"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "6442",
+          "6451",
+          "3450"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
+              "3363",
               "3081",
-              "3163",
-              "3363"
+              "3163"
             ],
-            "daily_net_shares": -275628,
-            "five_session_net_shares": -1653961
+            "daily_net_shares": -120021,
+            "five_session_net_shares": -333058
           },
           "TWSE": {
-            "covered_tickers": [
-              "3450",
-              "6442",
-              "6451"
-            ],
-            "daily_net_shares": 136358,
-            "five_session_net_shares": -2478448
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 14.29→8.57；動能 65.71→45.71；月線上廣度 33%→50%；熱度 0.56。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 8.57→11.43；動能 45.71→54.29；月線上廣度 50%→0%；熱度 0.52。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1812,34 +1633,28 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 100.0,
-        "momentum_percentile": 65.71,
+        "rs_percentile": 97.14,
+        "momentum_percentile": 88.57,
         "breadth_above_ma20_pct": 100,
-        "heat": 1.57
+        "heat": 1.59
       },
       "previous_status": "Confirmed",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T12:10:30+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 1876853,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2345",
           "6285"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1847,19 +1662,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2345",
-              "6285"
-            ],
-            "daily_net_shares": 2978642,
-            "five_session_net_shares": 1876853
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 100.0→100.0；動能 77.14→65.71；月線上廣度 100%→100%；熱度 1.57。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 100.0→97.14；動能 65.71→88.57；月線上廣度 100%→100%；熱度 1.59。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1880,35 +1692,29 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 42.86,
+        "rs_percentile": 40.0,
         "momentum_percentile": 37.14,
-        "breadth_above_ma20_pct": 33,
-        "heat": 0.97
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.95
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -321362,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "3533",
           "3665",
           "6197"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1916,20 +1722,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "3533",
-              "3665",
-              "6197"
-            ],
-            "daily_net_shares": -123499,
-            "five_session_net_shares": -321362
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 48.57→42.86；動能 22.86→37.14；月線上廣度 0%→33%；熱度 0.97。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 42.86→40.0；動能 37.14→37.14；月線上廣度 33%→0%；熱度 0.95。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -1950,41 +1752,35 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 48.57,
+        "rs_percentile": 65.71,
         "momentum_percentile": 94.29,
         "breadth_above_ma20_pct": 11,
-        "heat": 0.69
+        "heat": 0.68
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -21362157,
-        "covered_tickers": [
-          "2317",
-          "2324",
-          "2356",
-          "2357",
-          "2376",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "6669",
           "2382",
           "3231",
-          "3706",
-          "6669"
+          "2317",
+          "2356",
+          "2324",
+          "2357",
+          "2376",
+          "3706"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -1992,26 +1788,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2317",
-              "2324",
-              "2356",
-              "2357",
-              "2376",
-              "2382",
-              "3231",
-              "3706",
-              "6669"
-            ],
-            "daily_net_shares": -6266664,
-            "five_session_net_shares": -21362157
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 57.14→48.57；動能 88.57→94.29；月線上廣度 11%→11%；熱度 0.69。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 48.57→65.71；動能 94.29→94.29；月線上廣度 11%→11%；熱度 0.68。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2032,34 +1818,28 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 17.14,
-        "momentum_percentile": 77.14,
-        "breadth_above_ma20_pct": 50,
+        "rs_percentile": 20.0,
+        "momentum_percentile": 71.43,
+        "breadth_above_ma20_pct": 0,
         "heat": 0.5
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -82158,
-        "covered_tickers": [
-          "3013",
-          "8210"
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "8210",
+          "3013"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -2067,19 +1847,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "3013",
-              "8210"
-            ],
-            "daily_net_shares": 18742,
-            "five_session_net_shares": -82158
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 17.14→17.14；動能 68.57→77.14；月線上廣度 50%→50%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 17.14→20.0；動能 77.14→71.43；月線上廣度 50%→0%；熱度 0.5。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-11-09",
       "prior_qualitative_review": {
@@ -2100,34 +1877,28 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 11.43,
-        "momentum_percentile": 68.57,
+        "rs_percentile": 8.57,
+        "momentum_percentile": 57.14,
         "breadth_above_ma20_pct": 0,
-        "heat": 0.87
+        "heat": 0.82
       },
       "previous_status": "Dormant",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "change_note": "今日反彈／動能改善，仍需連續性確認，不因單日強勢直接升格主線。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 114406,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2059"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -2135,18 +1906,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2059"
-            ],
-            "daily_net_shares": -11329,
-            "five_session_net_shares": 114406
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 5.71→11.43；動能 51.43→68.57；月線上廣度 0%→0%；熱度 0.87。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 11.43→8.57；動能 68.57→57.14；月線上廣度 0%→0%；熱度 0.82。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2167,68 +1936,58 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 82.86,
-        "momentum_percentile": 80.0,
-        "breadth_above_ma20_pct": 83,
-        "heat": 0.61
+        "rs_percentile": 74.29,
+        "momentum_percentile": 62.86,
+        "breadth_above_ma20_pct": 33,
+        "heat": 0.65
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 240312,
+        "five_session_net_shares": 155238,
         "covered_tickers": [
-          "5536",
+          "5536"
+        ],
+        "uncovered_tickers": [
           "2404",
           "6139",
-          "6196",
           "6691",
+          "6196",
           "6944"
         ],
-        "uncovered_tickers": [],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "5536"
             ],
-            "daily_net_shares": 236217,
-            "five_session_net_shares": 173175
+            "daily_net_shares": -60265,
+            "five_session_net_shares": 155238
           },
           "TWSE": {
-            "covered_tickers": [
-              "2404",
-              "6139",
-              "6196",
-              "6691",
-              "6944"
-            ],
-            "daily_net_shares": -225618,
-            "five_session_net_shares": 67137
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 68.57→82.86；動能 80.0→80.0；月線上廣度 50%→83%；熱度 0.61。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 82.86→74.29；動能 80.0→62.86；月線上廣度 83%→33%；熱度 0.65。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2249,34 +2008,28 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 88.57,
-        "momentum_percentile": 74.29,
+        "rs_percentile": 94.29,
+        "momentum_percentile": 80.0,
         "breadth_above_ma20_pct": 50,
-        "heat": 1.0
+        "heat": 0.99
       },
       "previous_status": "Confirmed",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -1659709,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2395",
           "2454"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -2284,19 +2037,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2395",
-              "2454"
-            ],
-            "daily_net_shares": 1679442,
-            "five_session_net_shares": -1659709
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 97.14→88.57；動能 74.29→74.29；月線上廣度 50%→50%；熱度 1.0。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 88.57→94.29；動能 74.29→80.0；月線上廣度 50%→50%；熱度 0.99。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2317,38 +2067,32 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 91.43,
-        "momentum_percentile": 97.14,
-        "breadth_above_ma20_pct": 100,
-        "heat": 0.74
+        "rs_percentile": 100.0,
+        "momentum_percentile": 100.0,
+        "breadth_above_ma20_pct": 67,
+        "heat": 0.77
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -992831,
-        "covered_tickers": [
-          "2049",
-          "2233",
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2359",
-          "2385",
           "2395",
+          "2385",
+          "2233",
+          "2049",
           "2464"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -2356,23 +2100,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2049",
-              "2233",
-              "2359",
-              "2385",
-              "2395",
-              "2464"
-            ],
-            "daily_net_shares": 105646,
-            "five_session_net_shares": -992831
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 88.57→91.43；動能 100.0→97.14；月線上廣度 83%→100%；熱度 0.74。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 91.43→100.0；動能 97.14→100.0；月線上廣度 100%→67%；熱度 0.77。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2393,38 +2130,32 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 74.29,
-        "momentum_percentile": 88.57,
-        "breadth_above_ma20_pct": 67,
-        "heat": 0.5
+        "rs_percentile": 77.14,
+        "momentum_percentile": 82.86,
+        "breadth_above_ma20_pct": 0,
+        "heat": 0.51
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 5403710,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
+          "1519",
           "1503",
-          "1504",
           "1513",
           "1514",
-          "1519",
+          "1504",
           "2371"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -2432,23 +2163,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "1503",
-              "1504",
-              "1513",
-              "1514",
-              "1519",
-              "2371"
-            ],
-            "daily_net_shares": 1997901,
-            "five_session_net_shares": 5403710
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 80.0→74.29；動能 85.71→88.57；月線上廣度 17%→67%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 74.29→77.14；動能 88.57→82.86；月線上廣度 67%→0%；熱度 0.51。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2470,63 +2194,55 @@
       },
       "metrics": {
         "rs_percentile": 57.14,
-        "momentum_percentile": 100.0,
-        "breadth_above_ma20_pct": 100,
+        "momentum_percentile": 97.14,
+        "breadth_above_ma20_pct": 25,
         "heat": 0.5
       },
       "previous_status": "Dormant",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 2790177,
+        "five_session_net_shares": -215469,
         "covered_tickers": [
-          "3718",
-          "2208",
-          "2634",
-          "8033"
+          "3718"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "2634",
+          "8033",
+          "2208"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "3718"
             ],
-            "daily_net_shares": 290506,
-            "five_session_net_shares": 217345
+            "daily_net_shares": -411040,
+            "five_session_net_shares": -215469
           },
           "TWSE": {
-            "covered_tickers": [
-              "2208",
-              "2634",
-              "8033"
-            ],
-            "daily_net_shares": -174519,
-            "five_session_net_shares": 2572832
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 51.43→57.14；動能 97.14→100.0；月線上廣度 50%→100%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 57.14→57.14；動能 100.0→97.14；月線上廣度 100%→25%；熱度 0.5。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-05",
       "prior_qualitative_review": {
@@ -2547,72 +2263,60 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 97.14,
-        "momentum_percentile": 91.43,
-        "breadth_above_ma20_pct": 88,
-        "heat": 0.91
+        "rs_percentile": 91.43,
+        "momentum_percentile": 77.14,
+        "breadth_above_ma20_pct": 38,
+        "heat": 0.89
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": 21237219,
+        "five_session_net_shares": 281702,
         "covered_tickers": [
-          "3491",
-          "2301",
-          "2312",
-          "2313",
-          "2412",
-          "4904",
-          "6285",
-          "6412"
+          "3491"
         ],
-        "uncovered_tickers": [],
+        "uncovered_tickers": [
+          "2313",
+          "6285",
+          "6412",
+          "4904",
+          "2412",
+          "2312",
+          "2301"
+        ],
         "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/04&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/07&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/08&response=json",
           "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/09&response=json",
-          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json"
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/10&response=json",
+          "https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade?type=Daily&date=2026/12/11&response=json"
         ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [
               "3491"
             ],
-            "daily_net_shares": -23554,
-            "five_session_net_shares": 113891
+            "daily_net_shares": 119149,
+            "five_session_net_shares": 281702
           },
           "TWSE": {
-            "covered_tickers": [
-              "2301",
-              "2312",
-              "2313",
-              "2412",
-              "4904",
-              "6285",
-              "6412"
-            ],
-            "daily_net_shares": 6433012,
-            "five_session_net_shares": 21123328
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 94.29→97.14；動能 94.29→91.43；月線上廣度 88%→88%；熱度 0.91。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 97.14→91.43；動能 91.43→77.14；月線上廣度 88%→38%；熱度 0.89。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2633,35 +2337,29 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 80.0,
-        "momentum_percentile": 82.86,
-        "breadth_above_ma20_pct": 33,
+        "rs_percentile": 82.86,
+        "momentum_percentile": 85.71,
+        "breadth_above_ma20_pct": 0,
         "heat": 0.5
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-10",
-      "capital_note": "兩市場同一五日窗，逐檔核對後分列；上櫃收盤版數字未改。",
+      "metrics_as_of": "2026-12-11",
+      "capital_note": "上市逐股待 17:00；上櫃用本次五日窗。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
       "capital_confirmation": {
-        "as_of": "2026-12-10",
-        "window_start": "2026-12-04",
+        "as_of": "2026-12-11",
+        "window_start": "2026-12-07",
         "unit": "shares",
-        "five_session_net_shares": -836239,
-        "covered_tickers": [
+        "five_session_net_shares": null,
+        "covered_tickers": [],
+        "uncovered_tickers": [
           "2606",
           "2637",
           "5608"
         ],
-        "uncovered_tickers": [],
-        "sources": [
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261204&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261207&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261208&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261209&selectType=ALLBUT0999&response=json",
-          "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261210&selectType=ALLBUT0999&response=json"
-        ],
-        "note": "同一五日窗分列負／正買賣超股數；不是買賣金額，也不是證交所全市場。",
+        "sources": [],
+        "note": "只納入當期核對上櫃，不混入先前上市數字。",
         "by_market": {
           "TPEx": {
             "covered_tickers": [],
@@ -2669,20 +2367,16 @@
             "five_session_net_shares": null
           },
           "TWSE": {
-            "covered_tickers": [
-              "2606",
-              "2637",
-              "5608"
-            ],
-            "daily_net_shares": 771436,
-            "five_session_net_shares": -836239
+            "covered_tickers": [],
+            "daily_net_shares": null,
+            "five_session_net_shares": null
           }
         },
-        "evidence_ref": "history/maintenance/2026-12-10-aligned-capital.json"
+        "evidence_ref": "history/maintenance/2026-12-11-tpex-capital.json"
       },
-      "review_reason": "12/10 相對強度 85.71→80.0；動能 82.86→82.86；月線上廣度 0%→33%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
+      "review_reason": "12/11 相對強度 80.0→82.86；動能 82.86→85.71；月線上廣度 33%→0%；熱度 0.5。僅收盤量價對照，未重評質化等第。",
       "review_sources": [
-        "https://github.com/bruce-913923/ai-sector-radar/blob/b75f0783736a572efa643d5a15ed02d46d4c2b1c/data/latest/rotation.json"
+        "https://github.com/bruce-913923/ai-sector-radar/blob/06bba94f3d5c90bec377b6f117fb03ad70747c33/data/latest/rotation.json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -2751,17 +2445,17 @@
     }
   ],
   "change_summary": [
-    "36 題材收盤量價與廣度更新；原主線優先序及質化等第保留。",
-    "同一五日窗（12/4、7、8、9、10）上市與上櫃逐檔原表均已核對並分列。",
-    "公司／產業原件限定增量見各研究題材；並非整庫重審。"
+    "大盤收 36,814.39（-5.31%），36 題材量價更新；一日波動不直接升降質化等第。",
+    "三條既有研究主線保留，非新的買進／推薦。",
+    "上市逐股 17:00 後處理；上櫃成分五日窗 12/7–12/11。"
   ],
   "evidence_notes": [
-    "12/10 加權收 38,880.12；其大盤廣度不能代替雷達成分股廣度。",
-    "全體相對強度、動能、廣度與熱度取 12/10 同日驗證資料；不把單日變動當升降評。"
+    "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261211&response=json",
+    "研究為七題材原件增量。擴散／預期差等未取得新完整判定，保留原日期與原結論。"
   ],
   "notes": "市場分類屬研究描述，不是交易指令。",
   "review_scope": {
-    "reviewed_at": "2026-12-10T15:09:08+08:00",
+    "reviewed_at": "2026-12-11T15:05:40+08:00",
     "market_metrics_theme_count": 36,
     "qualitatively_reviewed_theme_ids": [],
     "retained_prior_theme_ids": [
@@ -2804,53 +2498,32 @@
     ],
     "full_financial_research_completed": false,
     "priced_themes": 36,
-    "capital_full_market": true,
-    "qualitative_note": "12/10 量價全面對照與限定四題材研究；保留既有主線、Active 議程、擴散及預期差日期。",
-    "capital_coverage_scope": "36 題材成分股，80 檔上市、24 檔上櫃同一五日窗完整；非交易所全市場。"
+    "capital_full_market": false,
+    "qualitative_note": "36 題材量價對照，7 題材原件增量；既有主線議程與質化等第不重評。",
+    "capital_coverage_scope": "24 檔上櫃同一五日窗；上市逐股待台北 17:00 流程。"
   },
-  "updated_at": "2026-12-10T17:00:17+08:00",
+  "updated_at": "2026-12-11T15:05:40+08:00",
   "material_changes": [
     {
-      "theme_id": "HEAT_SPREADER",
-      "to": "Cooling",
+      "theme_id": "AI_ASIC",
+      "from": "Confirmed",
+      "to": "Confirmed",
       "direction": "↑",
-      "reason": "12/10 相對強度 45.71→85.71；動能 48.57→85.71；月線上廣度 0%→100%；熱度 0.99。此為收盤量價對照，既有質化等第未重評。",
-      "from": "Cooling"
+      "reason": "12/11 相對強度 94.29→88.57；動能 57.14→28.57；月線上廣度 67%→0%；熱度 1.19。僅收盤量價對照，未重評質化等第。"
     },
     {
-      "theme_id": "MLCC",
-      "to": "Cooling",
-      "direction": "↑",
-      "reason": "12/10 相對強度 34.29→45.71；動能 14.29→31.43；月線上廣度 0%→100%；熱度 0.57。此為收盤量價對照，既有質化等第未重評。",
-      "from": "Cooling"
+      "theme_id": "AI_NETWORKING",
+      "from": "Confirmed",
+      "to": "Confirmed",
+      "direction": "↓",
+      "reason": "12/11 相對強度 100.0→97.14；動能 65.71→88.57；月線上廣度 100%→100%；熱度 1.59。僅收盤量價對照，未重評質化等第。"
     },
     {
-      "theme_id": "TEST_SOCKET",
-      "to": "Cooling",
+      "theme_id": "CCL",
+      "from": "Confirmed",
+      "to": "Confirmed",
       "direction": "↑",
-      "reason": "12/10 相對強度 11.43→20.0；動能 11.43→11.43；月線上廣度 0%→67%；熱度 0.7。此為收盤量價對照，既有質化等第未重評。",
-      "from": "Cooling"
-    },
-    {
-      "theme_id": "AI_STORAGE",
-      "to": "Emerging",
-      "direction": "↑",
-      "reason": "12/10 相對強度 65.71→65.71；動能 60.0→71.43；月線上廣度 50%→100%；熱度 0.74。此為收盤量價對照，既有質化等第未重評。",
-      "from": "Emerging"
-    },
-    {
-      "theme_id": "COWOS",
-      "to": "Cooling",
-      "direction": "↑",
-      "reason": "12/10 相對強度 74.29→71.43；動能 25.71→34.29；月線上廣度 0%→50%；熱度 1.12。此為收盤量價對照，既有質化等第未重評。",
-      "from": "Cooling"
-    },
-    {
-      "theme_id": "DEFENSE_UNMANNED_SYSTEMS",
-      "to": "Dormant",
-      "direction": "↑",
-      "reason": "12/10 相對強度 51.43→57.14；動能 97.14→100.0；月線上廣度 50%→100%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
-      "from": "Dormant"
+      "reason": "12/11 相對強度 62.86→48.57；動能 20.0→2.86；月線上廣度 50%→0%；熱度 1.03。僅收盤量價對照，未重評質化等第。"
     }
   ]
 }

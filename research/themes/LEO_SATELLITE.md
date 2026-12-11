@@ -431,3 +431,6 @@ UBS的公司級EPS主要由AI電源與產品組合推動，不能歸為LEO獨立
 
 - [2026-11-04](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1340)
 - [2026-11-10](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1110-1610)
+
+### 2026-12-11 例行增量：公司原件與反證
+- 中華電信（2412）11 月合併營收 233.4 億、年增 8.8%，每股盈餘 0.40 元，累計 5.11 元。ICT、核心電信及子公司出貨皆有貢獻；不能以合併營收倒算衛星訂單、毛利或估值。 [原件](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1210-1620)
