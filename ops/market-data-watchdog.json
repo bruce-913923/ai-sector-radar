@@ -2,17 +2,18 @@
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
-  "requested_for": "2026-12-11",
-  "attempt": 17,
-  "reason": "Same-day Taipei close verified by two dated TWSE responses after market close. No active workflow; previous run occurred before this cash session and did not publish.",
+  "requested_for": "2026-12-14",
+  "attempt": 18,
+  "reason": "Same-day Taipei cash close confirmed in two dated official TWSE responses; no market job in progress and main and live remain on December 11.",
   "evidence": {
-    "official_index_date": "2026-12-11",
-    "official_index_close": 36814.39,
-    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261211&response=json",
-    "main_market_date": "2026-12-10",
-    "public_market_date": "2026-12-10",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48492966475",
-    "latest_failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48662692120"
+    "official_index_date": "2026-12-14",
+    "official_index_close": 37028.17,
+    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261214&response=json",
+    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261214&type=ALLBUT0999&response=json",
+    "main_market_date": "2026-12-11",
+    "public_market_date": "2026-12-11",
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48733051552",
+    "latest_failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/48896690502"
   },
-  "requested_at": "2026-12-11T07:01:42.994Z"
+  "requested_at": "2026-12-14T07:00:14.388Z"
 }
