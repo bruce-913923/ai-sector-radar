@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-14",
+  "verified_at": "2026-12-14T15:01:53+08:00",
+  "base_commit": "4ed1e62fc860482023d32f8490ed6924061605fa",
+  "official_close": 37028.17,
+  "official_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261214&response=json",
+  "market_workflow": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/49231566544",
+  "stages": {
+    "market": "36 題材、104 檔收盤核對。",
+    "registry": "36 題材、105 公司保留；公司技術或全球算力消息無新可證公司連結。",
+    "map": "量價刷新；既有定性等第保留。上市待 17:00、上櫃原件回傳當日 0 列，均不填零值。",
+    "research": "三題材，兩項估值/EPS待辦已初核、三項未實查，無結案。",
+    "diffusion": "無具名台廠交付及業績連動證據可新增 A/B。",
+    "expectation_gap": "未取得可比的分母或具名估值模型，保留上一期；優先候選由現有演算。"
+  },
+  "theme_ids": [
+    "PSU",
+    "COWOS",
+    "AI_ODM"
+  ],
+  "selected_tasks": [
+    "BBU-4931-annual-eps-refresh",
+    "CDU_HEAT_EXCHANGER-3017-valuation-evidence",
+    "CHASSIS-2354-valuation-evidence",
+    "CONNECTOR-3665-valuation-evidence",
+    "COWOS-3711-valuation-evidence"
+  ],
+  "attempted_tasks": [
+    "BBU-4931-annual-eps-refresh",
+    "COWOS-3711-valuation-evidence"
+  ],
+  "deferred_tasks": {
+    "CDU_HEAT_EXCHANGER-3017-valuation-evidence": "本輪優先兩個原件任務及三題材增量；本估值題未實查，不變更最後查核時間。",
+    "CHASSIS-2354-valuation-evidence": "本輪優先兩個原件任務及三題材增量；本估值題未實查，不變更最後查核時間。",
+    "CONNECTOR-3665-valuation-evidence": "本輪優先兩個原件任務及三題材增量；本估值題未實查，不變更最後查核時間。"
+  }
+}

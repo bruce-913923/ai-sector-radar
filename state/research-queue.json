@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "market": "TW",
   "source_commit": "85e222088f8542f319c9f813f8b9e73b8ee05dc1",
   "methodology": "docs/daily-maintenance.md",
@@ -68,7 +68,7 @@
       "next_action": "consume_remaining_original_evidence_and_attribution_tasks",
       "market_status_at_inventory": "Cooling",
       "evidence_status": "Partial original Q3 / dated scoped findings; product attribution, future shares and valuation remain incomplete",
-      "last_researched_at": "2026-12-08T12:14:28+08:00"
+      "last_researched_at": "2026-12-14T15:01:53+08:00"
     },
     {
       "theme_id": "HVDC_800V",
@@ -116,7 +116,7 @@
       "next_action": "consume_remaining_original_evidence_and_attribution_tasks",
       "market_status_at_inventory": "Emerging",
       "evidence_status": "Partial original Q3 / dated scoped findings; product attribution, future shares and valuation remain incomplete",
-      "last_researched_at": "2026-12-08T12:14:28+08:00"
+      "last_researched_at": "2026-12-14T15:01:53+08:00"
     },
     {
       "theme_id": "T_GLASS",
@@ -308,7 +308,7 @@
       "next_action": "consume_remaining_original_evidence_and_attribution_tasks",
       "market_status_at_inventory": "Cooling",
       "evidence_status": "盤後公司增量，產品歸因及既有驗收缺口保留。",
-      "last_researched_at": "2026-12-10T15:08:18+08:00"
+      "last_researched_at": "2026-12-14T15:01:53+08:00"
     },
     {
       "theme_id": "RAIL",
@@ -53872,30 +53872,23 @@
           "effective_as_of": "2026-06-30",
           "summary": "第20頁目視轉換價173元；初始175元，10月最新價仍未核",
           "visual_page": 20
+        },
+        {
+          "source": "https://www.stl-tech.com/investor.asp",
+          "as_of": null,
+          "checked_at": "2026-12-14T15:01:53+08:00",
+          "summary": "公司投資人專區提供核閱報告與法說入口；本次以公司原件搜尋，未找到具名 2026／2027 前瞻 EPS 和加權股數條件。實績不能外推成年 EPS。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-14T15:01:53+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "取得有來源日期、年度、股本口徑與預估類型的可靠模型；舊模型與匿名轉述不當成最新共識",
       "result": {
-        "assessment": "searched_no_qualifying_new_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 新盛力 4931 核對新盛力最新具名2026／2027年度EPS及模型日期",
-          "searched_at": "2026-12-08T03:41:56.671Z",
-          "result_count": 0
-        },
-        "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
-        "official_sources": [],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
-        "resolution_criteria_not_met": "取得有來源日期、年度、股本口徑與預估類型的可靠模型；舊模型與匿名轉述不當成最新共識",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "assessment": "partial_source_check_no_valuation_resolution",
+        "summary": "公司投資人專區提供核閱報告與法說入口；本次以公司原件搜尋，未找到具名 2026／2027 前瞻 EPS 和加權股數條件。實績不能外推成年 EPS。",
+        "researched_at": "2026-12-14T15:01:53+08:00",
+        "next_action": "取得具名模型原件，核實年度、幣別與稀釋股本，未取得前不重估。"
       },
       "history": [
         {
@@ -53956,6 +53949,36 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-14T15:01:53+08:00",
+          "event": "scoped_primary_source_check",
+          "previous_result": {
+            "assessment": "searched_no_qualifying_new_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 新盛力 4931 核對新盛力最新具名2026／2027年度EPS及模型日期",
+              "searched_at": "2026-12-08T03:41:56.671Z",
+              "result_count": 0
+            },
+            "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
+            "official_sources": [],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "取得有來源日期、年度、股本口徑與預估類型的可靠模型；舊模型與匿名轉述不當成最新共識",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_source_check_no_valuation_resolution",
+            "summary": "公司投資人專區提供核閱報告與法說入口；本次以公司原件搜尋，未找到具名 2026／2027 前瞻 EPS 和加權股數條件。實績不能外推成年 EPS。",
+            "researched_at": "2026-12-14T15:01:53+08:00",
+            "next_action": "取得具名模型原件，核實年度、幣別與稀釋股本，未取得前不重估。"
+          },
+          "status": "in_progress"
         }
       ]
     },
@@ -58293,68 +58316,23 @@
           "as_of": "2026-10-08",
           "checked_at": "2026-10-12T01:59:00+08:00",
           "note": "priority-candidates market_as_of 2026-10-08，3711收盤744.0元"
+        },
+        {
+          "source": "https://www.aseglobal.com/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis/",
+          "as_of": "2026-12-08",
+          "checked_at": "2026-12-14T15:01:53+08:00",
+          "summary": "12/8 公司原訊是低功耗封裝失效分析流程；不提供 3711 可比股本、年度 EPS 或保守／基準／樂觀估值。既有原模型待核。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-14T15:01:53+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
       "result": {
-        "assessment": "partial_dated_forecast_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 日月光投控 3711 2027 EPS 預估 股數 本益比 估值",
-          "searched_at": "2026-12-08T03:42:13.458Z",
-          "result_count": 10
-        },
-        "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
-        "official_sources": [],
-        "dated_secondary_sources": [
-          {
-            "source": "https://news.cnyes.com/news/print/6638062",
-            "as_of": "2026-10-27",
-            "use": "dated_secondary_source_partial_scope"
-          },
-          {
-            "source": "https://money.udn.com/money/story/5607/9818955",
-            "as_of": "2026-10-16",
-            "use": "dated_secondary_source_partial_scope"
-          }
-        ],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [
-          {
-            "ticker": "3711",
-            "published_on": "2026-10-27",
-            "source": "https://news.cnyes.com/news/print/6638062",
-            "forecaster": "FactSet via dated Cnyes reprint",
-            "statistic": "median",
-            "headline_sample_size": 18,
-            "sample_size_scope": "headline current fiscal year only; future-year sample not separately disclosed",
-            "estimates": [
-              {
-                "year": 2026,
-                "value": 19.17
-              },
-              {
-                "year": 2027,
-                "value": 30.25
-              },
-              {
-                "year": 2028,
-                "value": 38.68
-              }
-            ],
-            "change_pct": null,
-            "future_share_basis": null,
-            "note": "找到的日期版本，非保證截止日最後一版；前值日期、樣本成分與未來股數未核足，不計可比revision。"
-          }
-        ],
-        "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "assessment": "partial_source_check_no_valuation_resolution",
+        "summary": "12/8 公司原訊是低功耗封裝失效分析流程；不提供 3711 可比股本、年度 EPS 或保守／基準／樂觀估值。既有原模型待核。",
+        "researched_at": "2026-12-14T15:01:53+08:00",
+        "next_action": "取得具名模型原件，核實年度、幣別與稀釋股本，未取得前不重估。"
       },
       "history": [
         {
@@ -58435,6 +58413,74 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-14T15:01:53+08:00",
+          "event": "scoped_primary_source_check",
+          "previous_result": {
+            "assessment": "partial_dated_forecast_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 日月光投控 3711 2027 EPS 預估 股數 本益比 估值",
+              "searched_at": "2026-12-08T03:42:13.458Z",
+              "result_count": 10
+            },
+            "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
+            "official_sources": [],
+            "dated_secondary_sources": [
+              {
+                "source": "https://news.cnyes.com/news/print/6638062",
+                "as_of": "2026-10-27",
+                "use": "dated_secondary_source_partial_scope"
+              },
+              {
+                "source": "https://money.udn.com/money/story/5607/9818955",
+                "as_of": "2026-10-16",
+                "use": "dated_secondary_source_partial_scope"
+              }
+            ],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [
+              {
+                "ticker": "3711",
+                "published_on": "2026-10-27",
+                "source": "https://news.cnyes.com/news/print/6638062",
+                "forecaster": "FactSet via dated Cnyes reprint",
+                "statistic": "median",
+                "headline_sample_size": 18,
+                "sample_size_scope": "headline current fiscal year only; future-year sample not separately disclosed",
+                "estimates": [
+                  {
+                    "year": 2026,
+                    "value": 19.17
+                  },
+                  {
+                    "year": 2027,
+                    "value": 30.25
+                  },
+                  {
+                    "year": 2028,
+                    "value": 38.68
+                  }
+                ],
+                "change_pct": null,
+                "future_share_basis": null,
+                "note": "找到的日期版本，非保證截止日最後一版；前值日期、樣本成分與未來股數未核足，不計可比revision。"
+              }
+            ],
+            "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_source_check_no_valuation_resolution",
+            "summary": "12/8 公司原訊是低功耗封裝失效分析流程；不提供 3711 可比股本、年度 EPS 或保守／基準／樂觀估值。既有原模型待核。",
+            "researched_at": "2026-12-14T15:01:53+08:00",
+            "next_action": "取得具名模型原件，核實年度、幣別與稀釋股本，未取得前不重估。"
+          },
+          "status": "in_progress"
         }
       ]
     },
@@ -98955,7 +99001,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11T15:05:40+08:00",
+  "updated_at": "2026-12-14T15:01:53+08:00",
   "backfill_review": {
     "run_id": "2026-12-08-asof-20261207-research-backfill",
     "researched_at": "2026-12-08T11:04:34+08:00",
@@ -100311,34 +100357,30 @@
     "additional_active_tasks_checked": 5
   },
   "daily_review": {
-    "as_of": "2026-12-11",
-    "source_commit": "06bba94f3d5c90bec377b6f117fb03ad70747c33",
+    "as_of": "2026-12-14",
+    "source_commit": "4ed1e62fc860482023d32f8490ed6924061605fa",
     "incremental_theme_ids": [
-      "AI_PCB",
-      "AI_STORAGE",
-      "BULK_SHIPPING",
-      "CCL",
-      "AI_NETWORKING",
-      "LEO_SATELLITE",
-      "AI_ASIC"
+      "PSU",
+      "COWOS",
+      "AI_ODM"
     ],
     "selected_task_ids": [
-      "AI_PCB-2313-valuation-evidence",
-      "AI_STORAGE-2408-valuation-evidence",
       "BBU-4931-annual-eps-refresh",
-      "BULK_SHIPPING-2606-valuation-evidence",
-      "CCL-2383-forecast-freshness"
+      "CDU_HEAT_EXCHANGER-3017-valuation-evidence",
+      "CHASSIS-2354-valuation-evidence",
+      "CONNECTOR-3665-valuation-evidence",
+      "COWOS-3711-valuation-evidence"
     ],
     "attempted_task_ids": [
-      "CCL-2383-forecast-freshness",
-      "AI_PCB-2313-valuation-evidence",
-      "BULK_SHIPPING-2606-valuation-evidence",
-      "AI_STORAGE-2408-valuation-evidence"
+      "BBU-4931-annual-eps-refresh",
+      "COWOS-3711-valuation-evidence"
     ],
     "deferred_task_reasons": {
-      "BBU-4931-annual-eps-refresh": "新盛力公司投資人頁可確認申報入口；未取得本次可直接核對的新版全年具名 EPS 模型及分母，保留原最後查核日及既有財報。"
+      "CDU_HEAT_EXCHANGER-3017-valuation-evidence": "本輪優先兩個原件任務及三題材增量；本估值題未實查，不變更最後查核時間。",
+      "CHASSIS-2354-valuation-evidence": "本輪優先兩個原件任務及三題材增量；本估值題未實查，不變更最後查核時間。",
+      "CONNECTOR-3665-valuation-evidence": "本輪優先兩個原件任務及三題材增量；本估值題未實查，不變更最後查核時間。"
     },
     "new_task_closures": 0,
-    "next": "保留全部原未決條件及估值分母。"
+    "next": "保留估值分母及原有取證條件。"
   }
 }

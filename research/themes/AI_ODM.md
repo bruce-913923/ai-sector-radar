@@ -844,3 +844,7 @@ Change log：本兩task維持in_progress；新增官方口徑/股數、三份年
 
 ### 2026-12-10 原件增量查核
 - 鴻海 11 月未經查核合併營收 12,607.97140 億元，月減 3.41%、年增 49.33%；前 11 月年增 41.44%。出貨與產品組合仍需原件分項，單靠集團營收無法估算 AI 機櫃銷量、毛利或年度稀釋 EPS。 [原件 1](https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11.csv) [原件 2](https://www.honhai.com/en-us/press-center/press-releases/latest-news/2169)
+
+### 2026-12-14 例行原件增量
+
+- 2026-11-18：Anthropic 公開說明書頁 180：Lambda 八月約 349 億美元算力服務合約因設施租約未如期取得，雙方有權終止；截至說明書日期未發終止通知，Anthropic 當時表示未打算終止。這與 Nscale 最高 446 億美元的驗收計費合約是不同安排，不能合併成已下單、已取消或台廠營收。後續核對設施、融資、交付與驗收。 [原件](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
