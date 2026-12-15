@@ -1,36 +1,27 @@
 {
   "schema_version": "1.0",
-  "market_as_of": "2026-12-14",
+  "market_as_of": "2026-12-15",
   "trading_dates": [
-    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15"
+  ],
+  "available_snapshot_dates": [
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-14"
   ],
-  "available_snapshot_dates": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
-  ],
   "missing_snapshot_dates": [
-    "2026-12-14"
+    "2026-12-15"
   ],
   "snapshot_dates_without_material_changes": [],
   "themes": [
     {
       "theme_id": "AI_NETWORKING",
       "events": [
-        {
-          "date": "2026-12-08",
-          "from_status": "Confirmed",
-          "to_status": "Confirmed",
-          "direction": "↑",
-          "reason": "12/8 相對強度分位 88.57、動能分位 51.43、月線上廣度 100%（前日 50%）、成交熱度 1.49。 其餘質化證據仍沿用前次，單日量價不足以改狀態。 這是廣度變動，不是分類升降。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-daily-research.json"
-        },
         {
           "date": "2026-12-09",
           "from_status": "Confirmed",
@@ -48,10 +39,19 @@
           "reason": "12/11 相對強度 100.0→97.14；動能 65.71→88.57；月線上廣度 100%→100%；熱度 1.59。僅收盤量價對照，未重評質化等第。",
           "baseline": false,
           "source": "history/theme-map/2026-12-11-market-review.json"
+        },
+        {
+          "date": "2026-12-14",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↓",
+          "reason": "12/14 相對強度 97.14→97.14；動能 88.57→97.14；月線上廣度 100%→100%；熱度 1.63。僅收盤量價對照，未重評質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-14-market-review.json"
         }
       ],
-      "first_date": "2026-12-08",
-      "latest_date": "2026-12-11",
+      "first_date": "2026-12-09",
+      "latest_date": "2026-12-14",
       "material_change_count": 3,
       "has_reversal": true
     },
@@ -75,10 +75,73 @@
           "reason": "12/11 相對強度 62.86→48.57；動能 20.0→2.86；月線上廣度 50%→0%；熱度 1.03。僅收盤量價對照，未重評質化等第。",
           "baseline": false,
           "source": "history/theme-map/2026-12-11-market-review.json"
+        },
+        {
+          "date": "2026-12-14",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/14 相對強度 48.57→45.71；動能 2.86→8.57；月線上廣度 0%→0%；熱度 1.04。僅收盤量價對照，未重評質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-14-market-review.json"
         }
       ],
       "first_date": "2026-12-09",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-14",
+      "material_change_count": 3,
+      "has_reversal": true
+    },
+    {
+      "theme_id": "OPTICAL_1P6T",
+      "events": [
+        {
+          "date": "2026-12-09",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↑",
+          "reason": "12/9 市場觀察：站上月線從 1/5 增至 3/5，動能分位從 74.29 升至 91.43；僅量價變化，不改質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
+        },
+        {
+          "date": "2026-12-14",
+          "from_status": "Cooling",
+          "to_status": "Cooling",
+          "direction": "↓",
+          "reason": "12/14 相對強度 17.14→14.29；動能 51.43→68.57；月線上廣度 0%→0%；熱度 0.67。僅收盤量價對照，未重評質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-14-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-09",
+      "latest_date": "2026-12-14",
+      "material_change_count": 2,
+      "has_reversal": true
+    },
+    {
+      "theme_id": "LIQUID_COOLING",
+      "events": [
+        {
+          "date": "2026-12-09",
+          "from_status": "Emerging",
+          "to_status": "Emerging",
+          "direction": "↓",
+          "reason": "12/9 市場觀察：動能分位 88.57→37.14；與 CDU 同三檔，不當作兩組獨立證據，不改狀態。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
+        },
+        {
+          "date": "2026-12-14",
+          "from_status": "Emerging",
+          "to_status": "Emerging",
+          "direction": "↑",
+          "reason": "12/14 相對強度 34.29→62.86；動能 8.57→80.0；月線上廣度 33%→33%；熱度 0.96。僅收盤量價對照，未重評質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-14-market-review.json"
+        }
+      ],
+      "first_date": "2026-12-09",
+      "latest_date": "2026-12-14",
       "material_change_count": 2,
       "has_reversal": true
     },
@@ -93,11 +156,20 @@
           "reason": "12/11 相對強度 94.29→88.57；動能 57.14→28.57；月線上廣度 67%→0%；熱度 1.19。僅收盤量價對照，未重評質化等第。",
           "baseline": false,
           "source": "history/theme-map/2026-12-11-market-review.json"
+        },
+        {
+          "date": "2026-12-14",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/14 相對強度 88.57→85.71；動能 28.57→5.71；月線上廣度 0%→33%；熱度 1.22。僅收盤量價對照，未重評質化等第。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-14-market-review.json"
         }
       ],
       "first_date": "2026-12-11",
-      "latest_date": "2026-12-11",
-      "material_change_count": 1,
+      "latest_date": "2026-12-14",
+      "material_change_count": 2,
       "has_reversal": false
     },
     {
@@ -205,60 +277,6 @@
       ],
       "first_date": "2026-12-10",
       "latest_date": "2026-12-10",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "OPTICAL_1P6T",
-      "events": [
-        {
-          "date": "2026-12-09",
-          "from_status": "Cooling",
-          "to_status": "Cooling",
-          "direction": "↑",
-          "reason": "12/9 市場觀察：站上月線從 1/5 增至 3/5，動能分位從 74.29 升至 91.43；僅量價變化，不改質化等第。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-09",
-      "latest_date": "2026-12-09",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "LIQUID_COOLING",
-      "events": [
-        {
-          "date": "2026-12-09",
-          "from_status": "Emerging",
-          "to_status": "Emerging",
-          "direction": "↓",
-          "reason": "12/9 市場觀察：動能分位 88.57→37.14；與 CDU 同三檔，不當作兩組獨立證據，不改狀態。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-09-asof-reconstructed-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-09",
-      "latest_date": "2026-12-09",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "ABF",
-      "events": [
-        {
-          "date": "2026-12-08",
-          "from_status": "Cooling",
-          "to_status": "Cooling",
-          "direction": "↓",
-          "reason": "12/8 相對強度分位 2.86、動能分位 37.14、月線上廣度 0%（前日 33%）、成交熱度 0.94。 其餘質化證據仍沿用前次，單日量價不足以改狀態。 這是廣度變動，不是分類升降。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-08-daily-research.json"
-        }
-      ],
-      "first_date": "2026-12-08",
-      "latest_date": "2026-12-08",
       "material_change_count": 1,
       "has_reversal": false
     }
