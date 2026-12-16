@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "market_as_of": "2026-12-16",
-  "evaluated_at": "2026-12-16T07:02:33.016230+00:00",
-  "mode": "research_preview_not_backdated",
+  "evaluated_at": "2026-12-16T07:08:05.781125+00:00",
+  "mode": "live",
   "criteria_status": "owner_approved_initial_baseline",
   "candidates": [
     {
@@ -3567,25 +3567,25 @@
       },
       "fundamental": {
         "status": "verified_improvement",
-        "summary": "11 月合併營收 34.69682 億元，月增 12.90%、年增 103.93%；公司稱客戶需求增長，未拆品項。",
-        "reviewed_at": "2026-12-15",
-        "valid_until": "2026-12-17",
+        "summary": "11 月合併營收 34.69682 億元，月增 12.90%、年增 103.93%；出表日 12/15。原件僅支持公司收入，未拆均熱產品、客戶或毛利。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
         "sources": [
           "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
         ]
       },
       "risk": {
         "status": "unknown",
-        "summary": "尚未驗證特定散熱／均熱品項貢獻、前瞻稀釋 EPS 及可比估值；高成長不替代供需及獲利風險核對。",
-        "reviewed_at": "2026-12-15",
-        "valid_until": "2026-12-17",
+        "summary": "產品貢獻、前瞻稀釋 EPS 與可比估值未核足；12/11 有資料待原重大訊息及後續公告核對，不以可見轉載視為調查結案。風險維持 unknown。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
         "sources": [
           "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
         ]
       },
       "research_readiness": {
         "status": "in_progress",
-        "reason": "尚未驗證特定散熱／均熱品項貢獻、前瞻稀釋 EPS 及可比估值；高成長不替代供需及獲利風險核對。"
+        "reason": "產品貢獻、前瞻稀釋 EPS 與可比估值未核足；12/11 有資料待原重大訊息及後續公告核對，不以可見轉載視為調查結案。風險維持 unknown。"
       },
       "research_readiness_state": "in_progress",
       "recommendation_case": {},
@@ -3813,10 +3813,29 @@
         "trigger_level": 43.9,
         "setup": "consolidation_breakout"
       },
-      "fundamental": {},
-      "risk": {},
-      "research_readiness": {},
-      "research_readiness_state": "not_started",
+      "fundamental": {
+        "status": "leading_evidence",
+        "summary": "11 月合併營收 33.07955 億元、月增 1.70%。官方表註 8 月起納入原中強光電；同期分母缺，不能把 0 或系統占位值當年增。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
+        "sources": [
+          "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
+        ]
+      },
+      "risk": {
+        "status": "unknown",
+        "summary": "年度同比資料不可直接比較；個別產品／客戶收入、回款及前瞻稀釋 EPS 與估值尚缺可核原件，風險不放行。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
+        "sources": [
+          "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
+        ]
+      },
+      "research_readiness": {
+        "status": "in_progress",
+        "reason": "年度同比資料不可直接比較；個別產品／客戶收入、回款及前瞻稀釋 EPS 與估值尚缺可核原件，風險不放行。"
+      },
+      "research_readiness_state": "in_progress",
       "recommendation_case": {},
       "recommendation_gate": {
         "ready": false,
@@ -6294,6 +6313,11 @@
     {
       "market_date": "2026-12-15",
       "evaluated_at": "2026-12-15T07:11:13.090855+00:00",
+      "tickers": []
+    },
+    {
+      "market_date": "2026-12-16",
+      "evaluated_at": "2026-12-16T07:08:05.781125+00:00",
       "tickers": []
     }
   ],
