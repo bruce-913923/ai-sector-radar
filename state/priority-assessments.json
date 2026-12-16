@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "review_policy": "只覆核 12/11 機器技術通過者；重大歸因與估值仍不完整，不延長其他公司門檻。",
   "companies": [
     {
@@ -2158,25 +2158,25 @@
       "company_name": "健策",
       "fundamental": {
         "status": "verified_improvement",
-        "summary": "11 月合併營收 34.69682 億元，月增 12.90%、年增 103.93%；公司稱客戶需求增長，未拆品項。",
-        "reviewed_at": "2026-12-15",
-        "valid_until": "2026-12-17",
+        "summary": "11 月合併營收 34.69682 億元，月增 12.90%、年增 103.93%；出表日 12/15。原件僅支持公司收入，未拆均熱產品、客戶或毛利。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
         "sources": [
           "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
         ]
       },
       "risk": {
         "status": "unknown",
-        "summary": "尚未驗證特定散熱／均熱品項貢獻、前瞻稀釋 EPS 及可比估值；高成長不替代供需及獲利風險核對。",
-        "reviewed_at": "2026-12-15",
-        "valid_until": "2026-12-17",
+        "summary": "產品貢獻、前瞻稀釋 EPS 與可比估值未核足；12/11 有資料待原重大訊息及後續公告核對，不以可見轉載視為調查結案。風險維持 unknown。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
         "sources": [
           "https://openapi.twse.com.tw/v1/opendata/t187ap05_L"
         ]
       },
       "research_readiness": {
         "status": "in_progress",
-        "reason": "尚未驗證特定散熱／均熱品項貢獻、前瞻稀釋 EPS 及可比估值；高成長不替代供需及獲利風險核對。"
+        "reason": "產品貢獻、前瞻稀釋 EPS 與可比估值未核足；12/11 有資料待原重大訊息及後續公告核對，不以可見轉載視為調查結案。風險維持 unknown。"
       }
     },
     {
@@ -2206,16 +2206,42 @@
         "status": "in_progress",
         "reason": "Q3 北美約 84%，推算毛利率約 18.0% 低於 Q2 約 34.8%；缺逐客戶確定性及新估值分母，風險不放行。"
       }
+    },
+    {
+      "ticker": "3718",
+      "company_name": "中光電投控",
+      "fundamental": {
+        "status": "leading_evidence",
+        "summary": "11 月合併營收 33.07955 億元、月增 1.70%。官方表註 8 月起納入原中強光電；同期分母缺，不能把 0 或系統占位值當年增。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
+        "sources": [
+          "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
+        ]
+      },
+      "risk": {
+        "status": "unknown",
+        "summary": "年度同比資料不可直接比較；個別產品／客戶收入、回款及前瞻稀釋 EPS 與估值尚缺可核原件，風險不放行。",
+        "reviewed_at": "2026-12-16",
+        "valid_until": "2026-12-16",
+        "sources": [
+          "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O"
+        ]
+      },
+      "research_readiness": {
+        "status": "in_progress",
+        "reason": "年度同比資料不可直接比較；個別產品／客戶收入、回款及前瞻稀釋 EPS 與估值尚缺可核原件，風險不放行。"
+      }
     }
   ],
-  "evidence_cutoff": "2026-12-14",
-  "updated_at": "2026-12-15T15:08:37+08:00",
+  "evidence_cutoff": "2026-12-16",
+  "updated_at": "2026-12-16T15:05:05+08:00",
   "review_scope": {
     "technical_pass_tickers": [
       "3653",
-      "3661"
+      "3718"
     ],
-    "source_priority_date": "2026-12-15",
+    "source_priority_date": "2026-12-16",
     "full_company_review": false,
     "formal_recommendation_expected": false
   }
