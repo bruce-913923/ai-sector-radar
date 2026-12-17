@@ -1,22 +1,21 @@
 {
   "schema_version": "1.0",
-  "market_as_of": "2026-12-16",
+  "market_as_of": "2026-12-17",
   "trading_dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "available_snapshot_dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
   ],
-  "missing_snapshot_dates": [
-    "2026-12-16"
-  ],
+  "missing_snapshot_dates": [],
   "snapshot_dates_without_material_changes": [],
   "themes": [
     {
@@ -48,11 +47,29 @@
           "reason": "12/15 相對強度 85.71→91.43；動能 5.71→8.57；月線上廣度 33%→67%；熱度 1.18。僅收盤量價對照，未重評質化等第。",
           "baseline": false,
           "source": "history/theme-map/2026-12-15-market-review.json"
+        },
+        {
+          "date": "2026-12-16",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/16 相對強度 91.43→94.29；動能 8.57→85.71；月線上廣度 67%→67%；熱度 1.11。收盤量價對照，質化等第未改。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-16.json"
+        },
+        {
+          "date": "2026-12-17",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/17 相對強度 94.29→91.43；動能 85.71→68.57；月線上廣度 67%→67%；熱度 1.16。量價更新；既有質化等第保留。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-17.json"
         }
       ],
       "first_date": "2026-12-11",
-      "latest_date": "2026-12-15",
-      "material_change_count": 3,
+      "latest_date": "2026-12-17",
+      "material_change_count": 5,
       "has_reversal": false
     },
     {
@@ -84,11 +101,29 @@
           "reason": "12/15 相對強度 97.14→100.0；動能 97.14→94.29；月線上廣度 100%→100%；熱度 1.66。僅收盤量價對照，未重評質化等第。",
           "baseline": false,
           "source": "history/theme-map/2026-12-15-market-review.json"
+        },
+        {
+          "date": "2026-12-16",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↓",
+          "reason": "12/16 相對強度 100.0→100.0；動能 94.29→97.14；月線上廣度 100%→100%；熱度 1.66。收盤量價對照，質化等第未改。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-16.json"
+        },
+        {
+          "date": "2026-12-17",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↓",
+          "reason": "12/17 相對強度 100.0→100.0；動能 97.14→97.14；月線上廣度 100%→100%；熱度 1.64。量價更新；既有質化等第保留。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-17.json"
         }
       ],
       "first_date": "2026-12-11",
-      "latest_date": "2026-12-15",
-      "material_change_count": 3,
+      "latest_date": "2026-12-17",
+      "material_change_count": 5,
       "has_reversal": false
     },
     {
@@ -120,11 +155,65 @@
           "reason": "12/15 相對強度 45.71→48.57；動能 8.57→34.29；月線上廣度 0%→0%；熱度 1.03。僅收盤量價對照，未重評質化等第。",
           "baseline": false,
           "source": "history/theme-map/2026-12-15-market-review.json"
+        },
+        {
+          "date": "2026-12-16",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/16 相對強度 48.57→77.14；動能 34.29→62.86；月線上廣度 0%→50%；熱度 0.98。收盤量價對照，質化等第未改。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-16.json"
+        },
+        {
+          "date": "2026-12-17",
+          "from_status": "Confirmed",
+          "to_status": "Confirmed",
+          "direction": "↑",
+          "reason": "12/17 相對強度 77.14→85.71；動能 62.86→94.29；月線上廣度 50%→50%；熱度 0.97。量價更新；既有質化等第保留。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-17.json"
         }
       ],
       "first_date": "2026-12-11",
-      "latest_date": "2026-12-15",
-      "material_change_count": 3,
+      "latest_date": "2026-12-17",
+      "material_change_count": 5,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "AI_STORAGE",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "from_status": "Emerging",
+          "to_status": "Emerging",
+          "direction": "→",
+          "reason": "12/16 相對強度 60.0→82.86；動能 54.29→80.0；月線上廣度 0%→50%；熱度 0.77。收盤量價對照，質化等第未改。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-16.json"
+        }
+      ],
+      "first_date": "2026-12-16",
+      "latest_date": "2026-12-16",
+      "material_change_count": 1,
+      "has_reversal": false
+    },
+    {
+      "theme_id": "LEO_SATELLITE",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "from_status": "Emerging",
+          "to_status": "Emerging",
+          "direction": "↑",
+          "reason": "12/16 相對強度 82.86→85.71；動能 5.71→14.29；月線上廣度 38%→25%；熱度 0.9。收盤量價對照，質化等第未改。",
+          "baseline": false,
+          "source": "history/theme-map/2026-12-16.json"
+        }
+      ],
+      "first_date": "2026-12-16",
+      "latest_date": "2026-12-16",
+      "material_change_count": 1,
       "has_reversal": false
     },
     {
@@ -179,114 +268,6 @@
       "first_date": "2026-12-14",
       "latest_date": "2026-12-15",
       "material_change_count": 2,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "HEAT_SPREADER",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "from_status": "Cooling",
-          "to_status": "Cooling",
-          "direction": "↑",
-          "reason": "12/10 相對強度 45.71→85.71；動能 48.57→85.71；月線上廣度 0%→100%；熱度 0.99。此為收盤量價對照，既有質化等第未重評。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-10-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "MLCC",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "from_status": "Cooling",
-          "to_status": "Cooling",
-          "direction": "↑",
-          "reason": "12/10 相對強度 34.29→45.71；動能 14.29→31.43；月線上廣度 0%→100%；熱度 0.57。此為收盤量價對照，既有質化等第未重評。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-10-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "TEST_SOCKET",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "from_status": "Cooling",
-          "to_status": "Cooling",
-          "direction": "↑",
-          "reason": "12/10 相對強度 11.43→20.0；動能 11.43→11.43；月線上廣度 0%→67%；熱度 0.7。此為收盤量價對照，既有質化等第未重評。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-10-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "AI_STORAGE",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "from_status": "Emerging",
-          "to_status": "Emerging",
-          "direction": "↑",
-          "reason": "12/10 相對強度 65.71→65.71；動能 60.0→71.43；月線上廣度 50%→100%；熱度 0.74。此為收盤量價對照，既有質化等第未重評。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-10-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "COWOS",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "from_status": "Cooling",
-          "to_status": "Cooling",
-          "direction": "↑",
-          "reason": "12/10 相對強度 74.29→71.43；動能 25.71→34.29；月線上廣度 0%→50%；熱度 1.12。此為收盤量價對照，既有質化等第未重評。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-10-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "material_change_count": 1,
-      "has_reversal": false
-    },
-    {
-      "theme_id": "DEFENSE_UNMANNED_SYSTEMS",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "from_status": "Dormant",
-          "to_status": "Dormant",
-          "direction": "↑",
-          "reason": "12/10 相對強度 51.43→57.14；動能 97.14→100.0；月線上廣度 50%→100%；熱度 0.5。此為收盤量價對照，既有質化等第未重評。",
-          "baseline": false,
-          "source": "history/theme-map/2026-12-10-market-review.json"
-        }
-      ],
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "material_change_count": 1,
       "has_reversal": false
     }
   ]

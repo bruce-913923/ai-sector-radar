@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-17",
+  "checked_at": "2026-12-17T15:38:17+08:00",
+  "base_commit": "9e2909b265c0cda099e94d329dc91f6cafa4444d",
+  "coverage_scan": {
+    "themes": 36,
+    "priced_stocks": 104,
+    "full_review": false,
+    "dated_official_ohlc_matches": 104,
+    "market_history_blob_sha": "eb24c2fb7f4c98d70b40730e7a0384ceeaac6d97"
+  },
+  "market": {
+    "sources": [
+      "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261217&response=json",
+      "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json",
+      "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261217&response=json"
+    ],
+    "close": 38267.23,
+    "fmtqik_turnover_twd": 756672790300,
+    "prior_fmtqik_turnover_twd": 895544782252,
+    "prior_mi_index_turnover_twd": 891508543259,
+    "notes": "12/16 地圖曾把 MI_INDEX 8,915.09 億誤標 FMTQIK；此處已分口徑對照，保留原歷史。雷達 raw gate 不等於個人 S 階段，沒有新確認不代表解除。"
+  },
+  "research_ref": "history/maintenance/2026-12-17-close-research.json",
+  "notes": "只新增可核事項；上市 T86 另由 17:00 批次。"
+}

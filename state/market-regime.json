@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-16",
-  "previous_as_of": "2026-12-15",
+  "as_of": "2026-12-17",
+  "previous_as_of": "2026-12-16",
   "market": "TW",
   "benchmark": "^TWII",
   "regime": "Bear",
@@ -11,17 +11,17 @@
   "hedge_bias": "high",
   "change": "unchanged",
   "signals": {
-    "open": 35875.92,
-    "high": 36947.41,
-    "low": 34847.88,
-    "close": 36866.52,
-    "ma10": 38519.42,
-    "ma20": 38857.78,
-    "ma60": 43561.09,
-    "ma10_change_5d": -0.041506,
-    "ma20_change_5d": -0.028019,
-    "ma60_change_5d": -0.016799,
-    "previous_low_20d": 35442.41,
+    "open": 37487.85,
+    "high": 38411.45,
+    "low": 37487.85,
+    "close": 38267.23,
+    "ma10": 38141.83,
+    "ma20": 38849.79,
+    "ma60": 43427.41,
+    "ma10_change_5d": -0.05026,
+    "ma20_change_5d": -0.023073,
+    "ma60_change_5d": -0.016835,
+    "previous_low_20d": 34847.88,
     "broke_previous_low": false,
     "all_mas_bullish": false
   },
@@ -36,14 +36,11 @@
       "S3": true
     },
     "trigger_day_down": false,
-    "close_below_ma10": true,
+    "close_below_ma10": false,
     "pending_gate": false,
-    "confirmed_gate": true,
-    "confirmed_phases": [
-      "S2",
-      "S3"
-    ],
-    "s1_gap_value": -0.153682
+    "confirmed_gate": false,
+    "confirmed_phases": [],
+    "s1_gap_value": -0.118823
   },
   "source": {
     "market_history": "data/market_history.json",

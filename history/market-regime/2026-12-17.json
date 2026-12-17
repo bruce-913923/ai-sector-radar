@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-17",
+  "previous_as_of": "2026-12-16",
+  "market": "TW",
+  "benchmark": "^TWII",
+  "regime": "Bear",
+  "base_regime": "Bear",
+  "risk_budget_cap": 0.2,
+  "leverage_allowed": false,
+  "hedge_bias": "high",
+  "change": "unchanged",
+  "signals": {
+    "open": 37487.85,
+    "high": 38411.45,
+    "low": 37487.85,
+    "close": 38267.23,
+    "ma10": 38141.83,
+    "ma20": 38849.79,
+    "ma60": 43427.41,
+    "ma10_change_5d": -0.05026,
+    "ma20_change_5d": -0.023073,
+    "ma60_change_5d": -0.016835,
+    "previous_low_20d": 34847.88,
+    "broke_previous_low": false,
+    "all_mas_bullish": false
+  },
+  "bear_phase": {
+    "current_setups": [
+      "S2",
+      "S3"
+    ],
+    "setup_flags": {
+      "S1": false,
+      "S2": true,
+      "S3": true
+    },
+    "trigger_day_down": false,
+    "close_below_ma10": false,
+    "pending_gate": false,
+    "confirmed_gate": false,
+    "confirmed_phases": [],
+    "s1_gap_value": -0.118823
+  },
+  "source": {
+    "market_history": "data/market_history.json",
+    "config": "config/market-regime.json",
+    "methodology": "docs/market-regime.md",
+    "calculator": "scripts/update_market_regime.py"
+  },
+  "notes": "Risk budget cap is a maximum exposure policy; it is not a required position size."
+}
