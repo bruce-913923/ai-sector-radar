@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "market": "TW",
   "source_commit": "9a9c1034a949b735caca703266cb395267626b4e",
   "methodology": "docs/daily-maintenance.md",
@@ -17744,62 +17744,43 @@
           "date_source": "https://news.cnyes.com/news/print/6675914",
           "ticker": "2371",
           "checked_at": "2026-12-08T11:04:34+08:00"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-11-30",
+          "summary": "士電（1503）11 月合併營收 36.31696 億，月增率 +17.77%、年增率 +22.56%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-11-30",
+          "summary": "華城（1519）11 月合併營收 26.35050 億，月增率 +39.52%、年增率 +33.36%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T11:04:34+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得新原始財報／客戶驗收或原觀察期實績；尚無可核日期，不虛構行事曆",
       "resolution_criteria": "取得直接來源與日期，足以回答此問題並核對公司、產品、年度及單位；缺資料不得自行結案。 （2026-10-12澄清，更嚴格）月營收須標明月份、單位（千元）與MOPS來源，且不得以月營收推算EPS、毛利或季獲利；在手訂單須標明口徑（全公司／AIDC／部門）、截止日與揭露者，媒體記者敘述與公司揭露分開記錄，無截止日者不得當作時點金額；不同口徑訂單不得跨公司比較或加總；合約負債（已收未履約預收）不得當作backlog；9月營收與2026Q3財報須於規則允許並正式公告後才可引用並註明公告日。",
       "result": {
-        "status": "unknown",
-        "summary": "六家重電公司收入與工程時程分歧，華城、大同10月年減不可省略。亞力11/9公司說法在手訂單逾130億元、AIDC約占5–10%，仍是訂單而非已認列收入。 本批取得各公司截止日前月報及可核季度欄位；此task的全部產品／客戶／現金／股數驗收條件尚未滿足，未結案。",
-        "coverage_ref": "research/backfills/2026-12-07/company-evidence.json",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T11:04:34+08:00",
-        "sources": [
+        "assessment": "partial_primary_evidence",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "士電（1503）11 月合併營收 36.31696 億，月增率 +17.77%、年增率 +22.56%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。；華城（1519）11 月合併營收 26.35050 億，月增率 +39.52%、年增率 +33.36%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。",
+        "official_sources": [
           {
-            "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
-            "as_of": "2026-11-10",
-            "date_source": "https://news.cnyes.com/news/print/6656862",
-            "ticker": "1519",
-            "checked_at": "2026-12-08T11:04:34+08:00"
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+            "date": "2026-11-30",
+            "finding": "士電（1503）11 月合併營收 36.31696 億，月增率 +17.77%、年增率 +22.56%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。"
           },
           {
-            "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
-            "as_of": "2026-11-11",
-            "date_source": "https://winvest.tw/News/Detail/98199",
-            "ticker": "1503",
-            "checked_at": "2026-12-08T11:04:34+08:00"
-          },
-          {
-            "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
-            "as_of": "2026-11-10",
-            "date_source": "https://money.udn.com/money/story/5710/9868717",
-            "ticker": "1513",
-            "checked_at": "2026-12-08T11:04:34+08:00"
-          },
-          {
-            "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
-            "as_of": "2026-11-09",
-            "date_source": "https://money.udn.com/money/story/5710/9866916",
-            "ticker": "1514",
-            "checked_at": "2026-12-08T11:04:34+08:00"
-          },
-          {
-            "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
-            "as_of": "2026-12-07",
-            "date_source": "https://news.cnyes.com/news/print/6683151",
-            "ticker": "1504",
-            "checked_at": "2026-12-08T11:04:34+08:00"
-          },
-          {
-            "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
-            "as_of": "2026-11-30",
-            "date_source": "https://news.cnyes.com/news/print/6675914",
-            "ticker": "2371",
-            "checked_at": "2026-12-08T11:04:34+08:00"
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+            "date": "2026-11-30",
+            "finding": "華城（1519）11 月合併營收 26.35050 億，月增率 +39.52%、年增率 +33.36%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。"
           }
-        ]
+        ],
+        "resolution_criteria_not_met": "取得直接來源與日期，足以回答此問題並核對公司、產品、年度及單位；缺資料不得自行結案。 （2026-10-12澄清，更嚴格）月營收須標明月份、單位（千元）與MOPS來源，且不得以月營收推算EPS、毛利或季獲利；在手訂單須標明口徑（全公司／AIDC／部門）、截止日與揭露者，媒體記者敘述與公司揭露分開記錄，無截止日者不得當作時點金額；不同口徑訂單不得跨公司比較或加總；合約負債（已收未履約預收）不得當作backlog；9月營收與2026Q3財報須於規則允許並正式公告後才可引用並註明公告日。",
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -17877,6 +17858,82 @@
                 "checked_at": "2026-12-08T11:04:34+08:00"
               }
             ]
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "status": "unknown",
+            "summary": "六家重電公司收入與工程時程分歧，華城、大同10月年減不可省略。亞力11/9公司說法在手訂單逾130億元、AIDC約占5–10%，仍是訂單而非已認列收入。 本批取得各公司截止日前月報及可核季度欄位；此task的全部產品／客戶／現金／股數驗收條件尚未滿足，未結案。",
+            "coverage_ref": "research/backfills/2026-12-07/company-evidence.json",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T11:04:34+08:00",
+            "sources": [
+              {
+                "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
+                "as_of": "2026-11-10",
+                "date_source": "https://news.cnyes.com/news/print/6656862",
+                "ticker": "1519",
+                "checked_at": "2026-12-08T11:04:34+08:00"
+              },
+              {
+                "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
+                "as_of": "2026-11-11",
+                "date_source": "https://winvest.tw/News/Detail/98199",
+                "ticker": "1503",
+                "checked_at": "2026-12-08T11:04:34+08:00"
+              },
+              {
+                "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
+                "as_of": "2026-11-10",
+                "date_source": "https://money.udn.com/money/story/5710/9868717",
+                "ticker": "1513",
+                "checked_at": "2026-12-08T11:04:34+08:00"
+              },
+              {
+                "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
+                "as_of": "2026-11-09",
+                "date_source": "https://money.udn.com/money/story/5710/9866916",
+                "ticker": "1514",
+                "checked_at": "2026-12-08T11:04:34+08:00"
+              },
+              {
+                "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+                "as_of": "2026-12-07",
+                "date_source": "https://news.cnyes.com/news/print/6683151",
+                "ticker": "1504",
+                "checked_at": "2026-12-08T11:04:34+08:00"
+              },
+              {
+                "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10_0.html",
+                "as_of": "2026-11-30",
+                "date_source": "https://news.cnyes.com/news/print/6675914",
+                "ticker": "2371",
+                "checked_at": "2026-12-08T11:04:34+08:00"
+              }
+            ]
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "士電（1503）11 月合併營收 36.31696 億，月增率 +17.77%、年增率 +22.56%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。；華城（1519）11 月合併營收 26.35050 億，月增率 +39.52%、年增率 +33.36%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。",
+            "official_sources": [
+              {
+                "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+                "date": "2026-11-30",
+                "finding": "士電（1503）11 月合併營收 36.31696 億，月增率 +17.77%、年增率 +22.56%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。"
+              },
+              {
+                "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+                "date": "2026-11-30",
+                "finding": "華城（1519）11 月合併營收 26.35050 億，月增率 +39.52%、年增率 +33.36%。同口徑公司收入；尚未見有同期間可比的在手訂單、交付與回款橋接。"
+              }
+            ],
+            "resolution_criteria_not_met": "取得直接來源與日期，足以回答此問題並核對公司、產品、年度及單位；缺資料不得自行結案。 （2026-10-12澄清，更嚴格）月營收須標明月份、單位（千元）與MOPS來源，且不得以月營收推算EPS、毛利或季獲利；在手訂單須標明口徑（全公司／AIDC／部門）、截止日與揭露者，媒體記者敘述與公司揭露分開記錄，無截止日者不得當作時點金額；不同口徑訂單不得跨公司比較或加總；合約負債（已收未履約預收）不得當作backlog；9月營收與2026Q3財報須於規則允許並正式公告後才可引用並註明公告日。",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ]
@@ -61119,43 +61176,32 @@
           "as_of": "2026-11-13",
           "checked_at": "2026-12-08T12:10:30+08:00",
           "scope": "原季度選定欄位，未滿足全部驗收"
+        },
+        {
+          "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+          "as_of": "2026-11-30",
+          "summary": "弘塑（3131）11 月合併營收 8.38583 億，月增率 +11.37%、年增率 +48.27%。不等於 CoWoS 設備驗收、客戶名單或合理倍數。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成\nGS8/5年度2026/27/28、TWD/股及NT$mn營收/淨利已核；目標价采用2H27-1H28滚動期不能冒充2027年度。；官方H1登記／預收股本與期末股數橋可重現，10/11snapshot同29.831623m；2026/27未來年度加權稀釋分母及期後最終结算仍未核。；沒有三情境直接EPS、倍數、假設；三candidate各三情境欄保留null。單一4200/4400/3160目标或原報估值區間不構成三情境。；in_progress / partial；不得resolved。",
       "result": {
         "assessment": "partial_primary_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 弘塑 3131 2027 EPS 預估 股數 本益比 估值",
-          "searched_at": "2026-12-08T03:42:47.596Z",
-          "result_count": 0
-        },
-        "summary": "已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "弘塑（3131）11 月合併營收 8.38583 億，月增率 +11.37%、年增率 +48.27%。不等於 CoWoS 設備驗收、客戶名單或合理倍數。",
         "official_sources": [
           {
-            "ticker": "3131",
-            "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3131&year=115",
-            "as_of": "2026-11-13",
-            "metrics": {
-              "q3_basic_eps_twd": 13.39,
-              "nine_month_basic_eps_twd": 40.65,
-              "eps_pdf_page": 8,
-              "nine_month_operating_cash_million_twd": 2053.751,
-              "cash_pdf_page": 10
-            }
+            "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+            "date": "2026-11-30",
+            "finding": "弘塑（3131）11 月合併營收 8.38583 億，月增率 +11.37%、年增率 +48.27%。不等於 CoWoS 設備驗收、客戶名單或合理倍數。"
           }
         ],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
         "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成\nGS8/5年度2026/27/28、TWD/股及NT$mn營收/淨利已核；目標价采用2H27-1H28滚動期不能冒充2027年度。；官方H1登記／預收股本與期末股數橋可重現，10/11snapshot同29.831623m；2026/27未來年度加權稀釋分母及期後最終结算仍未核。；沒有三情境直接EPS、倍數、假設；三candidate各三情境欄保留null。單一4200/4400/3160目标或原報估值區間不構成三情境。；in_progress / partial；不得resolved。",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -61233,6 +61279,58 @@
             "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成\nGS8/5年度2026/27/28、TWD/股及NT$mn營收/淨利已核；目標价采用2H27-1H28滚動期不能冒充2027年度。；官方H1登記／預收股本與期末股數橋可重現，10/11snapshot同29.831623m；2026/27未來年度加權稀釋分母及期後最終结算仍未核。；沒有三情境直接EPS、倍數、假設；三candidate各三情境欄保留null。單一4200/4400/3160目标或原報估值區間不構成三情境。；in_progress / partial；不得resolved。",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 弘塑 3131 2027 EPS 預估 股數 本益比 估值",
+              "searched_at": "2026-12-08T03:42:47.596Z",
+              "result_count": 0
+            },
+            "summary": "已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。",
+            "official_sources": [
+              {
+                "ticker": "3131",
+                "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3131&year=115",
+                "as_of": "2026-11-13",
+                "metrics": {
+                  "q3_basic_eps_twd": 13.39,
+                  "nine_month_basic_eps_twd": 40.65,
+                  "eps_pdf_page": 8,
+                  "nine_month_operating_cash_million_twd": 2053.751,
+                  "cash_pdf_page": 10
+                }
+              }
+            ],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成\nGS8/5年度2026/27/28、TWD/股及NT$mn營收/淨利已核；目標价采用2H27-1H28滚動期不能冒充2027年度。；官方H1登記／預收股本與期末股數橋可重現，10/11snapshot同29.831623m；2026/27未來年度加權稀釋分母及期後最終结算仍未核。；沒有三情境直接EPS、倍數、假設；三candidate各三情境欄保留null。單一4200/4400/3160目标或原報估值區間不構成三情境。；in_progress / partial；不得resolved。",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "弘塑（3131）11 月合併營收 8.38583 億，月增率 +11.37%、年增率 +48.27%。不等於 CoWoS 設備驗收、客戶名單或合理倍數。",
+            "official_sources": [
+              {
+                "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+                "date": "2026-11-30",
+                "finding": "弘塑（3131）11 月合併營收 8.38583 億，月增率 +11.37%、年增率 +48.27%。不等於 CoWoS 設備驗收、客戶名單或合理倍數。"
+              }
+            ],
+            "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成\nGS8/5年度2026/27/28、TWD/股及NT$mn營收/淨利已核；目標价采用2H27-1H28滚動期不能冒充2027年度。；官方H1登記／預收股本與期末股數橋可重現，10/11snapshot同29.831623m；2026/27未來年度加權稀釋分母及期後最終结算仍未核。；沒有三情境直接EPS、倍數、假設；三candidate各三情境欄保留null。單一4200/4400/3160目标或原報估值區間不構成三情境。；in_progress / partial；不得resolved。",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ],
@@ -65073,30 +65171,32 @@
           "ticker": "6223",
           "source_type": "repo_market_data",
           "summary": "GitHub Actions既有priority-candidates（market_as_of 2026-10-08）旺矽收盤5,575元；10/8收盤÷大摩2027e EPS 150.14＝37.13倍，僅條件式參照。"
+        },
+        {
+          "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+          "as_of": "2026-11-30",
+          "summary": "旺矽（6223）11 月合併營收 23.13103 億，月增率 +3.64%、年增率 +79.64%。原表說明 AI／HPC 測試需求帶動出貨，未拆產品收入，也不等於完整估值。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
       "result": {
-        "assessment": "searched_no_qualifying_new_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 旺矽 6223 2027 EPS 預估 股數 本益比 估值",
-          "searched_at": "2026-12-08T03:42:50.771Z",
-          "result_count": 0
-        },
-        "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
-        "official_sources": [],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
+        "assessment": "partial_primary_evidence",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "旺矽（6223）11 月合併營收 23.13103 億，月增率 +3.64%、年增率 +79.64%。原表說明 AI／HPC 測試需求帶動出貨，未拆產品收入，也不等於完整估值。",
+        "official_sources": [
+          {
+            "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+            "date": "2026-11-30",
+            "finding": "旺矽（6223）11 月合併營收 23.13103 億，月增率 +3.64%、年增率 +79.64%。原表說明 AI／HPC 測試需求帶動出貨，未拆產品收入，也不等於完整估值。"
+          }
+        ],
         "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -65147,6 +65247,45 @@
             "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "searched_no_qualifying_new_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 旺矽 6223 2027 EPS 預估 股數 本益比 估值",
+              "searched_at": "2026-12-08T03:42:50.771Z",
+              "result_count": 0
+            },
+            "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
+            "official_sources": [],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "旺矽（6223）11 月合併營收 23.13103 億，月增率 +3.64%、年增率 +79.64%。原表說明 AI／HPC 測試需求帶動出貨，未拆產品收入，也不等於完整估值。",
+            "official_sources": [
+              {
+                "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+                "date": "2026-11-30",
+                "finding": "旺矽（6223）11 月合併營收 23.13103 億，月增率 +3.64%、年增率 +79.64%。原表說明 AI／HPC 測試需求帶動出貨，未拆產品收入，也不等於完整估值。"
+              }
+            ],
+            "resolution_criteria_not_met": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ]
@@ -65950,30 +66089,32 @@
           "item": "經濟日報具名轉述大和：通用伺服器滑軌ASP預估USD60–70（計價單位未明）（前USD30–40），2026–28公司毛利率預估85–90%（前約70%）；外部目標15000採未來四季36x，未列全年EPS、起訖季或股數。原券商模型未取得，不當AI滑軌实售价或本站合理倍数。",
           "verification": "named_broker_media_relay; original_model_unavailable",
           "checked_at": "2026-10-12T04:12:06+08:00"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-11-30",
+          "summary": "川湖（2059）11 月合併營收 45.56273 億，月增率 -0.12%、年增率 +174.58%。原表將年增與新產品出貨連結，未列新增產線產能、驗收個別日期或估值。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "逐年EPS/股數/幣別/样本與預估版本可比；估值方法、年度/期間、價格日期及來源可重現，保守/基準/樂觀各有金融假設來源。外部目標價或收盤÷EPS不能單獨結案。",
       "result": {
-        "assessment": "searched_no_qualifying_new_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 川湖 2059 2027 EPS 預估 股數 本益比 估值",
-          "searched_at": "2026-12-08T03:42:55.297Z",
-          "result_count": 0
-        },
-        "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
-        "official_sources": [],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
+        "assessment": "partial_primary_evidence",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "川湖（2059）11 月合併營收 45.56273 億，月增率 -0.12%、年增率 +174.58%。原表將年增與新產品出貨連結，未列新增產線產能、驗收個別日期或估值。",
+        "official_sources": [
+          {
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+            "date": "2026-11-30",
+            "finding": "川湖（2059）11 月合併營收 45.56273 億，月增率 -0.12%、年增率 +174.58%。原表將年增與新產品出貨連結，未列新增產線產能、驗收個別日期或估值。"
+          }
+        ],
         "resolution_criteria_not_met": "逐年EPS/股數/幣別/样本與預估版本可比；估值方法、年度/期間、價格日期及來源可重現，保守/基準/樂觀各有金融假設來源。外部目標價或收盤÷EPS不能單獨結案。",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -66034,6 +66175,45 @@
             "resolution_criteria_not_met": "逐年EPS/股數/幣別/样本與預估版本可比；估值方法、年度/期間、價格日期及來源可重現，保守/基準/樂觀各有金融假設來源。外部目標價或收盤÷EPS不能單獨結案。",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "searched_no_qualifying_new_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 川湖 2059 2027 EPS 預估 股數 本益比 估值",
+              "searched_at": "2026-12-08T03:42:55.297Z",
+              "result_count": 0
+            },
+            "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
+            "official_sources": [],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "逐年EPS/股數/幣別/样本與預估版本可比；估值方法、年度/期間、價格日期及來源可重現，保守/基準/樂觀各有金融假設來源。外部目標價或收盤÷EPS不能單獨結案。",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "川湖（2059）11 月合併營收 45.56273 億，月增率 -0.12%、年增率 +174.58%。原表將年增與新產品出貨連結，未列新增產線產能、驗收個別日期或估值。",
+            "official_sources": [
+              {
+                "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+                "date": "2026-11-30",
+                "finding": "川湖（2059）11 月合併營收 45.56273 億，月增率 -0.12%、年增率 +174.58%。原表將年增與新產品出貨連結，未列新增產線產能、驗收個別日期或估值。"
+              }
+            ],
+            "resolution_criteria_not_met": "逐年EPS/股數/幣別/样本與預估版本可比；估值方法、年度/期間、價格日期及來源可重現，保守/基準/樂觀各有金融假設來源。外部目標價或收盤÷EPS不能單獨結案。",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ],
@@ -71473,30 +71653,32 @@
           "source": "https://www.ampletec.com.tw/download_hit.asp?id=289",
           "as_of": "2026-08-04",
           "summary": "官方115Q2財報p17拆分其他資產：預付貨款286865千元（114Q2為0）、預付費用4752、預付設備款501；未揭露供應商、用途或轉入存貨/出貨時間。p7 H1營業現金流出434363千元，其他流動資產增加占用290412千元。p13 AR 1020837千元，其中未逾期968701、逾期60日內30409、61-120日11408、121-180日10319，備抵0；應收讓售預支175323千元。p5 Q2基本EPS2.71、H1基本EPS5.26、稀釋5.14；p18可轉債發行400000千元、轉換價303.5元."
+        },
+        {
+          "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+          "as_of": "2026-11-30",
+          "summary": "勤凱科技（4760）11 月合併營收 3.14870 億，月增率 +1.67%、年增率 +62.15%。原表稱出貨量增加，未確立產品別定價、收款及股數分母。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "股數調整可重算且原料預付到出貨回款有來源對照；不得自行修正官方表格",
       "result": {
-        "assessment": "searched_no_qualifying_new_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 勤凱 4760 核對勤凱9月股數／擬制EPS與年度預估基礎，並拆預付貨款的用途及回收",
-          "searched_at": "2026-12-08T03:41:42.230Z",
-          "result_count": 0
-        },
-        "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
-        "official_sources": [],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
+        "assessment": "partial_primary_evidence",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "勤凱科技（4760）11 月合併營收 3.14870 億，月增率 +1.67%、年增率 +62.15%。原表稱出貨量增加，未確立產品別定價、收款及股數分母。",
+        "official_sources": [
+          {
+            "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+            "date": "2026-11-30",
+            "finding": "勤凱科技（4760）11 月合併營收 3.14870 億，月增率 +1.67%、年增率 +62.15%。原表稱出貨量增加，未確立產品別定價、收款及股數分母。"
+          }
+        ],
         "resolution_criteria_not_met": "股數調整可重算且原料預付到出貨回款有來源對照；不得自行修正官方表格",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -71544,6 +71726,45 @@
             "resolution_criteria_not_met": "股數調整可重算且原料預付到出貨回款有來源對照；不得自行修正官方表格",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "searched_no_qualifying_new_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 勤凱 4760 核對勤凱9月股數／擬制EPS與年度預估基礎，並拆預付貨款的用途及回收",
+              "searched_at": "2026-12-08T03:41:42.230Z",
+              "result_count": 0
+            },
+            "summary": "本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。",
+            "official_sources": [],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "股數調整可重算且原料預付到出貨回款有來源對照；不得自行修正官方表格",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "勤凱科技（4760）11 月合併營收 3.14870 億，月增率 +1.67%、年增率 +62.15%。原表稱出貨量增加，未確立產品別定價、收款及股數分母。",
+            "official_sources": [
+              {
+                "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+                "date": "2026-11-30",
+                "finding": "勤凱科技（4760）11 月合併營收 3.14870 億，月增率 +1.67%、年增率 +62.15%。原表稱出貨量增加，未確立產品別定價、收款及股數分母。"
+              }
+            ],
+            "resolution_criteria_not_met": "股數調整可重算且原料預付到出貨回款有來源對照；不得自行修正官方表格",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ]
@@ -74566,47 +74787,32 @@
           "as_of": "2026-11-13",
           "checked_at": "2026-12-08T12:10:30+08:00",
           "scope": "原季度選定欄位，未滿足全部驗收"
+        },
+        {
+          "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+          "as_of": "2026-11-30",
+          "summary": "波若威（3163）11 月合併營收 3.11235 億，月增率 +50.20%、年增率 +45.83%。未拆 1.6T 貢獻，不替代最新模型與股數。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "取得當前模型及預估股數、與更正後財報可比的基本／稀釋口徑；估值倍數、期限與情境各有來源",
       "result": {
         "assessment": "partial_primary_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 波若威 3163 波若威當前券商EPS模型，8/14更正後加權股數與估值依據",
-          "searched_at": "2026-12-08T03:41:43.313Z",
-          "result_count": 0
-        },
-        "summary": "掃描原報第8頁目視核對：Q3收入6.57億元、營業利益0.14億元、其他利益1.23億元、淨利1.34億元、EPS1.42元；前三季EPS4.92元。業外收益顯著，不能把稅後EPS當成CPO／1.6T本業已驗收。",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "波若威（3163）11 月合併營收 3.11235 億，月增率 +50.20%、年增率 +45.83%。未拆 1.6T 貢獻，不替代最新模型與股數。",
         "official_sources": [
           {
-            "ticker": "3163",
-            "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3163&year=115",
-            "as_of": "2026-11-13",
-            "metrics": {
-              "q3_basic_eps_twd": 1.42,
-              "nine_month_basic_eps_twd": 4.92,
-              "eps_pdf_page": 8,
-              "verification": "完整原PDF第8頁目視核對；掃描頁不依文字OCR自動補值",
-              "q3_revenue_million_twd": 657.412,
-              "q3_gross_profit_million_twd": 98.561,
-              "q3_operating_profit_million_twd": 13.988,
-              "q3_other_gains_million_twd": 123.266,
-              "q3_net_income_million_twd": 134.381
-            }
+            "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+            "date": "2026-11-30",
+            "finding": "波若威（3163）11 月合併營收 3.11235 億，月增率 +50.20%、年增率 +45.83%。未拆 1.6T 貢獻，不替代最新模型與股數。"
           }
         ],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
         "resolution_criteria_not_met": "取得當前模型及預估股數、與更正後財報可比的基本／稀釋口徑；估值倍數、期限與情境各有來源",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -74669,6 +74875,62 @@
             "resolution_criteria_not_met": "取得當前模型及預估股數、與更正後財報可比的基本／稀釋口徑；估值倍數、期限與情境各有來源",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 波若威 3163 波若威當前券商EPS模型，8/14更正後加權股數與估值依據",
+              "searched_at": "2026-12-08T03:41:43.313Z",
+              "result_count": 0
+            },
+            "summary": "掃描原報第8頁目視核對：Q3收入6.57億元、營業利益0.14億元、其他利益1.23億元、淨利1.34億元、EPS1.42元；前三季EPS4.92元。業外收益顯著，不能把稅後EPS當成CPO／1.6T本業已驗收。",
+            "official_sources": [
+              {
+                "ticker": "3163",
+                "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=3163&year=115",
+                "as_of": "2026-11-13",
+                "metrics": {
+                  "q3_basic_eps_twd": 1.42,
+                  "nine_month_basic_eps_twd": 4.92,
+                  "eps_pdf_page": 8,
+                  "verification": "完整原PDF第8頁目視核對；掃描頁不依文字OCR自動補值",
+                  "q3_revenue_million_twd": 657.412,
+                  "q3_gross_profit_million_twd": 98.561,
+                  "q3_operating_profit_million_twd": 13.988,
+                  "q3_other_gains_million_twd": 123.266,
+                  "q3_net_income_million_twd": 134.381
+                }
+              }
+            ],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "取得當前模型及預估股數、與更正後財報可比的基本／稀釋口徑；估值倍數、期限與情境各有來源",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "波若威（3163）11 月合併營收 3.11235 億，月增率 +50.20%、年增率 +45.83%。未拆 1.6T 貢獻，不替代最新模型與股數。",
+            "official_sources": [
+              {
+                "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+                "date": "2026-11-30",
+                "finding": "波若威（3163）11 月合併營收 3.11235 億，月增率 +50.20%、年增率 +45.83%。未拆 1.6T 貢獻，不替代最新模型與股數。"
+              }
+            ],
+            "resolution_criteria_not_met": "取得當前模型及預估股數、與更正後財報可比的基本／稀釋口徑；估值倍數、期限與情境各有來源",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ]
@@ -78018,43 +78280,32 @@
           "as_of": "2026-10-28",
           "checked_at": "2026-12-08T12:10:30+08:00",
           "scope": "原季度選定欄位，未滿足全部驗收"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-11-30",
+          "summary": "台達電（2308）11 月合併營收 719.58955 億，月增率 -3.63%、年增率 +42.37%。未拆液冷收入或毛利，保留估值缺口。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度EPS、股本、產品收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品頁不構成完成。",
       "result": {
         "assessment": "partial_primary_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 台達電 2308 2027 EPS 預估 股數 本益比 估值",
-          "searched_at": "2026-12-08T03:42:42.598Z",
-          "result_count": 0
-        },
-        "summary": "已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "台達電（2308）11 月合併營收 719.58955 億，月增率 -3.63%、年增率 +42.37%。未拆液冷收入或毛利，保留估值缺口。",
         "official_sources": [
           {
-            "ticker": "2308",
-            "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2308&year=115",
-            "as_of": "2026-10-28",
-            "metrics": {
-              "q3_basic_eps_twd": 9.04,
-              "nine_month_basic_eps_twd": 26.64,
-              "eps_pdf_page": 10,
-              "nine_month_operating_cash_million_twd": 90156.906,
-              "cash_pdf_page": 12
-            }
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+            "date": "2026-11-30",
+            "finding": "台達電（2308）11 月合併營收 719.58955 億，月增率 -3.63%、年增率 +42.37%。未拆液冷收入或毛利，保留估值缺口。"
           }
         ],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
         "resolution_criteria_not_met": "年度EPS、股本、產品收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品頁不構成完成。",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -78103,6 +78354,58 @@
             "resolution_criteria_not_met": "年度EPS、股本、產品收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品頁不構成完成。",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 台達電 2308 2027 EPS 預估 股數 本益比 估值",
+              "searched_at": "2026-12-08T03:42:42.598Z",
+              "result_count": 0
+            },
+            "summary": "已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。",
+            "official_sources": [
+              {
+                "ticker": "2308",
+                "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2308&year=115",
+                "as_of": "2026-10-28",
+                "metrics": {
+                  "q3_basic_eps_twd": 9.04,
+                  "nine_month_basic_eps_twd": 26.64,
+                  "eps_pdf_page": 10,
+                  "nine_month_operating_cash_million_twd": 90156.906,
+                  "cash_pdf_page": 12
+                }
+              }
+            ],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "年度EPS、股本、產品收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品頁不構成完成。",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "台達電（2308）11 月合併營收 719.58955 億，月增率 -3.63%、年增率 +42.37%。未拆液冷收入或毛利，保留估值缺口。",
+            "official_sources": [
+              {
+                "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+                "date": "2026-11-30",
+                "finding": "台達電（2308）11 月合併營收 719.58955 億，月增率 -3.63%、年增率 +42.37%。未拆液冷收入或毛利，保留估值缺口。"
+              }
+            ],
+            "resolution_criteria_not_met": "年度EPS、股本、產品收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品頁不構成完成。",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ]
@@ -78174,40 +78477,32 @@
           "as_of": "2026-11-11",
           "checked_at": "2026-12-08T12:10:30+08:00",
           "scope": "原季度選定欄位，未滿足全部驗收"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-11-30",
+          "summary": "南亞（1303）11 月合併營收 381.33516 億，月增率 +9.13%、年增率 +80.46%。公司提電子材料業務改善；未拆 HVLP 收入、年度稀釋 EPS 或估值。",
+          "checked_at": "2026-12-17T15:13:38+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-17T15:13:38+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度EPS、股本、HVLP收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品資料不構成完成。",
       "result": {
         "assessment": "partial_primary_evidence",
-        "evidence_cutoff": "2026-12-07",
-        "researched_at": "2026-12-08T12:10:30+08:00",
-        "search": {
-          "query": "2026 南亞 1303 2027 EPS 預估 股數 本益比 估值",
-          "searched_at": "2026-12-08T03:42:37.272Z",
-          "result_count": 0
-        },
-        "summary": "已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。",
+        "evidence_cutoff": "2026-12-17",
+        "researched_at": "2026-12-17T15:13:38+08:00",
+        "summary": "南亞（1303）11 月合併營收 381.33516 億，月增率 +9.13%、年增率 +80.46%。公司提電子材料業務改善；未拆 HVLP 收入、年度稀釋 EPS 或估值。",
         "official_sources": [
           {
-            "ticker": "1303",
-            "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=1303&year=115",
-            "as_of": "2026-11-11",
-            "metrics": {
-              "nine_month_operating_cash_million_twd": 25297.309,
-              "cash_pdf_page": 8
-            }
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+            "date": "2026-11-30",
+            "finding": "南亞（1303）11 月合併營收 381.33516 億，月增率 +9.13%、年增率 +80.46%。公司提電子材料業務改善；未拆 HVLP 收入、年度稀釋 EPS 或估值。"
           }
         ],
-        "dated_secondary_sources": [],
-        "lead_sources": [],
-        "excluded_sources": [],
-        "forecast_sources": [],
         "resolution_criteria_not_met": "年度EPS、股本、HVLP收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品資料不構成完成。",
-        "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
-        "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+        "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
       },
       "history": [
         {
@@ -78253,6 +78548,55 @@
             "resolution_criteria_not_met": "年度EPS、股本、HVLP收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品資料不構成完成。",
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          }
+        },
+        {
+          "checked_at": "2026-12-17T15:13:38+08:00",
+          "evidence_cutoff": "2026-12-17",
+          "previous_status": "in_progress",
+          "previous_result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-07",
+            "researched_at": "2026-12-08T12:10:30+08:00",
+            "search": {
+              "query": "2026 南亞 1303 2027 EPS 預估 股數 本益比 估值",
+              "searched_at": "2026-12-08T03:42:37.272Z",
+              "result_count": 0
+            },
+            "summary": "已取得問題範圍內公司原Q3財報／選定欄位，可更新公司基準；原問題要求的產品、模型及未來觀察期仍未全驗收。",
+            "official_sources": [
+              {
+                "ticker": "1303",
+                "source": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=1303&year=115",
+                "as_of": "2026-11-11",
+                "metrics": {
+                  "nine_month_operating_cash_million_twd": 25297.309,
+                  "cash_pdf_page": 8
+                }
+              }
+            ],
+            "dated_secondary_sources": [],
+            "lead_sources": [],
+            "excluded_sources": [],
+            "forecast_sources": [],
+            "resolution_criteria_not_met": "年度EPS、股本、HVLP收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品資料不構成完成。",
+            "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
+            "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
+          },
+          "result": {
+            "assessment": "partial_primary_evidence",
+            "evidence_cutoff": "2026-12-17",
+            "researched_at": "2026-12-17T15:13:38+08:00",
+            "summary": "南亞（1303）11 月合併營收 381.33516 億，月增率 +9.13%、年增率 +80.46%。公司提電子材料業務改善；未拆 HVLP 收入、年度稀釋 EPS 或估值。",
+            "official_sources": [
+              {
+                "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+                "date": "2026-11-30",
+                "finding": "南亞（1303）11 月合併營收 381.33516 億，月增率 +9.13%、年增率 +80.46%。公司提電子材料業務改善；未拆 HVLP 收入、年度稀釋 EPS 或估值。"
+              }
+            ],
+            "resolution_criteria_not_met": "年度EPS、股本、HVLP收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純合併營收或產品資料不構成完成。",
+            "disposition_ref": "history/maintenance/2026-12-17-close-research.json"
           }
         }
       ]
@@ -99275,7 +99619,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16T15:05:05+08:00",
+  "updated_at": "2026-12-17T15:13:38+08:00",
   "backfill_review": {
     "run_id": "2026-12-08-asof-20261207-research-backfill",
     "researched_at": "2026-12-08T11:04:34+08:00",
@@ -100631,41 +100975,45 @@
     "additional_active_tasks_checked": 5
   },
   "daily_review": {
-    "as_of": "2026-12-16",
-    "source_commit": "9a9c1034a949b735caca703266cb395267626b4e",
+    "as_of": "2026-12-17",
+    "source_commit": "b8161d209a7c7ea111dc71c961b0f18512b3f212",
     "incremental_theme_ids": [
-      "CPO",
-      "EDGE_AI",
-      "HANDLER",
-      "HBM_EXTENSION",
-      "HVDC_800V",
-      "AI_ODM",
-      "DEFENSE_UNMANNED_SYSTEMS",
-      "T_GLASS"
+      "GRID_POWER_EQUIPMENT",
+      "HVLP",
+      "LIQUID_COOLING",
+      "MLCC",
+      "OPTICAL_1P6T",
+      "PACKAGING_EQUIP",
+      "PROBE",
+      "RAIL",
+      "COWOS",
+      "SERVER_DRAM",
+      "AI_ODM"
     ],
     "selected_task_ids": [
-      "CPO-6442-current-broker-model",
-      "DEFENSE_UNMANNED_SYSTEMS-gap-01",
-      "EDGE_AI-2395-valuation-evidence",
       "GRID_POWER_EQUIPMENT-gap-01",
-      "HANDLER-2360-valuation-evidence",
-      "HBM_EXTENSION-2449-valuation-evidence",
-      "HEAT_SPREADER-3653-valuation-evidence",
-      "HVDC_800V-2301-valuation-evidence"
+      "PACKAGING_EQUIP-3131-valuation-evidence",
+      "PROBE-6223-valuation-evidence",
+      "RAIL-2059-valuation-evidence",
+      "MLCC-4760-cash-and-sharebasis",
+      "OPTICAL_1P6T-3163-current-model-share-basis",
+      "LIQUID_COOLING-2308-valuation-evidence",
+      "HVLP-1303-valuation-evidence"
     ],
     "attempted_task_ids": [
-      "CPO-6442-current-broker-model",
-      "EDGE_AI-2395-valuation-evidence",
-      "HANDLER-2360-valuation-evidence",
-      "HBM_EXTENSION-2449-valuation-evidence",
-      "HVDC_800V-2301-valuation-evidence",
-      "DEFENSE_UNMANNED_SYSTEMS-gap-01"
+      "GRID_POWER_EQUIPMENT-gap-01",
+      "PACKAGING_EQUIP-3131-valuation-evidence",
+      "PROBE-6223-valuation-evidence",
+      "RAIL-2059-valuation-evidence",
+      "MLCC-4760-cash-and-sharebasis",
+      "OPTICAL_1P6T-3163-current-model-share-basis",
+      "LIQUID_COOLING-2308-valuation-evidence",
+      "HVLP-1303-valuation-evidence"
     ],
     "deferred_task_reasons": {
-      "GRID_POWER_EQUIPMENT-gap-01": "既有產業／估值問題未有可驗新原件；保留待辦，不將公開線索升格。",
-      "HEAT_SPREADER-3653-valuation-evidence": "既有產業／估值問題未有可驗新原件；保留待辦，不將公開線索升格。"
+      "HEAT_SPREADER-3653-valuation-evidence": "未取得原件驗證重大訊息及關鍵前瞻估值。",
+      "PHYSICAL_AI-2385-kgi-model-date-shares": "尚無可核對的原模型與股數分母。"
     },
-    "new_task_closures": 0,
-    "next": "德宏法說原件、健策重大訊息原件與產品／估值分母仍待核。"
+    "new_task_closures": 0
   }
 }
