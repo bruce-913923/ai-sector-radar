@@ -494,3 +494,7 @@ Ex11／Ex17均列Diluted EPS，損益表列Reported EPS(TW GAAP)，但年度Dilu
 
 - 京元電子 11 月合併營收 44.70154 億元（月增 +0.99%、年增 +35.77%）；官方月報資料年月 11511、出表日 12/15。月報註記累計比較不含停業部門；僅支持公司持續營業收入，不能確認 HBM 測試分項、單價或區間本益比。
 - [來源（2026-12-15）](https://openapi.twse.com.tw/v1/opendata/t187ap05_L)
+
+### 2026-12-18 原始來源增量（既有結論與歷史保留）
+- Micron 表示其 2027 曆年 HBM 價量已敲定；HBM4 持續爬坡、HBM4E 為送樣階段。不可外推同業滿載或台廠測試、邏輯底晶訂單。 [來源（2026-12-17）](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+- Micron 規劃投資 250 億美元於紐約 Marcy 建 HBM 先進封裝廠，目標 2031 開始支援生產；2028 年的既有無塵室租用是過渡方案，不是新廠量產。 [來源（2026-12-17）](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx)

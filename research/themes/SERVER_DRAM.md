@@ -361,3 +361,7 @@ SERVER_DRAM-2408-valuation-evidence保留進行中：已完成外部情境採用
 - `SERVER_DRAM-gap-04`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
 - `SERVER_DRAM-2408-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
 - `SERVER_DRAM-2344-valuation-evidence`：本輪已做針對性搜尋及可得全文／日期核對；沒有取得足以滿足原驗收條件的新直接證據。搜尋無命中不等於公司未揭露。 未結案；下一步依原驗收條件取得產品／現金／股數或事件實績。
+
+### 2026-12-18 原始來源增量（既有結論與歷史保留）
+- Micron FY27 Q1 營收 636.1 億美元、GAAP 稀釋 EPS 41.19 美元（非 GAAP 39.93）；FY27 Q2 公司財測營收 680±15 億美元、毛利率約 87%。為集團實績／財測，不能視為 DDR5 價格或台廠 EPS。 [來源（2026-12-17）](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx)
+- Micron 上修 2027–28 年資料中心 DRAM 需求估計，資料中心 NAND 估計大致不變。區分伺服器 DRAM、手機 LPDDR 與 HBM；尚無台廠特定產品 ASP、長約或伺服器收入占比。 [來源（2026-12-17）](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)

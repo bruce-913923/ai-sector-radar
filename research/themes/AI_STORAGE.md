@@ -386,3 +386,6 @@ Samsung 10/8官方集團preliminary guidance已查但未拆enterprise SSD，不�
 
 ### 2026-12-11 例行增量：公司原件與反證
 - 南亞科（2408）11 月合併營收 473.28 億，月增 1.83%、年增 365.43%。這是 DRAM 供應鏈公司合併實績，不是 AI SSD 出貨，也不是新版 EPS 或 P/B 股數分母；保留現行估值待核。 [原件](https://www.nanya.com/en/IR/16/Press%20Release?IRId=14214)
+
+### 2026-12-18 原始來源增量（既有結論與歷史保留）
+- Micron FY27 Q1 資料中心 SSD 營收近 130 億美元，季增約 30%，占其 NAND 營收四分之三以上。公司對 2027–28 資料中心 NAND 預測大致不變；SSD 市占與 Micron 實績不可映射為台灣控制器供應商收入。 [來源（2026-12-17）](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
