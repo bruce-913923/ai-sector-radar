@@ -2,18 +2,17 @@
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
-  "requested_for": "2026-12-17",
-  "attempt": 21,
-  "reason": "Official TWSE December 17 final OHLC and daily market report agree. The latest Update Market Data run failed on the holiday-calendar year check; no active market run; main and Pages still show December 16.",
+  "requested_for": "2026-12-18",
+  "attempt": 22,
+  "reason": "TWSE has a confirmed December 18 trading session and official TAIEX close; main and the live market regime still show December 17. No December 18 market-data run is active.",
   "evidence": {
-    "official_index_date": "2026-12-17",
-    "official_index_close": 38267.23,
-    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261217&response=json",
-    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json",
-    "main_market_date": "2026-12-16",
-    "public_market_date": "2026-12-16",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/49739910939",
-    "latest_failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/49854203391"
+    "official_index_date": "2026-12-18",
+    "official_index_close": 38437.38,
+    "official_index_source": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date=20261201&response=html",
+    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=ALLBUT0999&response=json",
+    "main_market_date": "2026-12-17",
+    "public_market_date": "2026-12-17",
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/50057308523"
   },
-  "requested_at": "2026-12-17T07:07:02.557Z"
+  "requested_at": "2026-12-18T07:01:32.003Z"
 }
