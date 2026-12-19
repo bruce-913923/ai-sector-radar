@@ -18,6 +18,33 @@ class TimelineTests(unittest.TestCase):
         self.assertEqual(out["themes"][0]["material_change_count"],2)
         self.assertTrue(out["themes"][0]["has_reversal"])
 
+    def test_metrics_carry_is_not_direction_or_reversal(self):
+        def snapshot(date, events, themes=()):
+            return normalize_snapshot({"as_of":date,"themes":list(themes),
+                                       "material_changes":events}, date)
+        def event(theme, direction, start="Confirmed", end="Confirmed", reason="量價", **other):
+            return dict(theme_id=theme, direction=direction, reason=reason,
+                        **{"from":start,"to":end}, **other)
+        def carry(theme, date, direction):
+            return dict(id=theme, status="Confirmed", metrics_as_of=date,
+                        direction=direction, qualitative_review_status="new_metrics_qualitative_carry")
+        a,b,c,d="2026-12-15","2026-12-16","2026-12-17","2026-12-18"
+        out=build_timeline([a,b,c,d],[
+            snapshot(a,[event("A","↑"),event("B","↑"),event("C","↑",baseline=True)]),
+            snapshot(b,[event("A","↓"),event("B","↓",end="Cooling")],
+                     [carry("A",b,"↓"),carry("B",b,"↓")]),
+            snapshot(c,[event("A","→"),event("B","→")],[carry("B",b,"→")]),
+            snapshot(d,[event("A","↑",reason="new evidence")],[carry("A",d,"↓")])
+        ])
+        g={x["theme_id"]:x for x in out["themes"]}
+        self.assertEqual([x["direction"] for x in g["A"]["events"]],["↑",None,"→","↑"])
+        self.assertEqual(g["A"]["events"][1]["direction_status"],"not_reassessed")
+        self.assertEqual(g["A"]["events"][1]["to_status"],"Confirmed")
+        self.assertFalse(g["A"]["has_reversal"])
+        self.assertTrue(g["B"]["has_reversal"])
+        self.assertEqual(g["B"]["events"][-1]["direction"],"→")
+        self.assertTrue(g["C"]["events"][0]["baseline"])
+
     def test_normalize_preserves_correction_role(self):
         snap=normalize_snapshot({
             "as_of":"2026-10-08",

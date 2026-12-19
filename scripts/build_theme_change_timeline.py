@@ -43,13 +43,23 @@ def build_timeline(trading_dates, snapshots):
             # Initial full snapshot is a baseline, not a claimed change.
             changes=[dict(theme_id=t.get("id"),to=t.get("status"),baseline=True,reason="初始市場狀態紀錄，不能視為當日升級或改善") for t in snap.get("themes",[])]
         if not changes: empty_days.append(date)
+        by_theme = {t.get("id"): t for t in snap.get("themes", [])}
         for c in changes:
             tid=c.get("theme_id") or c.get("id")
             if not tid: continue
             event=dict(date=date,from_status=c.get("from"),to_status=c.get("to"),direction=c.get("direction"),reason=c.get("reason") or c.get("detail") or "",baseline=bool(c.get("baseline")),source=snap.get("_path"))
+            theme = by_theme.get(tid, {})
+            # A dated metrics-only review can copy the existing direction into
+            # its event. That is neither a new direction judgment nor flat.
+            if (not event["baseline"]
+                    and event["from_status"] == event["to_status"] == theme.get("status")
+                    and theme.get("metrics_as_of") == date
+                    and theme.get("qualitative_review_status") == "new_metrics_qualitative_carry"
+                    and event["direction"] == theme.get("direction")):
+                event.update(direction=None, direction_status="not_reassessed")
             g=groups.setdefault(tid,dict(theme_id=tid,events=[]))
             # Repeated prose and unchanged state do not become fresh improvements.
-            signature=lambda e:(e["from_status"],e["to_status"],e["direction"],e["reason"],e["baseline"])
+            signature=lambda e:(e["from_status"],e["to_status"],e["direction"],e.get("direction_status"),e["reason"],e["baseline"])
             if any(signature(e)==signature(event) for e in g["events"]): continue
             g["events"].append(event)
     result=[]
