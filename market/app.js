@@ -184,46 +184,51 @@ function statusText(t) {
 
 /* ---------- regime ---------- */
 
-function sSeriesHtml(series, marketDates = []) {
-  const stages = ['S1', 'S2', 'S3'];
+const S_STAGES = ['S1', 'S2', 'S3'];
+
+function sSeriesState(series, marketDates = []) {
   const isDate = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
-  const newest = marketDates.map(v => typeof v === 'string' ? v.slice(0,10) : '').filter(isDate).sort().at(-1);
+  const newest = marketDates.map(v => typeof v === 'string' ? v.slice(0, 10) : '').filter(isDate).sort().at(-1);
   const valid = series && series.schema_version === 1 && series.status === 'verified'
-    && series.benchmark === 'TWII' && isDate(series.as_of)
-    && (series.active_stage === null || stages.includes(series.active_stage))
+    && series.benchmark === 'TWII' && series.strategy_version === 's-lock-v2' && isDate(series.as_of)
+    && (series.active_stage === null || S_STAGES.includes(series.active_stage))
     && (series.active_stage === null ? series.mode === null :
         series.mode === 'normal' || (series.active_stage === 'S3' && series.mode === 'crash'));
-  if (!valid) return '<span>策略 S 系列 <b>狀態待驗證</b></span>';
-  const active = series.active_stage;
-  const phase = stages.map(stage => stage + ' ' + (active === stage ? '作用中' : '未作用')).join('｜');
-  const headline = active ? '策略空頭' + (series.mode === 'crash' ? '（崩跌模式）' : '') : '策略非空頭';
-  const stale = newest && series.as_of < newest;
-  return `<span class="s-series">S 系列 <b>${stale ? '本期待驗證' : headline}</b>
+  if (!valid) return { status: 'unverified' };
+  const { active_stage: active, mode, as_of: asOf } = series;
+  return { status: newest && asOf < newest ? 'stale' : active ? 'bear' : 'non_bear', active, mode, asOf };
+}
+
+function sSeriesHtml(series, marketDates = []) {
+  return sSeriesStateHtml(sSeriesState(series, marketDates));
+}
+
+function sSeriesStateHtml({ status, active, mode, asOf }) {
+  if (status === 'unverified') return '<span class="s-series">大盤環境（S 系列） <b class="regime-label">狀態待驗證</b></span>';
+  const phase = S_STAGES.map(stage => stage + ' ' + (active === stage ? '作用中' : '未作用')).join('｜');
+  const headline = active ? '策略空頭' + (mode === 'crash' ? '（崩跌模式）' : '') : '策略非空頭';
+  const stale = status === 'stale';
+  return `<span class="s-series">大盤環境（S 系列） <b class="regime-label">${stale ? '本期待驗證' : headline}</b>
     <span>${stale ? '｜上次驗證：' + headline + '｜' : '｜'}${phase}</span>
-    <span class="date">（${esc(series.as_of)} 收盤）</span></span>`;
+    <span class="date">（${esc(asOf)} 收盤）</span></span>`;
 }
 
 function renderRegime() {
   const r = store.regime;
   const bar = $('#regimeBar');
-  const strategy = sSeriesHtml(store.sSeries, [r?.as_of, store.cycle?.updated_at, store.priority?.market_as_of]);
-  if (!r) {
-    bar.innerHTML = '<span>大盤環境暫時讀不到</span>' + strategy;
-    return;
-  }
-  const label = { 'Strong Bull': '強多', Bull: '多頭', Range: '盤整', Bear: '空頭' }[r.regime] || '未分類';
-  const s = r.signals || {};
-  const mas = [['10', s.ma10], ['20', s.ma20], ['60', s.ma60]].filter(([, v]) => v != null);
+  // The legacy data supplies index and mean values only, never a strategy verdict.
+  const state = sSeriesState(store.sSeries, [r?.as_of, store.cycle?.dates?.at(-1), store.priority?.market_as_of]);
+  bar.className = state.status === 'bear' ? 'regime-bar warn' : 'regime-bar';
+  const s = r?.signals || {};
+  const mas = [['10', s.ma10], ['20', s.ma20], ['60', s.ma60]].filter(([, v]) => Number.isFinite(v));
   const above = mas.filter(([, v]) => s.close > v).map(([d]) => d);
-  const weak = r.regime === 'Bear' || r.regime === 'Range';
-  bar.className = `regime-bar${weak ? ' warn' : ''}`;
+  const close = Number.isFinite(s.close) ? Math.round(s.close).toLocaleString('zh-TW') : '—';
+  const maContext = Number.isFinite(s.close) && mas.length
+    ? (above.length ? `（站上 ${above.join(' / ')} 日均線）` : '（未站上列示均線）') : '';
   bar.innerHTML = `
-    <span>大盤環境 <b class="regime-label">${label}</b></span>
-    <span>建議最大持股 <b>${r.risk_budget_cap == null ? '—' : Math.round(r.risk_budget_cap * 100) + '%'}</b></span>
-    <span>加權指數 <b>${s.close ? Math.round(s.close).toLocaleString('zh-TW') : '—'}</b>${above.length ? `（站上 ${above.join(' / ')} 日均線）` : '（跌破均線）'}</span>
-    ${strategy}
-    ${weak ? '<span><b>大盤偏弱時，下面的轉強機率要打折看</b></span>' : ''}
-    <span class="date">大盤資料日期 ${esc(r.as_of || '—')}</span>`;
+    ${sSeriesStateHtml(state)}
+    <span>加權指數 <b>${close}</b>${maContext}</span>
+    <span class="date">大盤資料日期 ${esc(r?.as_of || '—')}</span>`;
 }
 
 /* ---------- radar ---------- */

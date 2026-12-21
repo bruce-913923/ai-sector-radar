@@ -21,13 +21,35 @@ for (const bad of [null,{...fixture,active_stage:['S2','S3']},{...fixture,mode:'
   assert.match(html,/狀態待驗證/);
   assert.doesNotMatch(html,/策略非空頭|<script>/);
 }
-ctx.store.regime={regime:'Bear',as_of:'2026-12-17',bear_phase:{confirmed_gate:true,current_setups:['S2','S3']}};
-ctx.renderRegime();
-assert.match(box.innerHTML,/大盤環境.*空頭/);
-assert.match(box.innerHTML,/狀態待驗證/);
-assert.doesNotMatch(box.innerHTML,/空頭確認|S2 作用中|S3 作用中/);
-ctx.store.sSeries=fixture;
-ctx.renderRegime();
-assert.match(box.innerHTML,/S1 未作用｜S2 未作用｜S3 作用中/);
+const legacy = {regime:'Bear',risk_budget_cap:0.2,as_of:'2026-12-21',
+  signals:{close:39520.69,ma10:37952.67,ma20:39105.44,ma60:43145.05},
+  bear_phase:{confirmed_gate:true,current_setups:['S2','S3']}};
+ctx.store.regime=legacy;
+function banner(series, expected, warn) {
+  ctx.store.sSeries = series;
+  ctx.renderRegime();
+  assert.match(box.innerHTML, expected);
+  assert.equal(box.className, warn ? 'regime-bar warn' : 'regime-bar');
+  assert.equal((box.innerHTML.match(/大盤環境/g) || []).length, 1);
+  assert.doesNotMatch(box.innerHTML, /20%|建議最大持股|轉強機率要打折|槓桿/);
+}
+const flat = {...fixture,as_of:'2026-12-21',active_stage:null,mode:null};
+banner(flat,/策略非空頭/,false);
+assert.match(box.innerHTML,/S1 未作用｜S2 未作用｜S3 未作用/);
+assert.match(box.innerHTML,/39,521.*站上 10 \/ 20 日均線/);
+banner(null,/狀態待驗證/,false);
+assert.doesNotMatch(box.innerHTML,/策略空頭|策略非空頭|S3 作用中/);
+banner(fixture,/本期待驗證.*\n.*上次驗證：策略空頭（崩跌模式）/,false);
+for (const stage of ['S1','S2','S3']) {
+  ctx.store.regime = {...legacy,regime:'Strong Bull'};
+  banner({...flat,active_stage:stage,mode:'normal'},new RegExp(stage+' 作用中'),true);
+}
+banner({...flat,active_stage:'S3',mode:'crash'},/策略空頭（崩跌模式）/,true);
+banner({...flat,strategy_version:'unrecognized'},/狀態待驗證/,false);
+ctx.store.regime = undefined;
+ctx.store.cycle = {dates:['2026-12-21'],updated_at:'2026-12-22'};
+banner(flat,/策略非空頭/,false);
+ctx.store.cycle.dates.push('2026-12-22');
+banner(flat,/本期待驗證/,false);
 assert.ok(app.includes("sSeries: '../state/s-series.json'"));
-console.log('S series UI: crash, normal, flat, stale, invalid and no fallback verified.');
+console.log('S series UI: canonical-only, crash, normal, flat, stale, invalid and no fallback verified.');
