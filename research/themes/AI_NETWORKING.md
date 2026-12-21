@@ -298,3 +298,9 @@ GS p3–4單一12個月目標371元＝28×2027E EPS13.26（乘積371.28、整數
 - 啟碁（6285）11 月合併營收 164.51307 億，月減 2.42%、年增 98.15%，1–11 月年增 49.08%。10 月 168.58 億留作前期，11 月改為當前對照；未拆 OCS、LEO 或客戶別。 [原件](https://www.wnc.com.tw/news/2026-November-Rev/detail)
 - Ciena FY26 Q4 總營收 17.976 億美元，光網路 12.981 億（約年增 39.7%）。同季調整後毛利率 41.5%，低於先前 45%±0.5 點指引，公司主要解釋為庫存費用。FY27 86 億美元±2 億是指引。WAN／DCI 證據不等於資料中心內 1.6T、OCS 或台廠訂單。 [原件](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx)
 - 智邦11月公司美元口徑營收約 14.17 億美元、年增 95.75%；與既有台幣月報分列，不交叉比較增速。獨立證據仍未拆高速交換器單價、個別客戶或新的逐年分母。 [原件](https://www.accton.com/tw/accton-nov-2026-sales-revenue-report/)
+
+
+### 2026-12-21 原件增量
+
+- [2026-12-18 原始資料](https://public-inspection.federalregister.gov/2026-26009.pdf#page=23)：BIS 新增實體名單，華運國際物流單一條目列有 Accton Technology Corporation 別名，非另列智邦 2345 的獨立條目。最終規則載明 12/18 生效、12/22 預定刊登。
+- [2026-12-19 原始資料](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f63e801-d6e9-42c6-bb77-14b0d16f2df0)：智邦重訊稱與華運並無股權或控制關係，已暫停相關作業並切換物流商，公司稱營運未中斷，擬向 BIS 申請更正。此為公司陳述；尚未查得 BIS 更正，亦無獨立的出貨、訂單或速率產品影響證據。

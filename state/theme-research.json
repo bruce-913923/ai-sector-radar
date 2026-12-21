@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "market": "TW",
   "source_active_as_of": "2026-12-16",
   "themes": [
@@ -12135,7 +12135,7 @@
               "operating_profit_million_usd": 113.975,
               "net_income_million_usd": 102.009,
               "presentation_eps_twd": 37.7,
-              "gross_margin_pct": 18.0,
+              "gross_margin_pct": 18,
               "operating_margin_pct": 13.91,
               "eps_basis": "原簡報註明concurrent shares outstanding and FX；不稱同口徑TIFRS基本或稀釋EPS",
               "note": "第1頁明列11/6；第5頁損益表原PDF目視核對。N3 accelerator放量為公司歸因；2027主要收入與N2即將tapeout屬當時展望。",
@@ -38116,7 +38116,7 @@
             {
               "period": "2026Q3 / 2026-9M",
               "q3_basic_eps_twd": 0.3,
-              "nine_month_basic_eps_twd": 1.0,
+              "nine_month_basic_eps_twd": 1,
               "eps_pdf_page": 7,
               "nine_month_operating_cash_million_twd": -3704.763,
               "cash_pdf_page": 9,
@@ -45827,7 +45827,7 @@
             {
               "period": "2026Q3 / 2026-9M",
               "q3_basic_eps_twd": 0.3,
-              "nine_month_basic_eps_twd": 1.0,
+              "nine_month_basic_eps_twd": 1,
               "eps_pdf_page": 7,
               "nine_month_operating_cash_million_twd": -3704.763,
               "cash_pdf_page": 9,
@@ -72643,6 +72643,7 @@
         "具名年度EPS模型已補大和9/29（2027E完全稀釋175.953）與元大9/29（208.86）；目標價基準期間不一、不得平均；合理倍數仍無來源（大和73倍高於其自述過去三年16–53倍），匿名或單一券商最高值不得混成共識"
       ],
       "latest_changes": [
+        "2026-12-21 查核：一詮（2486）法說投影片第 5 頁列散熱元件占比 26.38%→45.08%，11 月 49%。僅作封裝層散熱同業背景，不證實健策（3653）的客戶／產品占比、機櫃液冷收入或估值；不新增追蹤名單或調整等第。",
         "2026-12-08T12:10:30+08:00增量實查（證據仍截止12/7）：6230 原Q3財報基本EPS-0.69、前三季EPS-2.51元；只核明列欄位，產品歸因、未來股數及估值仍未結案。",
         "2026-12-08實查／資料截止2026-12-07：健策11月公司收入有增量，MCL量產準備與TR Lid驗證仍須付費量產、客戶驗收及產品別收入；不能以散熱合計占比或公司EPS替代單一上蓋路線。",
         "逐家新增營收：3653 健策：2026-11營收34.70億元、月增+12.89%、年增+103.92%；日期佐證2026-12-07",
@@ -72659,8 +72660,13 @@
         "2026-10-10：新增尼得科超眾6230熱擴散器冷門題材baseline。官方首頁／產品索引確認散熱片、熱管、熱板、Server/Rack與Vapor Chamber角色；官方財務頁可定位115年度財報入口，但未披露MCL/heat-spreader獨立收入、客戶驗證或毛利。來源取得task以not_disclosed_in_checked_sources結案；EPS與估值保持in_progress。",
         "2026-10-12：TR Lid驗證監測（HEAT_SPREADER-3653-tr-lid-validation-monitor）查至10/12，公司端（MOPS重訊、法說會一覽、IR）沒有TR Lid／可拆式上蓋的送樣、驗證、量產或產品別收入揭露。補收具名券商JPM 9/29（依industry checks：可能4Q26 Rubin GPU小量試產、1Q27量產、content約一片式4–5倍；Rubin Ultra規格／TDP未定案）與大和10/7（重申1Q27E導入、2027收入貢獻上升，無數量或金額），兩者皆券商預估、非公司揭露；10/8–10/12媒體均為未具名來源，不採。task維持waiting_event、assessment unknown，下次檢查2026-11-16。"
       ],
-      "updated_at": "2026-12-08T12:14:28+08:00",
+      "updated_at": "2026-12-21T15:03:42+08:00",
       "sources": [
+        {
+          "url": "https://mopsov.twse.com.tw/nas/STR/248620261214M002.pdf#page=5",
+          "date": "2026-12-15",
+          "finding": "一詮（2486）法說投影片第 5 頁列散熱元件占比 26.38%→45.08%，11 月 49%。僅作封裝層散熱同業背景，不證實健策（3653）的客戶／產品占比、機櫃液冷收入或估值；不新增追蹤名單或調整等第。"
+        },
         {
           "url": "https://www.jentech.com.tw/heatspreader",
           "date": null,
@@ -73709,7 +73715,7 @@
           "source_base_sha": "85e222088f8542f319c9f813f8b9e73b8ee05dc1"
         }
       ],
-      "evidence_as_of": "2026-12-07",
+      "evidence_as_of": "2026-12-15",
       "thesis_state_as_of": "2026-10-12T12:12:30+08:00",
       "thesis_state_note": "原狀態沿用原研究日期；本輪僅完成明列的增量範圍，不冒充全因果鏈重新驗證。",
       "review_scope": {
@@ -73719,7 +73725,10 @@
         "company_count": 1,
         "monthly_revenue_checked": 1,
         "full_causal_chain_revalidated": false,
-        "note": "保留既有thesis_state作縱向比較；本輪新增事實不足以通案重判所有需求／訂單／EPS／估值節點。Updated或底稿存在不代表完整。"
+        "note": "保留既有thesis_state作縱向比較；本輪新增事實不足以通案重判所有需求／訂單／EPS／估值節點。Updated或底稿存在不代表完整。",
+        "latest_incremental_review_at": "2026-12-21T15:03:42+08:00",
+        "latest_incremental_evidence_groups": 1,
+        "latest_incremental_scope": "限定原件增量；未全面重評因果鏈、等第或估值"
       },
       "task_review_delta": {
         "checked_at": "2026-12-08T12:14:28+08:00",
@@ -95746,6 +95755,8 @@
         "AI_NETWORKING-6285-valuation-evidence：完成年度股數橋接及元大EPS差異核對，取得同一明確期限的完整三情境；GS／元大單一目標及FactSet分年版本各自保留。"
       ],
       "latest_changes": [
+        "2026-12-21 查核：BIS 新增實體名單，華運國際物流單一條目列有 Accton Technology Corporation 別名，非另列智邦 2345 的獨立條目。最終規則載明 12/18 生效、12/22 預定刊登。",
+        "2026-12-21 查核：智邦重訊稱與華運並無股權或控制關係，已暫停相關作業並切換物流商，公司稱營運未中斷，擬向 BIS 申請更正。此為公司陳述；尚未查得 BIS 更正，亦無獨立的出貨、訂單或速率產品影響證據。",
         "2026-12-11 原始資料對照：啟碁（6285）11 月合併營收 164.51307 億，月減 2.42%、年增 98.15%，1–11 月年增 49.08%。10 月 168.58 億留作前期，11 月改為當前對照；未拆 OCS、LEO 或客戶別。",
         "2026-12-11 原始資料對照：Ciena FY26 Q4 總營收 17.976 億美元，光網路 12.981 億（約年增 39.7%）。同季調整後毛利率 41.5%，低於先前 45%±0.5 點指引，公司主要解釋為庫存費用。FY27 86 億美元±2 億是指引。WAN／DCI 證據不等於資料中心內 1.6T、OCS 或台廠訂單。",
         "2026-12-11 原始資料對照：智邦11月公司美元口徑營收約 14.17 億美元、年增 95.75%；與既有台幣月報分列，不交叉比較增速。獨立證據仍未拆高速交換器單價、個別客戶或新的逐年分母。",
@@ -95773,8 +95784,18 @@
         "2026-10-12（6285限定）：啟碁具名模型已核：GS8/20的2027／2028 EPS13.26／16.85、營收170752／190000百萬元；元大8/11的2027調整後EPS16.99、營收203034百萬元。GS12月目標371採28倍、元大12月目標340採20倍，但兩份只有單一目標。元大調整後加權478百萬股與8160÷478不吻合；GS未列未来年度分母。官方H1基本480407／稀釋486067仟股與潛在稀釋橋接已圖核，擬發行TWD80億元CB尚無轉換條件；不能延用歷史分母。新FactSet逐年中位14.43@9/30、17.71@10/7、19.98@8/19，n6／6／2；保存8/6版本，未計revision。本站三情境unsupported/null，任務in_progress；現價只引用既有256.5@10/8。",
         "2026-10-12 啟碁6285：CB欄位由「8/5董事會方案、無轉換條件」補上已訂價條款（啟碁四268.0元10/13發行、啟碁五242.0元10/23預定；潛在30,652,521股、5.96%）、RSA註銷222,360股與未生效1,000萬股RSA；GS／元大模型未反映，估值條件①④不成立。同步自LEO_SATELLITE-6285（b0d4e19），不改既有值，只補新欄位。"
       ],
-      "updated_at": "2026-12-11T15:05:40+08:00",
+      "updated_at": "2026-12-21T15:03:42+08:00",
       "sources": [
+        {
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf#page=23",
+          "date": "2026-12-18",
+          "finding": "BIS 新增實體名單，華運國際物流單一條目列有 Accton Technology Corporation 別名，非另列智邦 2345 的獨立條目。最終規則載明 12/18 生效、12/22 預定刊登。"
+        },
+        {
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f63e801-d6e9-42c6-bb77-14b0d16f2df0",
+          "date": "2026-12-19",
+          "finding": "智邦重訊稱與華運並無股權或控制關係，已暫停相關作業並切換物流商，公司稱營運未中斷，擬向 BIS 申請更正。此為公司陳述；尚未查得 BIS 更正，亦無獨立的出貨、訂單或速率產品影響證據。"
+        },
         {
           "url": "https://mopsov.twse.com.tw/nas/STR/234520260526M001.pdf",
           "date": "2026-05-28",
@@ -98642,7 +98663,7 @@
           "source_base_sha": "85e222088f8542f319c9f813f8b9e73b8ee05dc1"
         }
       ],
-      "evidence_as_of": "2026-12-10",
+      "evidence_as_of": "2026-12-19",
       "thesis_state_as_of": "2026-10-12T12:31:37+08:00",
       "thesis_state_note": "原狀態沿用原研究日期；本輪僅完成明列的增量範圍，不冒充全因果鏈重新驗證。",
       "review_scope": {
@@ -98653,9 +98674,9 @@
         "monthly_revenue_checked": 2,
         "full_causal_chain_revalidated": false,
         "note": "保留既有thesis_state作縱向比較；本輪新增事實不足以通案重判所有需求／訂單／EPS／估值節點。Updated或底稿存在不代表完整。",
-        "latest_incremental_review_at": "2026-12-10T15:08:18+08:00",
+        "latest_incremental_review_at": "2026-12-21T15:03:42+08:00",
         "latest_incremental_evidence_groups": 2,
-        "latest_incremental_scope": "僅列明原件，原估值與獲利歸因未結案"
+        "latest_incremental_scope": "限定原件增量；未全面重評因果鏈、等第或估值"
       },
       "industry_synthesis_history": [
         {
@@ -100276,6 +100297,7 @@
         "AI_ODM-2357-forward-verification：追EB定價條款、Q3財報CB稀釋/利息入帳與伺服器獲利率揭露；估值情境以valuation task為準。"
       ],
       "latest_changes": [
+        "2026-12-21 查核：央行表 1 的 12 家伺服器組裝／ASIC 設計樣本，前三季年比營收 +51.0%、營業利益 +54.7%；營業現金流 330→−6,760 億元、資本支出 1,937→3,109 億元，自由現金流 −1,607→−9,869 億元。差額約 86% 是營業現金流下降；央行討論墊款備料、預購產能與擴產，不是完整庫存橋接或個別公司現金流，緯穎不是表 1 樣本。",
         "12/17 查核：Oracle SEC 標示 FY27 Q2 營業現金流 64.07 億美元、資本支出 308.25 億美元、自由現金流 -244.18 億美元；-53.96 億為表內 Q1。供應商融資額度非已動用資金或台廠新增收入。",
         "Oracle FY27 Q2 申報文件確認最高 157 億美元供應商擔保延遲撥款額度；截至 11/30 尚未動用，固定利率 5.50%，限核准資料中心指定設備，設備設第一順位擔保；各批撥款後五年到期。這是融資上限與選擇權，不是已收現或對任何台灣 ODM 的訂單；與 Q2 −244.18 億美元自由現金流及已披露資本開支分開。",
         "12/15 查核：管理層說美國遠端存取新規使若干合約退出 RPO，多數金額在季內替補，剩餘由 12 月季後新約補足。總 RPO 自 6,640 億降至 6,380 億美元，淨差不是取消金額；未來 12 月估計認列占比 13%→15%（約 863→957 億），不是收款、硬體量或具名台廠訂單。Q2 10-Q 待核。",
@@ -100331,8 +100353,13 @@
         "8/4董事會核准美國兩家子公司追加AI相關資本支出2300萬及3000萬美元；另台南40億元AI運算中心供內部運算與研究教育，不能把這40億元算成對外AI伺服器產能或客戶訂單。核准支出不代表完工、稼動或驗收。",
         "10/7原稿首頁日期核實並同步當前來源與待辦文字；索引／價格日期分開，商業、股數與估值未完成項目保留。"
       ],
-      "updated_at": "2026-12-17T15:13:38+08:00",
+      "updated_at": "2026-12-21T15:03:42+08:00",
       "sources": [
+        {
+          "url": "https://www.cbc.gov.tw/tw/dl-231274-ff51da96a9e446a2b75558c072272e6e.html#page=72",
+          "date": "2026-12-17",
+          "finding": "央行表 1 的 12 家伺服器組裝／ASIC 設計樣本，前三季年比營收 +51.0%、營業利益 +54.7%；營業現金流 330→−6,760 億元、資本支出 1,937→3,109 億元，自由現金流 −1,607→−9,869 億元。差額約 86% 是營業現金流下降；央行討論墊款備料、預購產能與擴產，不是完整庫存橋接或個別公司現金流，緯穎不是表 1 樣本。"
+        },
         {
           "url": "https://www.wiwynn.com/news/wiwynn-reports-second-quarter-2026-financial-results?hs_amp=true",
           "date": "2026-08-07",
@@ -105876,9 +105903,9 @@
         "monthly_revenue_checked": 9,
         "full_causal_chain_revalidated": false,
         "note": "保留既有thesis_state作縱向比較；本輪新增事實不足以通案重判所有需求／訂單／EPS／估值節點。Updated或底稿存在不代表完整。",
-        "latest_incremental_review_at": "2026-12-15T15:08:37+08:00",
-        "latest_incremental_evidence_groups": 2,
-        "latest_incremental_scope": "實績或原件補充，未全面重估"
+        "latest_incremental_review_at": "2026-12-21T15:03:42+08:00",
+        "latest_incremental_evidence_groups": 1,
+        "latest_incremental_scope": "限定原件增量；未全面重評因果鏈、等第或估值"
       },
       "reported_evidence_incremental": [
         {
@@ -111576,7 +111603,7 @@
     }
   ],
   "notes": "Cumulative structured research. Active Themes is a focus filter, not deletion rule. updated_at reflects each entry's actual research date; Insufficient Evidence denotes an evidence-backed attempt with unresolved verification gaps.",
-  "updated_at": "2026-12-18T15:03:08+08:00",
+  "updated_at": "2026-12-21T15:03:42+08:00",
   "review_scope": {
     "run_id": "2026-12-08-asof-20261207-research-backfill",
     "researched_at": "2026-12-08T11:04:34+08:00",
@@ -111667,17 +111694,13 @@
   },
   "daily_scope": {
     "touched_theme_ids": [
-      "GRID_POWER_EQUIPMENT",
-      "ADVANCED_NODE",
-      "FAB_ENGINEERING",
-      "SERVER_DRAM",
-      "HBM_EXTENSION",
-      "AI_STORAGE",
-      "ABF"
+      "AI_NETWORKING",
+      "AI_ODM",
+      "HEAT_SPREADER"
     ],
-    "new_source_cutoff": "2026-12-18",
+    "new_source_cutoff": "2026-12-21",
     "full_company_review": false,
     "preserved_previous_evidence": true,
-    "note": "七個既有題材的原始來源增量；台積電、Micron 各題材共享來源不重複計為獨立佐證。未改題材 ID、單一公司估值、EPS 假設或正式推薦。"
+    "note": "智邦合規、伺服器組裝資金需求及封裝散熱同業；不改等第、正式推薦、預估股數與合理倍數。"
   }
 }
