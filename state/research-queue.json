@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "market": "TW",
   "source_commit": "9a9c1034a949b735caca703266cb395267626b4e",
   "methodology": "docs/daily-maintenance.md",
@@ -32,7 +32,7 @@
       "next_action": "consume_remaining_original_evidence_and_attribution_tasks",
       "market_status_at_inventory": "Cooling",
       "evidence_status": "Partial original Q3 / dated scoped findings; product attribution, future shares and valuation remain incomplete",
-      "last_researched_at": "2026-12-08T12:14:28+08:00"
+      "last_researched_at": "2026-12-22T07:07:02.157Z"
     },
     {
       "theme_id": "CONNECTOR",
@@ -176,7 +176,7 @@
       "next_action": "consume_remaining_original_evidence_and_attribution_tasks",
       "market_status_at_inventory": "Cooling",
       "evidence_status": "Partial original Q3 / dated scoped findings; product attribution, future shares and valuation remain incomplete",
-      "last_researched_at": "2026-12-08T12:14:28+08:00"
+      "last_researched_at": "2026-12-22T07:07:02.157Z"
     },
     {
       "theme_id": "AI_PCB",
@@ -450,7 +450,7 @@
       "notebook_path": "research/themes/LIQUID_COOLING.md",
       "structured_present": true,
       "next_action": "consume_remaining_original_evidence_and_attribution_tasks",
-      "last_researched_at": "2026-12-08T12:14:28+08:00",
+      "last_researched_at": "2026-12-22T07:07:02.157Z",
       "evidence_status": "Partial original Q3 / dated scoped findings; product attribution, future shares and valuation remain incomplete",
       "market_status_at_inventory": "Emerging"
     }
@@ -56709,9 +56709,15 @@
           "verification": "官方；已查無揭露（列出已查頁面）；findbiz需驗證碼未操作，改用GCIS API",
           "scope": "RULES條件④股本事件面",
           "evidence_agent": "E2"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-12-17",
+          "checked_at": "2026-12-22T07:07:02.157Z",
+          "summary": "證交所 12/17 出表覆核奇鋐 11 月合併營收 241.30820 億元（月增 9.18%、年增 38.82%）；前 11 月 2,034.81836 億元、年增 61.88%。原表歸因為客戶需求，未拆液冷營收、產品毛利或未來股數，不足以完成估值。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-22T07:07:02.157Z",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "2027預估股本/經常性調整與法定稀釋可橋接，合理倍數與保守/基準/樂觀各有可核對假設/商業條件；不同來源EPS不混算，單純價格除EPS與第三方目標不足結案。 （2026-10-12附加，只增不減）採用外部三情境須同時符合RULES估值六條件：同一具名券商自己的同期限bear/base/bull、同年度EPS與同幣別、券商把股權價值換算每股所用股數可辨識且與官方最新登記／稀釋股數差距約±3%內、報告日後無未反映的CB／GDR／RSA／私募／現增／併購、倍數超出券商自引歷史區間時有說明、未揭露的情境EPS記null。報告日早於最近一期已公告季報時，須說明該季實績對情境EPS／倍數的影響且券商未撤回或改變情境（例如後續文件重列同一組bull/bear），否則僅列候選。情境以券商自己的EPS年度為準，不得改套2027或其他來源EPS；不同券商不拼接、不平均。",
@@ -56833,6 +56839,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-22T07:07:02.157Z",
+          "event": "incremental_source_verified_open",
+          "note": "證交所 12/17 出表覆核奇鋐 11 月合併營收 241.30820 億元（月增 9.18%、年增 38.82%）；前 11 月 2,034.81836 億元、年增 61.88%。原表歸因為客戶需求，未拆液冷營收、產品毛利或未來股數，不足以完成估值。",
+          "evidence_ref": "history/maintenance/2026-12-22-close-research.json"
         }
       ]
     },
@@ -62305,9 +62317,15 @@
           "checked_at": "2026-10-12T04:43:06.000+08:00",
           "item": "官方Q2/H1實績加權股數已核；MS只有當期252百萬稀釋股數，無2026–2028各年模型分母。剩餘收益730元外部基準保留；全文未列RI計算表或保守/樂觀價，9.3%股權成本與列示CAPM9.7%的0.4百分點差異未調和。自有三情境仍unsupported/null。",
           "verification_scope": "全10頁檢查，p1與p3視覺核對；p4–10為揭露/覆蓋，無缺失估值表"
+        },
+        {
+          "source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O",
+          "as_of": "2026-12-17",
+          "checked_at": "2026-12-22T07:07:02.157Z",
+          "summary": "證交所公開資料口徑的櫃買中心 12/17 出表確認金居 11 月合併營收 11.09122 億元（月增 0.10%、年增 54.95%），前 11 月 107.23117 億元（年增 50.41%）。公司提需求及組合改善，原表未拆 HVLP4 認證、加工費或獲利，也不提供未來加權股數。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-22T07:07:02.157Z",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度/幣別/預估股本可比；剩餘收益逐年權益、RI、中期期間、終值及折現可重現，股權成本與列示輸入能調和，保守/基準/樂觀各有同模型量化假設、來源與期限；外部基準目標或價格除法不足。",
@@ -62394,6 +62412,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-22T07:07:02.157Z",
+          "event": "incremental_source_verified_open",
+          "note": "證交所公開資料口徑的櫃買中心 12/17 出表確認金居 11 月合併營收 11.09122 億元（月增 0.10%、年增 54.95%），前 11 月 107.23117 億元（年增 50.41%）。公司提需求及組合改善，原表未拆 HVLP4 認證、加工費或獲利，也不提供未來加權股數。",
+          "evidence_ref": "history/maintenance/2026-12-22-close-research.json"
         }
       ]
     },
@@ -79048,9 +79072,15 @@
           "as_of": "2026-11-04",
           "checked_at": "2026-12-08T12:10:30+08:00",
           "scope": "原季度選定欄位，未滿足全部驗收"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-12-17",
+          "checked_at": "2026-12-22T07:07:02.157Z",
+          "summary": "證交所 12/17 出表確認禾伸堂 11 月合併營收 14.33963 億元，較 10 月僅增 0.15%、年增 29.40%；前 11 月年增 23.04%。高年增與月增近持平並存，不能推為 AI 用 MLCC 收入、利用率或估值已驗證。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-22T07:07:02.157Z",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度EPS、股本、AI-MLCC收入歸因、合理倍數及保守／基準／樂觀情境均有可追溯來源；單純產品展望或合併營收不構成完成。",
@@ -79134,6 +79164,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-22T07:07:02.157Z",
+          "event": "incremental_source_verified_open",
+          "note": "證交所 12/17 出表確認禾伸堂 11 月合併營收 14.33963 億元，較 10 月僅增 0.15%、年增 29.40%；前 11 月年增 23.04%。高年增與月增近持平並存，不能推為 AI 用 MLCC 收入、利用率或估值已驗證。",
+          "evidence_ref": "history/maintenance/2026-12-22-close-research.json"
         }
       ]
     },
@@ -99646,7 +99682,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21T15:03:42+08:00",
+  "updated_at": "2026-12-22T07:07:02.157Z",
   "backfill_review": {
     "run_id": "2026-12-08-asof-20261207-research-backfill",
     "researched_at": "2026-12-08T11:04:34+08:00",
@@ -101002,27 +101038,25 @@
     "additional_active_tasks_checked": 5
   },
   "daily_review": {
-    "as_of": "2026-12-21",
-    "source_commit": "a2922624a442c84457f4d7686c20a3ef98da5336",
+    "as_of": "2026-12-22",
+    "source_commit": "4041c540e125fbd9e0e33b6e15c6d639a192ae63",
     "incremental_theme_ids": [
-      "AI_NETWORKING",
-      "AI_ODM",
-      "HEAT_SPREADER"
+      "HVLP",
+      "LIQUID_COOLING",
+      "MLCC",
+      "AI_ASIC"
     ],
     "selected_task_ids": [
-      "HEAT_SPREADER-3653-valuation-evidence",
       "HVLP-8358-valuation-evidence",
       "LIQUID_COOLING-3017-valuation-evidence",
       "MLCC-3026-valuation-evidence"
     ],
     "attempted_task_ids": [
-      "HEAT_SPREADER-3653-valuation-evidence"
+      "HVLP-8358-valuation-evidence",
+      "LIQUID_COOLING-3017-valuation-evidence",
+      "MLCC-3026-valuation-evidence"
     ],
-    "deferred_task_reasons": {
-      "HVLP-8358-valuation-evidence": "本批先處理已查核原件及同日行情；原任務優先順序與證據門檻未改。",
-      "LIQUID_COOLING-3017-valuation-evidence": "本批先處理已查核原件及同日行情；原任務優先順序與證據門檻未改。",
-      "MLCC-3026-valuation-evidence": "本批先處理已查核原件及同日行情；原任務優先順序與證據門檻未改。"
-    },
+    "deferred_task_reasons": {},
     "new_task_closures": 0
   }
 }
