@@ -197,7 +197,7 @@ function sSeriesState(series, marketDates = []) {
         series.mode === 'normal' || (series.active_stage === 'S3' && series.mode === 'crash'));
   if (!valid) return { status: 'unverified' };
   const { active_stage: active, mode, as_of: asOf } = series;
-  return { status: newest && asOf < newest ? 'stale' : active ? 'bear' : 'non_bear', active, mode, asOf };
+  return { status: newest && asOf < newest ? 'stale' : active ? 'bear' : 'non_bear', active, mode, asOf, newest };
 }
 
 function sSeriesHtml(series, marketDates = []) {
@@ -226,11 +226,18 @@ function sScenarioHtml(data, state, today, closed = false) {
     && (d.high === undefined || ranges(d.high)) && (d.low === undefined || ranges(d.low))
     && (d.open_gate === undefined || (price(d.open_gate) && S_STAGES.includes(d.pending)))
     && (d.volume === undefined || (price(d.volume) && label(d.volume_result)));
+  const preview = data?.preview;
+  const previewValid = preview && date(preview.date) && preview.date > data.as_of
+    && preview.date <= today && (!state.newest || state.newest <= preview.date)
+    && preview.source === 'twse-official-ohlc' && price(preview.reference)
+    && preview.reference === data.d1?.reference && price(preview.value_twd) && label(preview.result)
+    && ['bear','non_bear','stale'].includes(state.status);
+  const baseDate = preview ? preview.date : data?.as_of;
   const valid = data?.schema_version === 1 && data.benchmark === 'TWII'
     && data.strategy_version === 's-lock-v2' && data.scenario_only === true
     && data.as_of === state.asOf && data.active_stage === state.active && data.mode === state.mode
-    && ['bear','non_bear'].includes(state.status) && day(data.d1)
-    && data.d1.date > data.as_of && (data.d1.date > today || (data.d1.date === today && !closed))
+    && (preview ? previewValid : ['bear','non_bear'].includes(state.status)) && day(data.d1)
+    && data.d1.date > baseDate && (data.d1.date > today || (data.d1.date === today && !closed))
     && Array.isArray(data.paths) && data.paths.length >= 3 && data.paths.length <= 12
     && data.paths.every(p => p && price(p.d1_close) && label(p.d1_result) && day(p.d2)
       && p.d2.date > data.d1.date && p.d2.date === data.paths[0].d2.date && p.d2.reference === p.d1_close)
@@ -263,7 +270,10 @@ function sScenarioHtml(data, state, today, closed = false) {
       ${singleNone ? '<p>此路徑在試算範圍內無有效觸發；跌幅本身不是訊號。</p>' : ''}${open}${high}${low}${vol}`;
   }
   const d2Date = data.paths[0].d2.date;
-  return frame(`<p>以 ${data.as_of} 加權正式收盤為基準。這是條件試算，不是實際訊號或價格預測。</p>
+  const basis = preview
+    ? `<p><b class="s-scenario-preview">暫估｜正式成交額待公布</b> ${preview.date} 以加權正式收盤 ${fmt(preview.reference)} 點、前 20 日平均成交額 ${cash(preview.value_twd)} 試算。正式 S 狀態仍以 ${data.as_of} 為準。</p>`
+    : `<p>以 ${data.as_of} 加權正式收盤為基準。</p>`;
+  return frame(`${basis}<p>這是條件試算，不是實際訊號或價格預測。</p>
     <div class="s-scenario-grid">
       <section><h3>D1｜${data.d1.date}</h3>${body(data.d1)}</section>
       <section><h3>D2｜${d2Date}</h3><p>按 D1 假設收盤重新計算；點開各路徑。</p>

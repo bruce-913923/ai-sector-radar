@@ -76,3 +76,15 @@ assert.match(ctx.sScenarioHtml({...scenario,as_of:'2026-12-22'},scenarioState,'2
 assert.match(ctx.sScenarioHtml({...scenario,d1:{...scenario.d1,close:[[0,1,'假資料']]}},scenarioState,'2026-12-24'),/情境待更新/);
 assert.doesNotMatch(scenarioHtml,/策略空頭/);
 console.log('Two-session scenario UI: conditional ranges, D2 paths, date, consistency and stale guards verified.');
+
+const provisional = {...scenario,as_of:'2026-12-22',preview:{date:'2026-12-23',reference:37500,
+  value_twd:800000000000,source:'twse-official-ohlc',result:'無作用'}};
+const priorState = {...scenarioState,asOf:'2026-12-22',status:'stale',newest:'2026-12-23'};
+const provisionalHtml = ctx.sScenarioHtml(provisional,priorState,'2026-12-23',true);
+assert.match(provisionalHtml,/暫估｜正式成交額待公布/);
+assert.match(provisionalHtml,/正式 S 狀態仍以 2026-12-22 為準/);
+assert.match(provisionalHtml,/D1｜2026-12-24/);
+assert.match(ctx.sScenarioHtml(provisional,scenarioState,'2026-12-23'),/情境待更新/);
+assert.match(ctx.sScenarioHtml(provisional,{...priorState,newest:'2026-12-24'},'2026-12-24'),/情境待更新/);
+assert.match(ctx.sScenarioHtml(provisional,priorState,'2026-12-24',true),/情境待更新/);
+console.log('Preliminary scenario UI: visible while verified basis is older, never overwrites formal state.');
