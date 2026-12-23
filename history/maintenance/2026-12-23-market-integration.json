@@ -5,24 +5,10 @@
   "market": {
     "benchmark_close": 37271.13,
     "listed_validated_count": 79,
-    "otc_validated_count": 22,
-    "otc_source_note": "115/12/23 HTML response cut off after 4,793 closed rows; only complete individually matched rows accepted; no claim of full report.",
-    "priced_theme_count": 33,
+    "otc_validated_count": 24,
+    "otc_source_note": "115/12/23 HTML response cut off after 4,793 closed rows; only complete individually matched rows accepted; no claim of full report. 16:12 TPEx OpenAPI 全表 13,818 筆（日期 1151223）；24 檔上櫃四價與 machine 相符。",
+    "priced_theme_count": 35,
     "retained_themes": [
-      {
-        "theme_id": "AI_STORAGE",
-        "missing_or_discrepant": [
-          "8299"
-        ],
-        "retained_metrics_as_of": "2026-12-22"
-      },
-      {
-        "theme_id": "HVLP",
-        "missing_or_discrepant": [
-          "8358"
-        ],
-        "retained_metrics_as_of": "2026-12-22"
-      },
       {
         "theme_id": "PACKAGING_EQUIP",
         "missing_or_discrepant": [
@@ -64,5 +50,421 @@
   },
   "coverage_scan": "優先五項資料缺口皆嘗試；未新增登錄或變更產業判斷。",
   "diffusion_and_expectation": "沒有足夠公司專屬新證據，不重評。",
-  "research_ref": "history/maintenance/2026-12-23-close-research.json"
+  "research_ref": "history/maintenance/2026-12-23-close-research.json",
+  "recheck": {
+    "checked_at": "2026-12-23T16:13:34+08:00",
+    "base_commit": "fade8dc76e6f42c2a8e09820947a7aa73d2fcff4",
+    "prior_retained_themes": [
+      {
+        "theme_id": "AI_STORAGE",
+        "missing_or_discrepant": [
+          "8299"
+        ],
+        "retained_metrics_as_of": "2026-12-22"
+      },
+      {
+        "theme_id": "HVLP",
+        "missing_or_discrepant": [
+          "8358"
+        ],
+        "retained_metrics_as_of": "2026-12-22"
+      },
+      {
+        "theme_id": "PACKAGING_EQUIP",
+        "missing_or_discrepant": [
+          "3583"
+        ],
+        "retained_metrics_as_of": "2026-12-22"
+      }
+    ],
+    "added_theme_metrics": [
+      "AI_STORAGE",
+      "HVLP"
+    ],
+    "otc_complete_report_rows": 13818,
+    "otc_quote_source": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
+    "otc_rows": {
+      "1815": {
+        "official": [
+          96.6,
+          97.9,
+          88.1,
+          88.6
+        ],
+        "machine": [
+          96.5999984741211,
+          97.9000015258789,
+          88.0999984741211,
+          88.5999984741211
+        ],
+        "source_date": "1151223"
+      },
+      "3081": {
+        "official": [
+          1460.0,
+          1505.0,
+          1345.0,
+          1345.0
+        ],
+        "machine": [
+          1460.0,
+          1505.0,
+          1345.0,
+          1345.0
+        ],
+        "source_date": "1151223"
+      },
+      "3131": {
+        "official": [
+          1175.0,
+          1190.0,
+          1070.0,
+          1085.0
+        ],
+        "machine": [
+          1175.0,
+          1190.0,
+          1070.0,
+          1085.0
+        ],
+        "source_date": "1151223"
+      },
+      "3163": {
+        "official": [
+          373.0,
+          381.5,
+          337.5,
+          337.5
+        ],
+        "machine": [
+          373.0,
+          381.5,
+          337.5,
+          337.5
+        ],
+        "source_date": "1151223"
+      },
+      "3211": {
+        "official": [
+          159.0,
+          159.0,
+          145.5,
+          146.5
+        ],
+        "machine": [
+          159.0,
+          159.0,
+          145.5,
+          146.5
+        ],
+        "source_date": "1151223"
+      },
+      "3260": {
+        "official": [
+          337.5,
+          345.0,
+          335.0,
+          338.0
+        ],
+        "machine": [
+          337.5,
+          345.0,
+          335.0,
+          338.0
+        ],
+        "source_date": "1151223"
+      },
+      "3324": {
+        "official": [
+          832.0,
+          848.0,
+          758.0,
+          759.0
+        ],
+        "machine": [
+          832.0,
+          848.0,
+          758.0,
+          759.0
+        ],
+        "source_date": "1151223"
+      },
+      "3363": {
+        "official": [
+          230.5,
+          238.5,
+          215.5,
+          215.5
+        ],
+        "machine": [
+          230.5,
+          238.5,
+          215.5,
+          215.5
+        ],
+        "source_date": "1151223"
+      },
+      "3491": {
+        "official": [
+          1625.0,
+          1680.0,
+          1525.0,
+          1525.0
+        ],
+        "machine": [
+          1625.0,
+          1680.0,
+          1525.0,
+          1525.0
+        ],
+        "source_date": "1151223"
+      },
+      "3718": {
+        "official": [
+          46.0,
+          47.1,
+          44.45,
+          44.65
+        ],
+        "machine": [
+          46.0,
+          47.099998474121094,
+          44.45000076293945,
+          44.650001525878906
+        ],
+        "source_date": "1151223"
+      },
+      "4760": {
+        "official": [
+          200.5,
+          201.0,
+          187.5,
+          187.5
+        ],
+        "machine": [
+          200.5,
+          201.0,
+          187.5,
+          187.5
+        ],
+        "source_date": "1151223"
+      },
+      "4931": {
+        "official": [
+          139.0,
+          139.0,
+          126.0,
+          127.0
+        ],
+        "machine": [
+          139.0,
+          139.0,
+          126.0,
+          127.0
+        ],
+        "source_date": "1151223"
+      },
+      "4979": {
+        "official": [
+          303.5,
+          312.0,
+          278.5,
+          278.5
+        ],
+        "machine": [
+          303.5,
+          312.0,
+          278.5,
+          278.5
+        ],
+        "source_date": "1151223"
+      },
+      "5340": {
+        "official": [
+          66.7,
+          67.0,
+          60.1,
+          60.1
+        ],
+        "machine": [
+          66.69999694824219,
+          67.0,
+          60.099998474121094,
+          60.099998474121094
+        ],
+        "source_date": "1151223"
+      },
+      "5475": {
+        "official": [
+          144.0,
+          145.5,
+          131.0,
+          131.5
+        ],
+        "machine": [
+          144.0,
+          145.5,
+          131.0,
+          131.5
+        ],
+        "source_date": "1151223"
+      },
+      "5536": {
+        "official": [
+          706.0,
+          714.0,
+          679.0,
+          690.0
+        ],
+        "machine": [
+          706.0,
+          714.0,
+          679.0,
+          690.0
+        ],
+        "source_date": "1151223"
+      },
+      "6187": {
+        "official": [
+          679.0,
+          681.0,
+          613.0,
+          613.0
+        ],
+        "machine": [
+          679.0,
+          681.0,
+          613.0,
+          613.0
+        ],
+        "source_date": "1151223"
+      },
+      "6223": {
+        "official": [
+          3250.0,
+          3295.0,
+          2970.0,
+          2970.0
+        ],
+        "machine": [
+          3250.0,
+          3295.0,
+          2970.0,
+          2970.0
+        ],
+        "source_date": "1151223"
+      },
+      "6274": {
+        "official": [
+          562.0,
+          564.0,
+          509.0,
+          509.0
+        ],
+        "machine": [
+          562.0,
+          564.0,
+          509.0,
+          509.0
+        ],
+        "source_date": "1151223"
+      },
+      "6510": {
+        "official": [
+          1875.0,
+          1890.0,
+          1715.0,
+          1715.0
+        ],
+        "machine": [
+          1875.0,
+          1890.0,
+          1715.0,
+          1715.0
+        ],
+        "source_date": "1151223"
+      },
+      "6640": {
+        "official": [
+          622.0,
+          643.0,
+          592.0,
+          592.0
+        ],
+        "machine": [
+          622.0,
+          643.0,
+          592.0,
+          592.0
+        ],
+        "source_date": "1151223"
+      },
+      "6683": {
+        "official": [
+          711.0,
+          722.0,
+          652.0,
+          652.0
+        ],
+        "machine": [
+          711.0,
+          722.0,
+          652.0,
+          652.0
+        ],
+        "source_date": "1151223"
+      },
+      "8299": {
+        "official": [
+          1615.0,
+          1625.0,
+          1560.0,
+          1560.0
+        ],
+        "machine": [
+          1615.0,
+          1625.0,
+          1560.0,
+          1560.0
+        ],
+        "source_date": "1151223"
+      },
+      "8358": {
+        "official": [
+          238.0,
+          242.5,
+          218.5,
+          218.5
+        ],
+        "machine": [
+          238.0,
+          242.5,
+          218.5,
+          218.5
+        ],
+        "source_date": "1151223"
+      }
+    },
+    "listed_3583": {
+      "official": [
+        373,
+        373,
+        336,
+        338
+      ],
+      "machine": [
+        373,
+        373,
+        336.5,
+        338
+      ],
+      "official_dated_sources": [
+        "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261223&stockNo=3583&response=json",
+        "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json"
+      ],
+      "updater_snapshot_date": "1151222",
+      "decision": "正式原表差異仍在，更新器採用 OpenAPI 的日快照仍為前一交易日，未重跑、不手改 machine。"
+    },
+    "otc_capital": "12/23 TPEx 三大法人表 JSON 與 CSV 已出資料但傳輸截斷，無完整資料；保留 12/22，未改上市或上櫃資金。"
+  }
 }
