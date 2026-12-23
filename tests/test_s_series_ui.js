@@ -66,7 +66,7 @@ assert.match(scenarioHtml,/D1｜2026-12-24/);
 assert.match(scenarioHtml,/D2｜2026-12-28/);
 assert.match(scenarioHtml,/S3 待確認/);
 assert.match(scenarioHtml,/≥ 38,000.01/);
-assert.match(scenarioHtml,/\+500.01 點/);
+assert.doesNotMatch(scenarioHtml,/距參考/);
 assert.match(scenarioHtml,/2026-12-29/);
 assert.match(scenarioHtml,/條件試算，不是實際訊號/);
 assert.match(ctx.sScenarioHtml(scenario,{...scenarioState,status:'stale'},'2026-12-24'),/情境待更新/);
@@ -105,5 +105,5 @@ assert.match(ctx.sScenarioHtml(activeScenario,{...scenarioState,status:'bear',ac
 console.log('D2 focus: non-trigger paths and ranges hidden, next-open gate preserved, active view unchanged.');
 
 assert.doesNotMatch(focused,/距參考|37,850.00（/);
-assert.match(ctx.sScenarioHtml(filteredCases,scenarioState,'2026-12-24').split('D2｜')[0],/距參考/);
-console.log('D2 threshold suffix is hidden while D1 distance and D2 opening gates remain.');
+assert.doesNotMatch(ctx.sScenarioHtml(filteredCases,scenarioState,'2026-12-24').split('D2｜')[0],/距參考/);
+console.log('D1 and D2 threshold suffixes are hidden while opening gates remain.');
