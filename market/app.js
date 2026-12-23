@@ -247,45 +247,45 @@ function sScenarioHtml(data, state, today, closed = false) {
   const cash = n => (n/1e8).toLocaleString('zh-TW',{minimumFractionDigits:2,maximumFractionDigits:2})+' 億元';
   const offset = (n,ref) => `${n >= ref ? '+' : '−'}${fmt(Math.abs(n-ref))} 點（${n >= ref ? '+' : '−'}${fmt(Math.abs(n/ref-1)*100)}%）`;
   const canTrigger = r => /^S[123] (待確認|確認作用)$/.test(r[2]);
-  function showRanges(rs,ref,kind,select = () => true) {
-    const important = x => /待確認|確認作用|解除/.test(x[2]);
+  const canRelease = r => /^S[123] 解除/.test(r[2]);
+  function showRanges(rs,ref,kind,select) {
     const distance = x => Math.abs(Math.max(x[0],Math.min(ref,x[1]))-ref);
-    const sorted = rs.filter(select).sort((a,b) => Number(important(b))-Number(important(a)) || distance(a)-distance(b));
+    const sorted = rs.filter(select).sort((a,b) => distance(a)-distance(b));
     return sorted.map(([lo,hi,result]) => {
-      const edge = lo === hi ? fmt(lo) : lo === rs[0][0] && hi !== rs.at(-1)[1] ? `≤ ${fmt(hi)}（試算至 ${fmt(lo)}）`
-        : hi === rs.at(-1)[1] && lo !== rs[0][0] ? `≥ ${fmt(lo)}（試算至 ${fmt(hi)}）` : `${fmt(lo)}～${fmt(hi)}`;
+      if (rs.length === 1 && lo !== hi) return `<li>${kind}：${esc(result)}（在試算範圍內皆成立）</li>`;
+      const edge = lo === hi ? fmt(lo) : lo === rs[0][0] ? `≤ ${fmt(hi)}`
+        : hi === rs.at(-1)[1] ? `≥ ${fmt(lo)}` : `${fmt(lo)}～${fmt(hi)}`;
       return `<li>${kind} <b>${edge}</b>：${esc(result)}</li>`;
     }).join('');
   }
-  function body(d, triggerOnly = false) {
-    const selected = triggerOnly ? r => canTrigger(r) && !(d.open_gate && d.close.length === 1 && r[2].endsWith('確認作用')) : () => true;
+  function body(d, triggerOnly, isD1 = false) {
+    const selected = triggerOnly ? r => canTrigger(r) && !(d.open_gate && d.close.length === 1 && r[2].endsWith('確認作用')) : canRelease;
     const displayClose = showRanges(d.close,d.reference,d.open_gate ? '平開時收盤' : '收盤',selected);
-    const singleNone = d.close.length === 1 && d.close[0][2] === '無作用';
-    const high = !triggerOnly && d.high?.some(r => /解除/.test(r[2]))
-      ? `<p class="s-scenario-sub">盤中高點路徑（假設收盤不變）</p><ul>${showRanges(d.high,d.reference,'高點')}</ul>` : '';
-    const low = !triggerOnly && d.low?.some(r => /解除/.test(r[2]))
-      ? `<p class="s-scenario-sub">盤中低點路徑（假設收盤不變）</p><ul>${showRanges(d.low,d.reference,'低點')}</ul>` : '';
+    const high = !triggerOnly && d.high?.some(canRelease)
+      ? `<p class="s-scenario-sub">盤中高點路徑（假設收盤不變）</p><ul>${showRanges(d.high,d.reference,'高點',canRelease)}</ul>` : '';
+    const low = !triggerOnly && d.low?.some(canRelease)
+      ? `<p class="s-scenario-sub">盤中低點路徑（假設收盤不變）</p><ul>${showRanges(d.low,d.reference,'低點',canRelease)}</ul>` : '';
     const open = d.open_gate === undefined ? '' : `<p>${d.pending} 開盤確認：若收盤等於參考價，開盤須 ≤ ${fmt(d.open_gate)}；若收盤改變，門檻隨當日 MA10 重算。</p>`;
     const vol = triggerOnly || d.volume === undefined ? '' : `<p>假設收盤等於參考價，成交額 ≥ ${cash(d.volume)} 可${esc(d.volume_result)}；若模式先轉換，此條件不一定適用。</p>`;
     return `<p>參考 ${fmt(d.reference)} 點｜假設成交額 ${cash(d.value_twd)}</p>
       ${displayClose ? `<ul>${displayClose}</ul>` : ''}
-      ${!triggerOnly && singleNone ? '<p>此路徑在試算範圍內無有效觸發；跌幅本身不是訊號。</p>' : ''}${open}${high}${low}${vol}`;
+      ${isD1 && !displayClose && !open && !high && !low && !vol ? `<p>在本次假設下未找到${triggerOnly ? '觸發' : '解除'}門檻。</p>` : ''}${open}${high}${low}${vol}`;
   }
   const d2Date = data.paths[0].d2.date;
   const triggerOnly = state.active === null;
-  const paths = triggerOnly ? data.paths.filter(p => p.d2.open_gate !== undefined || p.d2.close.some(canTrigger)) : data.paths;
+  const paths = triggerOnly ? data.paths.filter(p => p.d2.open_gate !== undefined || p.d2.close.some(canTrigger)) : data.paths.filter(({d2}) => d2.close.some(canRelease) || d2.high?.some(canRelease) || d2.low?.some(canRelease) || d2.volume !== undefined);
   const basis = preview
     ? `<p><b class="s-scenario-preview">暫估｜正式成交額待公布</b> ${preview.date} 以加權正式收盤 ${fmt(preview.reference)} 點、前 20 日平均成交額 ${cash(preview.value_twd)} 試算。正式 S 狀態仍以 ${data.as_of} 為準。</p>`
     : `<p>以 ${data.as_of} 加權正式收盤為基準。</p>`;
   return frame(`${basis}<p>這是條件試算，不是實際訊號或價格預測。</p>
     <div class="s-scenario-grid">
-      <section${paths.length ? '' : ' style="grid-column:1 / -1"'}><h3>D1｜${data.d1.date}</h3>${body(data.d1)}</section>
-      ${paths.length ? `<section><h3>D2｜${d2Date}</h3><p>${triggerOnly ? '只列可能觸發或需開盤確認的路徑。' : '按 D1 假設收盤重新計算；點開各路徑。'}</p>
-        ${paths.map(p => `<details${p.d2.close.some(r => /待確認|確認作用|解除/.test(r[2])) || p.d2.high?.some(r => /解除/.test(r[2])) || p.d2.low?.some(r => /解除/.test(r[2])) || p.d2.volume ? ' open' : ''}>
-          <summary>D1 假設收 ${fmt(p.d1_close)}（${offset(p.d1_close,data.d1.reference)}）${triggerOnly && p.d1_result === '無作用' ? '' : `｜${esc(p.d1_result)}`}</summary>${body(p.d2,triggerOnly)}</details>`).join('')}
+      <section${paths.length ? '' : ' style="grid-column:1 / -1"'}><h3>D1｜${data.d1.date}</h3>${body(data.d1,triggerOnly,true)}</section>
+      ${paths.length ? `<section><h3>D2｜${d2Date}</h3><p>${triggerOnly ? '只列可能觸發或需開盤確認的路徑。' : '只列各 D1 情境下可能解除的門檻。'}</p>
+        ${paths.map(p => `<details${p.d2.open_gate !== undefined || p.d2.close.some(r => canTrigger(r) || canRelease(r)) || p.d2.high?.some(canRelease) || p.d2.low?.some(canRelease) || p.d2.volume ? ' open' : ''}>
+          <summary>D1 假設收 ${fmt(p.d1_close)}（${offset(p.d1_close,data.d1.reference)}）${p.d1_result === '無作用' || p.d1_result.includes('持續') ? '' : `｜${esc(p.d1_result)}`}</summary>${body(p.d2,triggerOnly)}</details>`).join('')}
       </section>` : ''}
     </div>
-    <p class="s-scenario-sub">各路徑假設平開、沒有額外上下影線、成交額採前 20 日均額；一般收盤掃描為各該前收 ±10%，區間端點均含。實際開高低或成交額不同，結果可變。待確認不算作用，須經次一交易日開盤條件確認（D2 的次一交易日：${data.confirm_after_d2}）。</p>`);
+    <p class="s-scenario-sub">各路徑假設平開、沒有額外上下影線、成交額採前 20 日均額；條件僅在本次試算範圍內驗證。實際開高低或成交額不同，結果可變。待確認不算作用，須經次一交易日開盤條件確認（D2 的次一交易日：${data.confirm_after_d2}）。</p>`);
 }
 
 function renderRegime() {

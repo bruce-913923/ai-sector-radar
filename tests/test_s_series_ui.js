@@ -98,12 +98,28 @@ const filteredCases = {...scenario,paths:[
 const focused = ctx.sScenarioHtml(filteredCases,scenarioState,'2026-12-24').split('D2｜')[1];
 assert.doesNotMatch(focused,/36,000.00|:無作用|：無作用|41,250.00/);
 assert.match(focused,/開盤須 ≤ 37,850.00/);
-assert.match(focused,/≤ 37,795.62（試算至 35,100.00）/);
+assert.match(focused,/≤ 37,795.62</);
 assert.doesNotMatch(ctx.sScenarioHtml({...scenario,paths:[36000,37500,39000].map(d1_close=>({d1_close,d1_result:'無作用',d2:allNo(d1_close)}))},scenarioState,'2026-12-24'),/D2｜/);
-const activeScenario = {...filteredCases,active_stage:'S3',mode:'crash'};
-assert.match(ctx.sScenarioHtml(activeScenario,{...scenarioState,status:'bear',active:'S3',mode:'crash'},'2026-12-24').split('D2｜')[1],/36,000.00/);
+const activeScenario = {...filteredCases,active_stage:'S3',mode:'crash',d1:{...scenario.d1,
+  close:[[33000,38999.99,'S3 持續 崩跌模式'],[39000,41250,'S3 解除（收盤站上月線）']],
+  high:[[37500,39999.99,'S3 持續 崩跌模式'],[40000,41250,'S3 解除（固定停損）']]},
+  paths:filteredCases.paths.map((p,i) => i!==2?p:{...p,d2:{...p.d2,close:[[35100,40000,'S3 持續 崩跌模式'],[40000.01,42900,'S3 解除（收盤站上月線）']]}})};
+const activeText = ctx.sScenarioHtml(activeScenario,{...scenarioState,status:'bear',active:'S3',mode:'crash'},'2026-12-24');
+assert.match(activeText,/收盤 <b>≥ 39,000.00<\/b>：S3 解除/);
+assert.match(activeText,/高點 <b>≥ 40,000.00<\/b>：S3 解除/);
+assert.match(activeText,/≥ 40,000.01/);
+assert.doesNotMatch(activeText,/無作用|持續 崩跌|試算至/);
 console.log('D2 focus: non-trigger paths and ranges hidden, next-open gate preserved, active view unchanged.');
 
 assert.doesNotMatch(focused,/距參考|37,850.00（/);
 assert.doesNotMatch(ctx.sScenarioHtml(filteredCases,scenarioState,'2026-12-24').split('D2｜')[0],/距參考/);
 console.log('D1 and D2 threshold suffixes are hidden while opening gates remain.');
+
+const actionable = ctx.sScenarioHtml({...scenario,d1:{...scenario.d1,
+  close:[[33000,36418.07,'S3 待確認'],[36418.08,40998.24,'無作用']]}},scenarioState,'2026-12-24');
+assert.match(actionable,/收盤 <b>≤ 36,418.07<\/b>：S3 待確認/);
+assert.doesNotMatch(actionable,/36,418.08|40,998.24|試算至|：無作用/);
+const bounded = ctx.sScenarioHtml({...scenario,d1:{...scenario.d1,
+  close:[[33000,34999.99,'無作用'],[35000,36418.07,'S3 待確認'],[36418.08,40998.24,'無作用']]}},scenarioState,'2026-12-24');
+assert.match(bounded,/35,000.00～36,418.07/);
+console.log('Only state changes are rendered; artificial bounds are hidden, true bounded triggers are retained.');
