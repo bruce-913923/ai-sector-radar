@@ -247,7 +247,7 @@ function sScenarioHtml(data, state, today, closed = false) {
   const cash = n => (n/1e8).toLocaleString('zh-TW',{minimumFractionDigits:2,maximumFractionDigits:2})+' 億元';
   const offset = (n,ref) => `${n >= ref ? '+' : '−'}${fmt(Math.abs(n-ref))} 點（${n >= ref ? '+' : '−'}${fmt(Math.abs(n/ref-1)*100)}%）`;
   const canTrigger = r => /^S[123] (待確認|確認作用)$/.test(r[2]);
-  function showRanges(rs,ref,kind,select = () => true) {
+  function showRanges(rs,ref,kind,select = () => true, showOffset = true) {
     const important = x => /待確認|確認作用|解除/.test(x[2]);
     const distance = x => Math.abs(Math.max(x[0],Math.min(ref,x[1]))-ref);
     const sorted = rs.filter(select).sort((a,b) => Number(important(b))-Number(important(a)) || distance(a)-distance(b));
@@ -255,18 +255,18 @@ function sScenarioHtml(data, state, today, closed = false) {
       const closest = Math.max(lo,Math.min(ref,hi));
       const edge = lo === hi ? fmt(lo) : lo === rs[0][0] && hi !== rs.at(-1)[1] ? `≤ ${fmt(hi)}（試算至 ${fmt(lo)}）`
         : hi === rs.at(-1)[1] && lo !== rs[0][0] ? `≥ ${fmt(lo)}（試算至 ${fmt(hi)}）` : `${fmt(lo)}～${fmt(hi)}`;
-      return `<li>${kind} <b>${edge}</b>：${esc(result)}<small> 距參考 ${offset(closest,ref)}</small></li>`;
+      return `<li>${kind} <b>${edge}</b>：${esc(result)}${showOffset ? `<small> 距參考 ${offset(closest,ref)}</small>` : ''}</li>`;
     }).join('');
   }
-  function body(d, triggerOnly = false) {
+  function body(d, triggerOnly = false, showOffset = true) {
     const selected = triggerOnly ? r => canTrigger(r) && !(d.open_gate && d.close.length === 1 && r[2].endsWith('確認作用')) : () => true;
-    const displayClose = showRanges(d.close,d.reference,d.open_gate ? '平開時收盤' : '收盤',selected);
+    const displayClose = showRanges(d.close,d.reference,d.open_gate ? '平開時收盤' : '收盤',selected,showOffset);
     const singleNone = d.close.length === 1 && d.close[0][2] === '無作用';
     const high = !triggerOnly && d.high?.some(r => /解除/.test(r[2]))
-      ? `<p class="s-scenario-sub">盤中高點路徑（假設收盤不變）</p><ul>${showRanges(d.high,d.reference,'高點')}</ul>` : '';
+      ? `<p class="s-scenario-sub">盤中高點路徑（假設收盤不變）</p><ul>${showRanges(d.high,d.reference,'高點',undefined,showOffset)}</ul>` : '';
     const low = !triggerOnly && d.low?.some(r => /解除/.test(r[2]))
-      ? `<p class="s-scenario-sub">盤中低點路徑（假設收盤不變）</p><ul>${showRanges(d.low,d.reference,'低點')}</ul>` : '';
-    const open = d.open_gate === undefined ? '' : `<p>${d.pending} 開盤確認：若收盤等於參考價，開盤須 ≤ ${fmt(d.open_gate)}（${offset(d.open_gate,d.reference)}）；若收盤改變，門檻隨當日 MA10 重算。</p>`;
+      ? `<p class="s-scenario-sub">盤中低點路徑（假設收盤不變）</p><ul>${showRanges(d.low,d.reference,'低點',undefined,showOffset)}</ul>` : '';
+    const open = d.open_gate === undefined ? '' : `<p>${d.pending} 開盤確認：若收盤等於參考價，開盤須 ≤ ${fmt(d.open_gate)}${showOffset ? `（${offset(d.open_gate,d.reference)}）` : ''}；若收盤改變，門檻隨當日 MA10 重算。</p>`;
     const vol = triggerOnly || d.volume === undefined ? '' : `<p>假設收盤等於參考價，成交額 ≥ ${cash(d.volume)} 可${esc(d.volume_result)}；若模式先轉換，此條件不一定適用。</p>`;
     return `<p>參考 ${fmt(d.reference)} 點｜假設成交額 ${cash(d.value_twd)}</p>
       ${displayClose ? `<ul>${displayClose}</ul>` : ''}
@@ -283,7 +283,7 @@ function sScenarioHtml(data, state, today, closed = false) {
       <section${paths.length ? '' : ' style="grid-column:1 / -1"'}><h3>D1｜${data.d1.date}</h3>${body(data.d1)}</section>
       ${paths.length ? `<section><h3>D2｜${d2Date}</h3><p>${triggerOnly ? '只列可能觸發或需開盤確認的路徑。' : '按 D1 假設收盤重新計算；點開各路徑。'}</p>
         ${paths.map(p => `<details${p.d2.close.some(r => /待確認|確認作用|解除/.test(r[2])) || p.d2.high?.some(r => /解除/.test(r[2])) || p.d2.low?.some(r => /解除/.test(r[2])) || p.d2.volume ? ' open' : ''}>
-          <summary>D1 假設收 ${fmt(p.d1_close)}（${offset(p.d1_close,data.d1.reference)}）${triggerOnly && p.d1_result === '無作用' ? '' : `｜${esc(p.d1_result)}`}</summary>${body(p.d2,triggerOnly)}</details>`).join('')}
+          <summary>D1 假設收 ${fmt(p.d1_close)}（${offset(p.d1_close,data.d1.reference)}）${triggerOnly && p.d1_result === '無作用' ? '' : `｜${esc(p.d1_result)}`}</summary>${body(p.d2,triggerOnly,false)}</details>`).join('')}
       </section>` : ''}
     </div>
     <p class="s-scenario-sub">各路徑假設平開、沒有額外上下影線、成交額採前 20 日均額；一般收盤掃描為各該前收 ±10%，區間端點均含。實際開高低或成交額不同，結果可變。待確認不算作用，須經次一交易日開盤條件確認（D2 的次一交易日：${data.confirm_after_d2}）。</p>`);

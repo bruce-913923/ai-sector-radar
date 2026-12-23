@@ -103,3 +103,7 @@ assert.doesNotMatch(ctx.sScenarioHtml({...scenario,paths:[36000,37500,39000].map
 const activeScenario = {...filteredCases,active_stage:'S3',mode:'crash'};
 assert.match(ctx.sScenarioHtml(activeScenario,{...scenarioState,status:'bear',active:'S3',mode:'crash'},'2026-12-24').split('D2｜')[1],/36,000.00/);
 console.log('D2 focus: non-trigger paths and ranges hidden, next-open gate preserved, active view unchanged.');
+
+assert.doesNotMatch(focused,/距參考|37,850.00（/);
+assert.match(ctx.sScenarioHtml(filteredCases,scenarioState,'2026-12-24').split('D2｜')[0],/距參考/);
+console.log('D2 threshold suffix is hidden while D1 distance and D2 opening gates remain.');
