@@ -88,3 +88,18 @@ assert.match(ctx.sScenarioHtml(provisional,scenarioState,'2026-12-23'),/情境�
 assert.match(ctx.sScenarioHtml(provisional,{...priorState,newest:'2026-12-24'},'2026-12-24'),/情境待更新/);
 assert.match(ctx.sScenarioHtml(provisional,priorState,'2026-12-24',true),/情境待更新/);
 console.log('Preliminary scenario UI: visible while verified basis is older, never overwrites formal state.');
+
+const allNo = (reference) => ({date:'2026-12-28',reference,value_twd:800000000000,close:[[33000,42500,'無作用']]});
+const filteredCases = {...scenario,paths:[
+  {d1_close:36000,d1_result:'無作用',d2:allNo(36000)},
+  {d1_close:37500,d1_result:'S3 待確認',d2:{...allNo(37500),open_gate:37850,pending:'S3',close:[[33750,41250,'S3 確認作用']]}},
+  {d1_close:39000,d1_result:'無作用',d2:{...allNo(39000),close:[[35100,37795.62,'S3 待確認'],[37795.63,42900,'無作用']]}}
+]};
+const focused = ctx.sScenarioHtml(filteredCases,scenarioState,'2026-12-24').split('D2｜')[1];
+assert.doesNotMatch(focused,/36,000.00|:無作用|：無作用|41,250.00/);
+assert.match(focused,/開盤須 ≤ 37,850.00/);
+assert.match(focused,/≤ 37,795.62（試算至 35,100.00）/);
+assert.doesNotMatch(ctx.sScenarioHtml({...scenario,paths:[36000,37500,39000].map(d1_close=>({d1_close,d1_result:'無作用',d2:allNo(d1_close)}))},scenarioState,'2026-12-24'),/D2｜/);
+const activeScenario = {...filteredCases,active_stage:'S3',mode:'crash'};
+assert.match(ctx.sScenarioHtml(activeScenario,{...scenarioState,status:'bear',active:'S3',mode:'crash'},'2026-12-24').split('D2｜')[1],/36,000.00/);
+console.log('D2 focus: non-trigger paths and ranges hidden, next-open gate preserved, active view unchanged.');
