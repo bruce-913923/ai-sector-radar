@@ -304,3 +304,7 @@ GS p3–4單一12個月目標371元＝28×2027E EPS13.26（乘積371.28、整數
 
 - [2026-12-18 原始資料](https://public-inspection.federalregister.gov/2026-26009.pdf#page=23)：BIS 新增實體名單，華運國際物流單一條目列有 Accton Technology Corporation 別名，非另列智邦 2345 的獨立條目。最終規則載明 12/18 生效、12/22 預定刊登。
 - [2026-12-19 原始資料](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f63e801-d6e9-42c6-bb77-14b0d16f2df0)：智邦重訊稱與華運並無股權或控制關係，已暫停相關作業並切換物流商，公司稱營運未中斷，擬向 BIS 申請更正。此為公司陳述；尚未查得 BIS 更正，亦無獨立的出貨、訂單或速率產品影響證據。
+
+
+## 2026-12-23 限定範圍增量查核
+- 經濟部11月外銷訂單總額1,309.8億美元（+5.8%月增、+79.4%年增），資訊通信496.2億（+6.1%、+85.1%）。官方歸因資料中心與高速網通、消費性電子等需求；非個別網通速率、OCS或上市公司出貨。 [原件](https://www.moea.gov.tw/Mns/DOS/Publish/wHandPublish_File.ashx?pub_id=3407#page=2)。

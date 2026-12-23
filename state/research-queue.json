@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "market": "TW",
   "source_commit": "9a9c1034a949b735caca703266cb395267626b4e",
   "methodology": "docs/daily-maintenance.md",
@@ -36788,7 +36788,7 @@
           "batch_id": "CONTINUATION-20261012-probe-monitor-final"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-23T15:02:49+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "取得直接來源與日期，足以回答此問題並核對公司、產品、年度及單位；缺資料不得自行結案。\nRC=false：產品收入或整組收入單獨存在，不能在缺少同期間card／張數、平均針數與組件拆分時結案。\n本次只追加已核原件的年份與日期語義澄清，無同期間card分母或ASP新增證據；原RC=false與產品量價缺口保留。",
@@ -36902,6 +36902,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-23T15:02:49+08:00",
+          "event": "incremental_source_check",
+          "status": "in_progress",
+          "note": "公司11月23.13103億與12/17已核資料一致，仍無同期間卡數、針數或ASP拆分；本次不重複新增營收。"
         }
       ],
       "prior_results": [
@@ -40539,7 +40545,7 @@
           "checked_at": "2026-10-12T04:12:06+08:00"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-23T15:02:49+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "平台版本、導軌/CMA料號、套數計价单位、ASP幣別/期間、正式認證范围日期與出货收入均有直接可溯来源；通用产品頁或tray數不能代替。",
@@ -40621,6 +40627,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-23T15:02:49+08:00",
+          "event": "incremental_source_check",
+          "status": "in_progress",
+          "note": "川湖11月45.56273億與既有資料一致，原表未提供AI導軌套數、ASP與平台認證。"
         }
       ],
       "next_event_date": null
@@ -61455,9 +61467,15 @@
           "source_type": "official_financial_statement",
           "task_id": "PACKAGING_EQUIP-6196-valuation-evidence",
           "unit": "EPS TWD/share；annual NT$m；H1 shares thousand"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-12-17",
+          "checked_at": "2026-12-23T15:02:49+08:00",
+          "summary": "帆宣11月合併營收78.06574億元，月增6.44%、年增43.15%，前11月年增55.99%；公司歸因銷貨及工程收入增加。非CoWoS專屬驗收或估值，仍欠未來股本及倍數。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-23T15:02:49+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "年度／幣別／股本可比，合理倍數與保守／基準／樂觀情境各有來源和假設；單純除法不構成完成 本批公司子範圍補充：年度、幣別、精確預估基本/稀釋加權股數與經常性分子可核；合理倍數、期限及保守/基準/樂觀三情境各有來源假設。第三方目標、當期實際股數或dated除法不獨立構成結案。",
@@ -61735,6 +61753,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-23T15:02:49+08:00",
+          "event": "incremental_source_check",
+          "status": "in_progress",
+          "note": "帆宣11月合併營收78.06574億元，月增6.44%、年增43.15%，前11月年增55.99%；公司歸因銷貨及工程收入增加。非CoWoS專屬驗收或估值，仍欠未來股本及倍數。"
         }
       ]
     },
@@ -75685,9 +75709,15 @@
           "as_of": "2026-11-13",
           "checked_at": "2026-12-08T12:10:30+08:00",
           "scope": "原季度選定欄位，未滿足全部驗收"
+        },
+        {
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+          "as_of": "2026-12-17",
+          "checked_at": "2026-12-23T15:02:49+08:00",
+          "summary": "原表確認光聖11月合併營收16.26628億元，月減11.46%、年增100.88%，前11月年增58.08%。公司歸因市場需求；月減與高年增並存，未拆1.6T、產品獲利或年度模型股數。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-23T15:02:49+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "取得可比股數與較新具名模型、產品假設；第三方舊預覽僅為線索，不足以完成現行估值",
@@ -75785,6 +75815,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-23T15:02:49+08:00",
+          "event": "incremental_source_check",
+          "status": "in_progress",
+          "note": "原表確認光聖11月合併營收16.26628億元，月減11.46%、年增100.88%，前11月年增58.08%。公司歸因市場需求；月減與高年增並存，未拆1.6T、產品獲利或年度模型股數。"
         }
       ]
     },
@@ -76867,9 +76903,15 @@
           "source_type": "issuer_investor_relations",
           "period": "2026-09",
           "summary": "群光官方投資人專區月合併營收：9月6,214,354千元、年減24.99%；前9月65,052,042千元、年減10.38%。全公司合併數，未拆邊緣AI影像／機器人收入或毛利，不能完成機器人歸因或年度估值。"
+        },
+        {
+          "source": "https://esg.chicony.com/chicony/news-detail/2026Q3Results/",
+          "as_of": "2026-11-11",
+          "checked_at": "2026-12-23T15:02:49+08:00",
+          "summary": "群光公司Q3原公告：營收197.93億、毛利率13.4%、營益率6.4%、EPS2.02元，前三季7.07元；具身智能影像與資料蒐集方案預計2027起初期收入，為公司展望而非已實現量產，未提供具名券商年度模型、股數。11月公司合併營收年減21.64%，不能推論機器人專屬收入。"
         }
       ],
-      "last_checked_at": "2026-12-08T12:10:30+08:00",
+      "last_checked_at": "2026-12-23T15:02:49+08:00",
       "next_check_at": null,
       "next_event": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
       "resolution_criteria": "原件日期及預估股本可核對，正文／表格差異已釐清；年度預估和歷史實績不得混用",
@@ -76945,6 +76987,12 @@
             "trigger": "取得原問題指定的產品／客戶驗收、原券商年度股數與模型、有效產能分母或期後回款原件；無可核公司日期，不虛構下一公告日。",
             "disposition_ref": "research/backfills/2026-12-07-incremental/task-disposition.json"
           }
+        },
+        {
+          "at": "2026-12-23T15:02:49+08:00",
+          "event": "incremental_source_check",
+          "status": "in_progress",
+          "note": "群光公司Q3原公告：營收197.93億、毛利率13.4%、營益率6.4%、EPS2.02元，前三季7.07元；具身智能影像與資料蒐集方案預計2027起初期收入，為公司展望而非已實現量產，未提供具名券商年度模型、股數。11月公司合併營收年減21.64%，不能推論機器人專屬收入。"
         }
       ]
     },
@@ -99682,7 +99730,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22T07:07:02.157Z",
+  "updated_at": "2026-12-23T15:02:49+08:00",
   "backfill_review": {
     "run_id": "2026-12-08-asof-20261207-research-backfill",
     "researched_at": "2026-12-08T11:04:34+08:00",
@@ -101038,25 +101086,33 @@
     "additional_active_tasks_checked": 5
   },
   "daily_review": {
-    "as_of": "2026-12-22",
-    "source_commit": "4041c540e125fbd9e0e33b6e15c6d639a192ae63",
+    "as_of": "2026-12-23",
+    "selected_task_ids": [
+      "OPTICAL_1P6T-6442-current-broker-model",
+      "PACKAGING_EQUIP-6196-valuation-evidence",
+      "PHYSICAL_AI-2385-kgi-model-date-shares",
+      "PROBE-gap-01",
+      "RAIL-gap-01"
+    ],
+    "attempted_tasks": 5,
+    "closed_tasks": 0,
+    "note": "原驗收未滿足；營收及公司證據不當完整估值或ASP。",
     "incremental_theme_ids": [
-      "HVLP",
-      "LIQUID_COOLING",
-      "MLCC",
+      "OPTICAL_1P6T",
+      "PACKAGING_EQUIP",
+      "PHYSICAL_AI",
+      "AI_NETWORKING",
       "AI_ASIC"
     ],
-    "selected_task_ids": [
-      "HVLP-8358-valuation-evidence",
-      "LIQUID_COOLING-3017-valuation-evidence",
-      "MLCC-3026-valuation-evidence"
-    ],
     "attempted_task_ids": [
-      "HVLP-8358-valuation-evidence",
-      "LIQUID_COOLING-3017-valuation-evidence",
-      "MLCC-3026-valuation-evidence"
+      "OPTICAL_1P6T-6442-current-broker-model",
+      "PACKAGING_EQUIP-6196-valuation-evidence",
+      "PHYSICAL_AI-2385-kgi-model-date-shares",
+      "PROBE-gap-01",
+      "RAIL-gap-01"
     ],
     "deferred_task_reasons": {},
-    "new_task_closures": 0
+    "new_task_closures": 0,
+    "source_commit": "6036150013173ca62455e6cbadc703603f9c7ada"
   }
 }
