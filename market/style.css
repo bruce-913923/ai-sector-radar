@@ -288,3 +288,16 @@ footer{color:var(--muted);font-size:12px;padding:4px 2px}
 
 /* Structured research disclosure, using the existing layout and palette. */
 .company-research{margin-top:16px}.company-entry{margin:8px 0}.company-entry h6,.pk-research-detail h6{font-size:13px;margin:12px 0 5px}.company-entry p,.pk-research-detail p{margin:6px 0}.company-entry li,.pk-research-detail li{margin-bottom:8px}.research-table-wrap{overflow-x:auto;max-width:100%}.research-task-list{padding-left:20px}.research-task-list li{margin-bottom:12px}.pk-research-detail{margin:0;padding:10px 14px;border-top:1px solid var(--border)}.company-entry,.pk-research-detail{overflow-wrap:anywhere}
+
+/* S-series forward scenarios, separate from the confirmed regime badge. */
+.s-scenarios{flex:1 1 100%;min-width:0;margin-top:6px;padding-top:10px;border-top:1px solid var(--border)}
+.s-scenarios h2{margin:0 0 4px;font-size:15px;color:var(--text)}
+.s-scenarios h3{margin:0 0 4px;font-size:14px;color:var(--text)}
+.s-scenarios p,.s-scenarios ul{margin:4px 0 7px}
+.s-scenarios ul{padding-inline-start:18px}
+.s-scenarios small,.s-scenarios .s-scenario-sub{font-size:12px;color:var(--text-2)}
+.s-scenario-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+.s-scenario-grid section{min-width:0;padding:9px;background:var(--surface-2);border-radius:8px}
+.s-scenario-grid details{margin:6px 0 0;padding-top:5px;border-top:1px solid var(--border)}
+.s-scenario-grid summary{cursor:pointer;color:var(--text);overflow-wrap:anywhere}
+@media(max-width:640px){.s-scenario-grid{grid-template-columns:1fr}}

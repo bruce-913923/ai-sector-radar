@@ -53,3 +53,26 @@ ctx.store.cycle.dates.push('2026-12-22');
 banner(flat,/本期待驗證/,false);
 assert.ok(app.includes("sSeries: '../state/s-series.json'"));
 console.log('S series UI: canonical-only, crash, normal, flat, stale, invalid and no fallback verified.');
+
+const scenarioState = {status:'non_bear',active:null,mode:null,asOf:'2026-12-23'};
+const simulated = (date,reference) => ({date,reference,value_twd:800000000000,close:[[34000,38000,'無作用'],[38000.01,41000,'S3 待確認']]});
+const scenario = {schema_version:1,benchmark:'TWII',strategy_version:'s-lock-v2',
+  as_of:'2026-12-23',active_stage:null,mode:null,scenario_only:true,
+  d1:simulated('2026-12-24',37500),
+  paths:[36000,37500,39000].map(d1_close => ({d1_close,d1_result:'無作用',d2:simulated('2026-12-28',d1_close)})),
+  confirm_after_d2:'2026-12-29'};
+const scenarioHtml = ctx.sScenarioHtml(scenario,scenarioState,'2026-12-24');
+assert.match(scenarioHtml,/D1｜2026-12-24/);
+assert.match(scenarioHtml,/D2｜2026-12-28/);
+assert.match(scenarioHtml,/S3 待確認/);
+assert.match(scenarioHtml,/≥ 38,000.01/);
+assert.match(scenarioHtml,/\+500.01 點/);
+assert.match(scenarioHtml,/2026-12-29/);
+assert.match(scenarioHtml,/條件試算，不是實際訊號/);
+assert.match(ctx.sScenarioHtml(scenario,{...scenarioState,status:'stale'},'2026-12-24'),/情境待更新/);
+assert.match(ctx.sScenarioHtml(scenario,scenarioState,'2026-12-24',true),/情境待更新/);
+assert.match(ctx.sScenarioHtml(scenario,scenarioState,'2026-12-26'),/情境待更新/);
+assert.match(ctx.sScenarioHtml({...scenario,as_of:'2026-12-22'},scenarioState,'2026-12-24'),/情境待更新/);
+assert.match(ctx.sScenarioHtml({...scenario,d1:{...scenario.d1,close:[[0,1,'假資料']]}},scenarioState,'2026-12-24'),/情境待更新/);
+assert.doesNotMatch(scenarioHtml,/策略空頭/);
+console.log('Two-session scenario UI: conditional ranges, D2 paths, date, consistency and stale guards verified.');

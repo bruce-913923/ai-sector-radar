@@ -14,6 +14,7 @@ const PATHS = {
   cycle: '../data/latest/cycle.json',
   regime: '../state/market-regime.json',
   sSeries: '../state/s-series.json',
+  sScenarios: '../state/s-series-scenarios.json',
   registry: '../registry/themes.json',
   market: '../state/market-theme-map.json',
   research: '../state/theme-research.json',
@@ -213,6 +214,66 @@ function sSeriesStateHtml({ status, active, mode, asOf }) {
     <span class="date">（${esc(asOf)} 收盤）</span></span>`;
 }
 
+function sScenarioHtml(data, state, today, closed = false) {
+  const header = '<h2>未來兩個交易日｜S 系列情境</h2>';
+  const frame = body => `<div class="s-scenarios">${header}${body}</div>`;
+  const date = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
+  const price = n => Number.isFinite(n) && n > 0;
+  const label = s => typeof s === 'string' && s.length > 0 && s.length <= 100;
+  const ranges = a => Array.isArray(a) && a.length > 0 && a.length <= 24
+    && a.every(r => Array.isArray(r) && r.length === 3 && price(r[0]) && price(r[1]) && r[0] <= r[1] && label(r[2]));
+  const day = d => d && date(d.date) && price(d.reference) && price(d.value_twd) && ranges(d.close)
+    && (d.high === undefined || ranges(d.high)) && (d.low === undefined || ranges(d.low))
+    && (d.open_gate === undefined || (price(d.open_gate) && S_STAGES.includes(d.pending)))
+    && (d.volume === undefined || (price(d.volume) && label(d.volume_result)));
+  const valid = data?.schema_version === 1 && data.benchmark === 'TWII'
+    && data.strategy_version === 's-lock-v2' && data.scenario_only === true
+    && data.as_of === state.asOf && data.active_stage === state.active && data.mode === state.mode
+    && ['bear','non_bear'].includes(state.status) && day(data.d1)
+    && data.d1.date > data.as_of && (data.d1.date > today || (data.d1.date === today && !closed))
+    && Array.isArray(data.paths) && data.paths.length >= 3 && data.paths.length <= 12
+    && data.paths.every(p => p && price(p.d1_close) && label(p.d1_result) && day(p.d2)
+      && p.d2.date > data.d1.date && p.d2.date === data.paths[0].d2.date && p.d2.reference === p.d1_close)
+    && date(data.confirm_after_d2) && data.confirm_after_d2 > data.paths[0].d2.date;
+  if (!valid) return frame('<p>情境待更新，沒有同一正式收盤日的有效試算。</p>');
+  const fmt = n => n.toLocaleString('zh-TW',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const cash = n => (n/1e8).toLocaleString('zh-TW',{minimumFractionDigits:2,maximumFractionDigits:2})+' 億元';
+  const offset = (n,ref) => `${n >= ref ? '+' : '−'}${fmt(Math.abs(n-ref))} 點（${n >= ref ? '+' : '−'}${fmt(Math.abs(n/ref-1)*100)}%）`;
+  function showRanges(rs,ref,kind) {
+    const important = x => /待確認|確認作用|解除/.test(x[2]);
+    const distance = x => Math.abs(Math.max(x[0],Math.min(ref,x[1]))-ref);
+    const sorted = [...rs].sort((a,b) => Number(important(b))-Number(important(a)) || distance(a)-distance(b));
+    return sorted.map(([lo,hi,result]) => {
+      const closest = Math.max(lo,Math.min(ref,hi));
+      const edge = lo === hi ? fmt(lo) : lo === rs[0][0] && hi !== rs.at(-1)[1] ? `≤ ${fmt(hi)}（試算至 ${fmt(lo)}）`
+        : hi === rs.at(-1)[1] && lo !== rs[0][0] ? `≥ ${fmt(lo)}（試算至 ${fmt(hi)}）` : `${fmt(lo)}～${fmt(hi)}`;
+      return `<li>${kind} <b>${edge}</b>：${esc(result)}<small> 距參考 ${offset(closest,ref)}</small></li>`;
+    }).join('');
+  }
+  function body(d) {
+    const singleNone = d.close.length === 1 && d.close[0][2] === '無作用';
+    const high = d.high?.some(r => /解除/.test(r[2]))
+      ? `<p class="s-scenario-sub">盤中高點路徑（假設收盤不變）</p><ul>${showRanges(d.high,d.reference,'高點')}</ul>` : '';
+    const low = d.low?.some(r => /解除/.test(r[2]))
+      ? `<p class="s-scenario-sub">盤中低點路徑（假設收盤不變）</p><ul>${showRanges(d.low,d.reference,'低點')}</ul>` : '';
+    const open = d.open_gate === undefined ? '' : `<p>${d.pending} 開盤確認：若收盤等於參考價，開盤須 ≤ ${fmt(d.open_gate)}（${offset(d.open_gate,d.reference)}）；若收盤改變，門檻隨當日 MA10 重算。</p>`;
+    const vol = d.volume === undefined ? '' : `<p>假設收盤等於參考價，成交額 ≥ ${cash(d.volume)} 可${esc(d.volume_result)}；若模式先轉換，此條件不一定適用。</p>`;
+    return `<p>參考 ${fmt(d.reference)} 點｜假設成交額 ${cash(d.value_twd)}</p>
+      <ul>${showRanges(d.close,d.reference,'收盤')}</ul>
+      ${singleNone ? '<p>此路徑在試算範圍內無有效觸發；跌幅本身不是訊號。</p>' : ''}${open}${high}${low}${vol}`;
+  }
+  const d2Date = data.paths[0].d2.date;
+  return frame(`<p>以 ${data.as_of} 加權正式收盤為基準。這是條件試算，不是實際訊號或價格預測。</p>
+    <div class="s-scenario-grid">
+      <section><h3>D1｜${data.d1.date}</h3>${body(data.d1)}</section>
+      <section><h3>D2｜${d2Date}</h3><p>按 D1 假設收盤重新計算；點開各路徑。</p>
+        ${data.paths.map(p => `<details${p.d2.close.some(r => /待確認|確認作用|解除/.test(r[2])) || p.d2.high?.some(r => /解除/.test(r[2])) || p.d2.low?.some(r => /解除/.test(r[2])) || p.d2.volume ? ' open' : ''}>
+          <summary>D1 收 ${fmt(p.d1_close)}（${offset(p.d1_close,data.d1.reference)}）｜${esc(p.d1_result)}</summary>${body(p.d2)}</details>`).join('')}
+      </section>
+    </div>
+    <p class="s-scenario-sub">各路徑假設平開、沒有額外上下影線、成交額採前 20 日均額；一般收盤掃描為各該前收 ±10%，區間端點均含。實際開高低或成交額不同，結果可變。待確認不算作用，須經次一交易日開盤條件確認（D2 的次一交易日：${data.confirm_after_d2}）。</p>`);
+}
+
 function renderRegime() {
   const r = store.regime;
   const bar = $('#regimeBar');
@@ -225,10 +286,15 @@ function renderRegime() {
   const close = Number.isFinite(s.close) ? Math.round(s.close).toLocaleString('zh-TW') : '—';
   const maContext = Number.isFinite(s.close) && mas.length
     ? (above.length ? `（站上 ${above.join(' / ')} 日均線）` : '（未站上列示均線）') : '';
+  const [taipeiDay, taipeiTime] = new Intl.DateTimeFormat('sv-SE', {
+    timeZone:'Asia/Taipei', year:'numeric', month:'2-digit', day:'2-digit',
+    hour:'2-digit', minute:'2-digit', hourCycle:'h23'
+  }).format(new Date()).split(' ');
   bar.innerHTML = `
     ${sSeriesStateHtml(state)}
     <span>加權指數 <b>${close}</b>${maContext}</span>
-    <span class="date">大盤資料日期 ${esc(r?.as_of || '—')}</span>`;
+    <span class="date">大盤資料日期 ${esc(r?.as_of || '—')}</span>
+    ${sScenarioHtml(store.sScenarios, state, taipeiDay, taipeiTime >= '13:30')}`;
 }
 
 /* ---------- radar ---------- */
