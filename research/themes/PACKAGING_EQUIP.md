@@ -453,3 +453,8 @@ H1p13明示沿用[114年度收入政策](https://www.allring-tech.com.tw/Upload/
 
 ## 2026-12-23 限定範圍增量查核
 - 帆宣11月合併營收78.06574億元，月增6.44%、年增43.15%，前11月年增55.99%；公司歸因銷貨及工程收入增加。非CoWoS專屬驗收或估值，仍欠未來股本及倍數。 [原件](https://openapi.twse.com.tw/v1/opendata/t187ap05_L)。
+
+## 2026-12-24 限定範圍增量查核
+- 辛耘11月合併營收10.83998億元，月減1.56%、年增13.17%，前11月113.82833億元、年增9.54%；公司月表與證交所出表日12/17相符。原Q3財報累計收入91.95838億，與月報91.97660億差1.822百萬元，不混作驗收。湖口二廠原目標年底啟用，仍欠實際裝機/驗收、預收款轉收入及產品別認列。
+- 下一驗證：核湖口二廠啟用及客戶正式驗收、契約負債與期後認列，分產品/期間。
+- 來源：[2026-12-17](https://www.scientech.com.tw/zh-hant/Investor/Finance/MonthlyRevenue)；[2026-12-17](https://openapi.twse.com.tw/v1/opendata/t187ap05_L)；[2026-09-30](https://www.scientech.com.tw/sites/scientech.com.tw/files/document/AnnualReports/115Q3B.pdf#page=6)；[2026-03-23](https://www.scientech.com.tw/zh-hant/PressCenter/News/LatestNews/Latest-News-291)

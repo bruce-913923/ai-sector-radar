@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-24",
+  "checked_at": "2026-12-24T15:09:36+08:00",
+  "base_commit": "b42ab67ab0748caf3b41b27208c0d9705b5a11e2",
+  "market": {
+    "benchmark_close": 38040.02,
+    "listed_validated_count": 80,
+    "otc_validated_count": 22,
+    "otc_source_note": "日期 115/12/24 HTML 傳輸在後續權證表截斷；僅完整且四價一致的上櫃個股列採用。OpenAPI完整報表仍1151223不採用。",
+    "priced_theme_count": 34,
+    "retained_themes": [
+      {
+        "theme_id": "AI_STORAGE",
+        "missing_or_discrepant": [
+          "8299"
+        ],
+        "retained_metrics_as_of": "2026-12-23"
+      },
+      {
+        "theme_id": "HVLP",
+        "missing_or_discrepant": [
+          "8358"
+        ],
+        "retained_metrics_as_of": "2026-12-23"
+      }
+    ],
+    "price_mismatches": {
+      "8358": {
+        "reason": "完整日期核對 HTML 中無唯一完整個股列"
+      },
+      "8299": {
+        "reason": "完整日期核對 HTML 中無唯一完整個股列"
+      }
+    },
+    "prior_3583_12_23": {
+      "date": "2026-12-23",
+      "source": "yahoo-chart",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/3583.TW",
+      "volume_unit": "shares",
+      "volume_basis": "Yahoo chart volume, as reported; no cross-source normalization applied",
+      "open": 373.0,
+      "high": 373.0,
+      "low": 336.0,
+      "close": 338.0,
+      "volume": 611399.0
+    },
+    "quote3583_12_24": {
+      "official": [
+        357.0,
+        357.0,
+        337.0,
+        343.0
+      ],
+      "machine": [
+        357.0,
+        357.0,
+        337.0,
+        343.0
+      ]
+    }
+  },
+  "capital_scope": "上市當日 T86 待 17:00；上櫃當日資料尚未核實，原日期保留。",
+  "priority": {
+    "as_of": "2026-12-24",
+    "counts": {
+      "priority": 0,
+      "waiting_signal": 0,
+      "research_pending": 104,
+      "deferred": 0,
+      "data_insufficient": 1
+    },
+    "mode": "research_preview_not_backdated"
+  },
+  "coverage_scan": "6257外部測試服務候選，2426原法說與產品歸因待核，未新增登錄；既有題材方向/分級不重評。",
+  "diffusion_and_expectation": "無足夠具名個別商業/估值增量，維持原狀。",
+  "research_ref": "history/maintenance/2026-12-24-close-research.json"
+}

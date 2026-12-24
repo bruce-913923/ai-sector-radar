@@ -444,3 +444,8 @@ NVIDIA 8/31官方公告確認35億美元可轉債投資，合作涵蓋NVLink Fus
 
 ## 2026-12-23 限定範圍增量查核
 - 經濟部11月電子產品外銷訂單578.4億美元（月增7.3%、年增104.9%）；AI/HPC相關IC與記憶體需求為產業背景，不能直接拆成ASIC台廠獲利。S.6088 12/22 GovInfo enrolled 文本已取得，未確認生效；適用期限從成法起算。 [原件](https://www.moea.gov.tw/Mns/DOS/Publish/wHandPublish_File.ashx?pub_id=3407#page=2)。
+
+## 2026-12-24 限定範圍增量查核
+- GovInfo S.6088正式action E20000確認美國12/21送交總統，最新資料仍未確認成法或否決；12/22文本enrolled日期不是送交日。依憲法第1條第7節排除週日，1/1美國日期為條件式十日檢查點，須核是否能退回國會。草案區分成法即時執照、特定核准提前15天通知、60天遠端/雲端規則指示及設備軌；尚無具名台灣出貨變更證據。
+- 下一驗證：復查最新總統／國會行動及BIS實施規則；不從法案推訂單。
+- 來源：[2026-12-21](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)；[2026-12-22](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm)；[2026-01-09](https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf#page=4)

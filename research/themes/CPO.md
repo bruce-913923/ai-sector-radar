@@ -537,3 +537,8 @@ MOPS-origin的2026年9月合併營收公告（10/8發布，第三方頁面保留
 
 - 光聖 11 月合併營收 16.26628 億元（月增 -11.46%、年增 +100.88%）；官方月報資料年月 11511、出表日 12/15。11 月低於 10 月，年增不能拆成 CPO 外部光源或高芯數布線個別銷售、毛利；未取得較新具名券商股數模型及最終 GDR 資金證據。
 - [來源（2026-12-15）](https://openapi.twse.com.tw/v1/opendata/t187ap05_L)
+
+## 2026-12-24 限定範圍增量查核
+- 外部研究同業矽格6257：竹科12/23核准竹科分公司10億元投資計畫，含PIC/光引擎/EIC光電測試、AI ASIC晶圓與CoWoS封裝晶片終測、SLT及高功率burn-in。為測試服務與開發規劃，非CPO組裝或設備訂單。與10/13子公司21.88億元廠房及其他預算是否重疊未核，不加總；未在現有追蹤名單，不加入行情或正式推薦。
+- 下一驗證：確認原始商業測試認證、設備安裝驗收及銷量/營收拆分，再評估是否值得列入研究。
+- 來源：[2026-12-23](https://www.sipa.gov.tw/home.jsp?contlink=ap/information_1_view.jsp&dataserno=202612230006&menudata=ChineseMenu&mserno=201001210001&serno=201001210002)；[2026-10-13](https://www.sigurd.com.tw/uploads/1151013.pdf)；[2026-12-24](https://www.sigurd.com.tw/core-technologies/siph-testing-services)（現有服務頁，非公告日期。）
