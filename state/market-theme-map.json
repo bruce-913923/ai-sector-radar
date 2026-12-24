@@ -339,20 +339,21 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 88.57,
-        "momentum_percentile": 85.71,
+        "rs_percentile": 85.71,
+        "momentum_percentile": 77.14,
         "breadth_above_ma20_pct": 50,
-        "heat": 0.86
+        "heat": 0.87
       },
       "previous_status": "Emerging",
-      "metrics_as_of": "2026-12-23",
+      "metrics_as_of": "2026-12-24",
       "capital_note": "上櫃當日資料尚未核實；上期資料依原日期列示。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/24 尚未具四價相符來源：8299；保留 2026-12-23 已驗證量價，質化方向未重評。",
+      "review_reason": "12/24 相對強度 88.57→85.71；動能 85.71→77.14；月線上廣度 50%→50%；熱度 0.87。量價更新，方向未重評。",
       "review_sources": [
         "https://github.com/bruce-913923/ai-sector-radar/blob/main/data/latest/rotation.json",
-        "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+        "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes?date=20261224",
+        "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F24&response=json"
       ],
       "fundamental_evidence_as_of": "2026-12-07",
       "prior_qualitative_review": {
@@ -641,20 +642,21 @@
         "catalyst": "M"
       },
       "metrics": {
-        "rs_percentile": 11.43,
-        "momentum_percentile": 17.14,
+        "rs_percentile": 14.29,
+        "momentum_percentile": 22.86,
         "breadth_above_ma20_pct": 0,
         "heat": 0.56
       },
       "previous_status": "Cooling",
-      "metrics_as_of": "2026-12-23",
+      "metrics_as_of": "2026-12-24",
       "capital_note": "上櫃當日資料尚未核實；上期資料依原日期列示。",
       "qualitative_reviewed_at": "2026-12-08T11:04:34+08:00",
       "qualitative_review_status": "new_metrics_qualitative_carry",
-      "review_reason": "12/24 尚未具四價相符來源：8358；保留 2026-12-23 已驗證量價，質化方向未重評。",
+      "review_reason": "12/24 相對強度 11.43→14.29；動能 17.14→22.86；月線上廣度 0%→0%；熱度 0.56。量價更新，方向未重評。",
       "review_sources": [
         "https://github.com/bruce-913923/ai-sector-radar/blob/main/data/latest/rotation.json",
-        "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+        "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes?date=20261224",
+        "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F24&response=json"
       ],
       "fundamental_evidence_as_of": "2026-12-17",
       "prior_qualitative_review": {
@@ -2801,7 +2803,7 @@
   ],
   "change_summary": [
     "加權收 38,040.02（+768.89，+2.06%）；依證交所。",
-    "102/104 檔四價經獨立核對，34 題材量價更新；其餘保留最近已驗證日期。",
+    "104/104 檔四價經獨立核對，36 題材量價更新；全部完成。",
     "上市當日 T86 待 17:00；上櫃當日資料尚未核實，原日期保留。"
   ],
   "evidence_notes": [
@@ -2809,12 +2811,14 @@
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=ALLBUT0999&response=json",
     "https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php?l=zh-tw&o=htm",
     "https://github.com/bruce-913923/ai-sector-radar/blob/main/data/latest/rotation.json",
+    "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
+    "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F24&response=json",
     "上市當日 T86 待 17:00；上櫃當日資料尚未核實，原日期保留。"
   ],
   "notes": "市場分類屬研究描述，不是交易指令。",
   "review_scope": {
-    "reviewed_at": "2026-12-24T15:09:36+08:00",
-    "market_metrics_theme_count": 34,
+    "reviewed_at": "2026-12-24T16:11:29+08:00",
+    "market_metrics_theme_count": 36,
     "qualitatively_reviewed_theme_ids": [],
     "retained_prior_theme_ids": [
       "ADVANCED_NODE",
@@ -2860,7 +2864,7 @@
     "qualitative_note": "四價核對後僅更新相符題材量價。質化方向與等第未重評。",
     "capital_coverage_scope": "上市當日 T86 待 17:00；上櫃當日資料尚未核實，原日期保留。"
   },
-  "updated_at": "2026-12-24T15:09:36+08:00",
+  "updated_at": "2026-12-24T16:11:29+08:00",
   "material_changes": [
     {
       "theme_id": "ADVANCED_NODE",
@@ -3099,6 +3103,20 @@
       "to": "Cooling",
       "direction": "↓",
       "reason": "12/24 相對強度 77.14→80.0；動能 80.0→94.29；月線上廣度 33%→67%；熱度 0.5。量價更新，方向未重評。"
+    },
+    {
+      "theme_id": "AI_STORAGE",
+      "from": "Emerging",
+      "to": "Emerging",
+      "direction": "→",
+      "reason": "12/24 相對強度 88.57→85.71；動能 85.71→77.14；月線上廣度 50%→50%；熱度 0.87。量價更新，方向未重評。"
+    },
+    {
+      "theme_id": "HVLP",
+      "from": "Cooling",
+      "to": "Cooling",
+      "direction": "↓",
+      "reason": "12/24 相對強度 11.43→14.29；動能 17.14→22.86；月線上廣度 0%→0%；熱度 0.56。量價更新，方向未重評。"
     }
   ]
 }
