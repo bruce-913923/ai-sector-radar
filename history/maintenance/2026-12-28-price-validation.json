@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-28",
+  "checked_at": "2026-12-28T15:09:00+08:00",
+  "source_commit": "4ea69ceca75f8932c1bc3673e88f780667adb024",
+  "market_date": "2026-12-28",
+  "official_ohlc": {
+    "listed": 80,
+    "otc": 23,
+    "matched": 103,
+    "total": 104,
+    "verified_themes": 34,
+    "total_themes": 36,
+    "mismatches": [
+      {
+        "ticker": "3081",
+        "name": "聯亞",
+        "official": [
+          1220,
+          1325,
+          1210,
+          1320
+        ],
+        "generated": [
+          1220,
+          1320,
+          1210,
+          1320
+        ],
+        "affected_themes": [
+          "OPTICAL_1P6T",
+          "CPO"
+        ],
+        "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F28&response=json"
+      }
+    ]
+  },
+  "sources": [
+    "https://github.com/bruce-913923/ai-sector-radar/blob/main/data/latest/rotation.json",
+    "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261228&type=ALLBUT0999&response=json",
+    "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F28&response=json"
+  ],
+  "capital": "上市17:00；TPEx日報逾時，不重標",
+  "active_theme_ids": [
+    "AI_ASIC",
+    "AI_NETWORKING",
+    "CCL"
+  ],
+  "note": "保留原有質化與推薦門檻；同日生成資料是104檔/36題材，獨立核對有一筆高點差異。"
+}
