@@ -1,0 +1,148 @@
+{
+  "as_of": "2026-12-28",
+  "checked_at": "2026-12-28T15:04:00+08:00",
+  "selected_task_ids": [
+    "TEST_SOCKET-6683-valuation-evidence",
+    "AI_PCB-2368-valuation-evidence",
+    "BULK_SHIPPING-2637-valuation-evidence",
+    "CCL-6213-forecast-freshness"
+  ],
+  "attempted": 5,
+  "partial": 5,
+  "resolved": 0,
+  "source_retrieval_blocked": 0,
+  "research": [
+    {
+      "id": "TEST_SOCKET",
+      "task": "TEST_SOCKET-6683-valuation-evidence",
+      "ticker": "6683",
+      "date": "2026-12-24",
+      "summary": "櫃買公告確認雍智一(66831)2026/8/10發行15億元、117.75%、零票息、2029/8/10到期；12/24二手彙整（自稱櫃買資料）顯示轉換價1127.1元、11月底尚15,000張，以15億元÷1127.1推算約133.1萬股。尚未取得轉換辦法與同日官方餘額原件；不是年度稀釋股數或已轉換，三情境維持未驗收。",
+      "sources": [
+        {
+          "url": "https://www.tpex.org.tw/storage/eb_data/11508/11500050731.html",
+          "as_of": "2026-08-04"
+        },
+        {
+          "url": "https://toalpha.tw/stock/6683/cb",
+          "as_of": "2026-12-24",
+          "note": "二手彙整，餘額為上個月底"
+        }
+      ],
+      "next": "取得官方轉換辦法、月底流通餘額、分子調整及具名券商年度模型，才可重算稀釋與估值。"
+    },
+    {
+      "id": "AI_PCB",
+      "task": "AI_PCB-2368-valuation-evidence",
+      "ticker": "2368",
+      "date": "2026-09-30",
+      "summary": "金像電115Q3核閱報告鏡像附註26（頁40–41）：Q3基本/稀釋股數524,295千股、EPS均12.18元，9M基本515,742／稀釋526,554千股、EPS28.41／28.07；9M轉債影響股數9,665千股、員工酬勞1,147千股。Q3無稀釋不代表未來無稀釋；8/27 CB4董事會僅批准上限60億元，未取得最終條款或更新券商年度分母，不重算合理價。",
+      "sources": [
+        {
+          "url": "https://financialfilings.com/filings/gce-2368/interim-quarterly-report/2026/76134965/",
+          "as_of": "2026-09-30",
+          "note": "公司核閱財報公開鏡像，附註26"
+        },
+        {
+          "url": "https://www.tenmz.com/stocks/2368/announcements/1151110-1",
+          "as_of": "2026-11-10",
+          "note": "MOPS公告轉載核對歸母及9M EPS"
+        },
+        {
+          "url": "https://news.cnyes.com/news/print/6589106",
+          "as_of": "2026-08-27",
+          "note": "董事會決議轉載"
+        }
+      ],
+      "next": "取得CB4最終發行/轉換條款及更新同具名券商年度分子、加權/稀釋分母和三情境。"
+    },
+    {
+      "id": "BULK_SHIPPING",
+      "task": "BULK_SHIPPING-2637-valuation-evidence",
+      "ticker": "2637",
+      "date": "2026-12-03",
+      "summary": "慧洋12/3公司11月自結：收入21.70238億元、營業利益10.24221億元、稅前利益10.44414億元，表列每股1.40元（稅前口徑），前11月11.49元；表列加權流通746,409,199股。11月無船隊變更、4艘進塢、1艘續租；為自結當期數，不代表未來股數或具名券商三情境。",
+      "sources": [
+        {
+          "url": "https://www.wisdomlines.com.tw/news/2612003860303",
+          "as_of": "2026-12-03"
+        }
+      ],
+      "next": "核Q3正式財報及年度新模型、匯率與BVPS分母，保留原估值缺口，勿以自結稅前EPS替代稅後。"
+    },
+    {
+      "id": "CCL",
+      "task": "CCL-6213-forecast-freshness",
+      "ticker": "6213",
+      "date": "2026-12-18",
+      "summary": "鉅亨聯茂FactSet頁面標示12/18更新，讀得2026/27/28 EPS中位數23.19／50.78／72.68元；目標中位1055元、評價9位，但未逐年提供EPS樣本數、分子與加權/稀釋股數，頁面更新日也非個別分析師原始發表日。另10/8舊中位16.26／30.30／37.12元保留；新舊為不同時點的快照，未核同樣本修訂、非公司指引，不構成合理價。",
+      "sources": [
+        {
+          "url": "https://www.cnyes.com/twstock/6213/research/finirating",
+          "as_of": "2026-12-18",
+          "note": "FactSet轉載頁更新日，12/28讀取"
+        },
+        {
+          "url": "https://gfemobile.cnyes.com/news/id/6624494",
+          "as_of": "2026-10-08"
+        }
+      ],
+      "next": "取得逐年樣本、加權／稀釋股數和同一具名券商最新模型原件。"
+    },
+    {
+      "id": "AI_ODM",
+      "task": "AI_ODM-2357-forward-verification",
+      "ticker": "2357",
+      "date": "2026-09-30",
+      "summary": "華碩Q3集團核閱財報鏡像附註6(9)：9/30存貨4,829.79億元、去年同期1,669.69億元；原料2,876.43億元，占59.6%、占同比增加約72.1%；成品557.03億元，同比增加492.32億元。11/12公司簡報品牌合併未經查核存貨4,638.86億元、196天是另一分母。9月存貨不歸因12月特定出口專案暫停，不能推全部AI出貨、客戶損失或2027獲利。",
+      "sources": [
+        {
+          "url": "https://financialfilings.com/filings/asustek-2357/interim-quarterly-report/2026/76218219/",
+          "as_of": "2026-09-30",
+          "note": "核閱集團報表鏡像"
+        },
+        {
+          "url": "https://www.asus.com/event/Investor/Content/attachment_en/2026Q3%20IR.pdf#page=7",
+          "as_of": "2026-11-12"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/",
+          "as_of": "2026-12-28",
+          "note": "本日報導，數據期末9/30"
+        }
+      ],
+      "next": "核Q4庫存分類、期後交貨與回款、減損、AI獨立利潤及年度股數；不從備料推取消訂單。"
+    },
+    {
+      "id": "PACKAGING_EQUIP",
+      "ticker": "8027",
+      "date": "2026-12-23",
+      "summary": "外部未追蹤同業鈦昇：12/23 MOPS簡報列CoWoS/SoIC/EMIB-T、玻璃TGV、HBM機會；會議逐字轉述第二家未具名美系TGV設備PO及2027H2交機目標，電漿方案安裝與HBM導入計畫分開，multi-row FAU仍在驗證。1–11月營收20.42850億元、較去年同期+46.92%，對2025全年18.09374億元僅+12.90%；皆公司層級。南科年報確認橋頭計畫投資7億元、2024/5動土；明年1月啟用及產能規劃非當下利用率，1/8與賓客為媒體未驗。未加入追蹤、未改評級。",
+      "sources": [
+        {
+          "url": "https://mopsov.twse.com.tw/nas/STR/802720261223M001.pdf",
+          "as_of": "2026-12-23"
+        },
+        {
+          "url": "https://statementdog.com/analysis/8027/earnings-calls/682",
+          "as_of": "2026-12-23",
+          "note": "管理層口述二手逐字稿，未核原音"
+        },
+        {
+          "url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html",
+          "as_of": "2026-11-30",
+          "note": "11月營收期末；官方表實際210,233千元，月減18.35%、年增17.21%，累計2,042,850千元"
+        },
+        {
+          "url": "https://saturn.stsp.gov.tw/STSIPA_UPLOAD/Publish/1747276847293.pdf#page=16",
+          "as_of": "2024",
+          "note": "南科2024年報記載五月動土，非確切日"
+        }
+      ],
+      "next": "取得設備正式交貨/客戶驗收、FAU產品資格與具量化利用率收入證據，再評估是否納入；不重複算四題材。"
+    }
+  ],
+  "coverage_scope": "8027外部同業僅研究；7711同日簡報未核，不增加追蹤/行情或正式推薦。36題材底稿與結構全保留。",
+  "diffusion_and_expectation": "沒有可獨立驗證的具名擴散A/B或完整估值新證據；保留既有等第與門檻。行情生成另由Actions。",
+  "base_commit": "7414c42c8b1be44f49d0f50e2b63b705acb10897"
+}

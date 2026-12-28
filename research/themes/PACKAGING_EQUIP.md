@@ -458,3 +458,8 @@ H1p13明示沿用[114年度收入政策](https://www.allring-tech.com.tw/Upload/
 - 辛耘11月合併營收10.83998億元，月減1.56%、年增13.17%，前11月113.82833億元、年增9.54%；公司月表與證交所出表日12/17相符。原Q3財報累計收入91.95838億，與月報91.97660億差1.822百萬元，不混作驗收。湖口二廠原目標年底啟用，仍欠實際裝機/驗收、預收款轉收入及產品別認列。
 - 下一驗證：核湖口二廠啟用及客戶正式驗收、契約負債與期後認列，分產品/期間。
 - 來源：[2026-12-17](https://www.scientech.com.tw/zh-hant/Investor/Finance/MonthlyRevenue)；[2026-12-17](https://openapi.twse.com.tw/v1/opendata/t187ap05_L)；[2026-09-30](https://www.scientech.com.tw/sites/scientech.com.tw/files/document/AnnualReports/115Q3B.pdf#page=6)；[2026-03-23](https://www.scientech.com.tw/zh-hant/PressCenter/News/LatestNews/Latest-News-291)
+
+## 2026-12-28 限定範圍增量查核
+- 外部未追蹤同業鈦昇：12/23 MOPS簡報列CoWoS/SoIC/EMIB-T、玻璃TGV、HBM機會；會議逐字轉述第二家未具名美系TGV設備PO及2027H2交機目標，電漿方案安裝與HBM導入計畫分開，multi-row FAU仍在驗證。1–11月營收20.42850億元、較去年同期+46.92%，對2025全年18.09374億元僅+12.90%；皆公司層級。南科年報確認橋頭計畫投資7億元、2024/5動土；明年1月啟用及產能規劃非當下利用率，1/8與賓客為媒體未驗。未加入追蹤、未改評級。
+- 下一驗證：取得設備正式交貨/客戶驗收、FAU產品資格與具量化利用率收入證據，再評估是否納入；不重複算四題材。
+- 來源：[2026-12-23](https://mopsov.twse.com.tw/nas/STR/802720261223M001.pdf)；[2026-12-23](https://statementdog.com/analysis/8027/earnings-calls/682)（管理層口述二手逐字稿，未核原音）；[2026-11-30](https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_11_0.html)（11月營收期末；官方表實際210,233千元，月減18.35%、年增17.21%，累計2,042,850千元）；[2024](https://saturn.stsp.gov.tw/STSIPA_UPLOAD/Publish/1747276847293.pdf#page=16)（南科2024年報記載五月動土，非確切日）

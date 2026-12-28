@@ -870,3 +870,8 @@ Change log：本兩task維持in_progress；新增官方口徑/股數、三份年
 - TrendForce 2027全球AI伺服器出貨量年增預測：10/14近36%→12/4近30%→12/23為28–29%；2028約10%→約8%。同日研究摘要：DRAM/eSSD交期縮短，HDD、ABF、高容MLCC仍緊；政策、供應及新機櫃組裝時程是風險，並非具名台灣代工訂單下修或全AI儲存供過於求。須另核公司出貨、單價/組合、訂單與現金流。
 - 下一驗證：逐家核2027訂單、出貨認列、零件採購與資金壓力。
 - 來源：[2026-10-14](https://www.trendforce.com.tw/presscenter/news/20261014-13268.html)；[2026-12-04](https://www.trendforce.com.tw/presscenter/news/20261204-13337.html)；[2026-12-23](https://www.trendforce.com.tw/presscenter/news/20261223-13369.html)；[2026-12-23](https://www.trendforce.com.tw/research/download/RP261223CB)
+
+## 2026-12-28 限定範圍增量查核
+- 華碩Q3集團核閱財報鏡像附註6(9)：9/30存貨4,829.79億元、去年同期1,669.69億元；原料2,876.43億元，占59.6%、占同比增加約72.1%；成品557.03億元，同比增加492.32億元。11/12公司簡報品牌合併未經查核存貨4,638.86億元、196天是另一分母。9月存貨不歸因12月特定出口專案暫停，不能推全部AI出貨、客戶損失或2027獲利。
+- 下一驗證：核Q4庫存分類、期後交貨與回款、減損、AI獨立利潤及年度股數；不從備料推取消訂單。
+- 來源：[2026-09-30](https://financialfilings.com/filings/asustek-2357/interim-quarterly-report/2026/76218219/)（核閱集團報表鏡像）；[2026-11-12](https://www.asus.com/event/Investor/Content/attachment_en/2026Q3%20IR.pdf#page=7)；[2026-12-28](https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/)（本日報導，數據期末9/30）
