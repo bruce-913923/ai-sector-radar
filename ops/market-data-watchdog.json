@@ -3,8 +3,8 @@
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
   "requested_for": "2026-12-29",
-  "attempt": 28,
-  "reason": "TWSE confirms Dec 29 cash close 38774.44; main and public market data remain Dec 28. Delayed Dec 28 run reached Dec 29 00:25 Taipei and failed safely; no active run.",
+  "attempt": 29,
+  "reason": "Bounded retry: 8358 Yahoo high below close; first run failed TPEx fallback timeout. Both dated TPEx daily quote and monthly stock table now independently return Dec 29 valid 229/244/226.5/244; no active update job. Do not relax validation.",
   "evidence": {
     "official_index_date": "2026-12-29",
     "official_index_close": 38774.44,
@@ -13,7 +13,10 @@
     "main_market_date": "2026-12-28",
     "public_market_date": "2026-12-28",
     "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52244201785",
-    "previous_failed_delayed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52336166031"
+    "previous_failed_delayed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52336166031",
+    "failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52469883191/job/162318699457",
+    "dated_tpex_source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8358&date=2026%2F12%2F01&response=json",
+    "dated_tpex_crosscheck": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F29&response=json"
   },
-  "requested_at": "2026-12-29T07:06:05.970Z"
+  "requested_at": "2026-12-29T07:09:05.729Z"
 }
