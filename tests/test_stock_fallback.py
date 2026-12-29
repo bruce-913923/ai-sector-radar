@@ -131,7 +131,8 @@ class StockFallbackTests(unittest.TestCase):
         with patch.object(module, "read_json", return_value=history), \
              patch.object(module, "yahoo_rows", side_effect=yahoo), \
              patch.object(module, "fetch_twse_benchmark_rows", return_value=[row()]), \
-             patch.object(module, "fetch_official_snapshot", return_value={"1802": snapshot if snapshot is not None else {"date": "2026-10-06"}}), \
+             patch.object(module, "fetch_dated_stock_rows", return_value={}), \
+             patch.object(module, "fetch_official_snapshot", return_value={"1802": dict(snapshot if snapshot is not None else {"date": "2026-10-06"}, market="twse")}), \
              patch.object(module, "fetch_twse_stock_day", side_effect=fallback_error,
                           return_value=dict(row(volume=108469283), source="twse-stock-day")) as fallback, \
              patch.object(module, "write_json") as writer:
@@ -213,6 +214,7 @@ class RawProviderTests(unittest.TestCase):
         with patch.object(module, "read_json", return_value=history), \
              patch.object(module, "yahoo_rows", return_value=parsed), \
              patch.object(module, "fetch_twse_benchmark_rows", return_value=[row()]), \
+             patch.object(module, "fetch_dated_stock_rows", return_value={}), \
              patch.object(module, "fetch_official_snapshot", return_value={}), \
              patch.object(module, "write_json"):
             updated = module.update_history(CONFIG)
@@ -244,6 +246,8 @@ class RawProviderTests(unittest.TestCase):
                 return self.response(self.yahoo_payload())
             if url == module.YAHOO_CHART.format(symbol="1802.TW"):
                 return self.response(yahoo_data)
+            if url in (module.TWSE_DATED_DAILY, module.TPEX_DATED_DAILY):
+                return self.response({"stat": "no data"})
             if url == module.TWSE_DAILY:
                 return self.response(snapshot_data)
             if url == module.TPEX_DAILY:

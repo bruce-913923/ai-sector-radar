@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 import json
-from html.parser import HTMLParser
 import math
 import re
 import statistics
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
 import requests
@@ -23,7 +23,8 @@ TWSE_INDEX_HISTORY = "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST"
 TWSE_DAILY = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TWSE_STOCK_DAY = "https://www.twse.com.tw/exchangeReport/STOCK_DAY"
 TPEX_DAILY = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
-TPEX_STOCK_DAY_HTML = "https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php"
+TWSE_DATED_DAILY = "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
+TPEX_DATED_DAILY = "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes"
 HEADERS = {"User-Agent": "Mozilla/5.0 ai-sector-radar/1.0"}
 
 
@@ -213,6 +214,11 @@ def merge_stock_rows(ticker, old_rows, new_rows, target):
                 # dated fallback when no valid current observation exists.
                 if day != target or (day in by_date and not ohlcv_errors(by_date[day])):
                     continue
+            prior = by_date.get(day)
+            if (prior and not ohlcv_errors(prior)
+                    and prior.get("source") in {"twse-dated-daily", "tpex-dated-daily"}
+                    and row.get("source") == "yahoo-chart"):
+                continue
             by_date[day] = row
     return [by_date[day] for day in sorted(by_date)][-430:]
 
@@ -225,6 +231,100 @@ def pick(record, names):
         if name.lower() in lowered:
             return lowered[name.lower()]
     return None
+
+
+def parse_dated_stock_rows(payload, market, target, tickers=None):
+    """Parse the exchange's exact-day cash stock table, with share volumes."""
+    dt = datetime.strptime(target, "%Y-%m-%d")
+    if market == "twse":
+        status = "OK"
+        fields = {"ticker": "證券代號", "open": "開盤價", "high": "最高價",
+                  "low": "最低價", "close": "收盤價", "volume": "成交股數"}
+        def table_matches(table):
+            title = str(table.get("title", ""))
+            match = re.match(r"^(\d{3})年(\d{1,2})月(\d{1,2})日 每日收盤行情", title)
+            return bool(match and normalize_market_date("/".join(match.groups())) == target)
+        endpoint = TWSE_DATED_DAILY
+        params = {"date": dt.strftime("%Y%m%d"), "type": "ALLBUT0999", "response": "json"}
+    elif market == "tpex":
+        status = "ok"
+        fields = {"ticker": "代號", "open": "開盤", "high": "最高",
+                  "low": "最低", "close": "收盤", "volume": "成交股數"}
+        def table_matches(table):
+            return table.get("title") == "上櫃股票行情" and normalize_market_date(table.get("date")) == target
+        endpoint = TPEX_DATED_DAILY
+        params = {"date": dt.strftime("%Y/%m/%d"), "response": "json"}
+    else:
+        raise ValueError("Unknown stock market: " + market)
+
+    if (not isinstance(payload, dict) or payload.get("stat") != status
+            or normalize_market_date(payload.get("date")) != target):
+        raise ValueError(f"Unexpected {market} daily response or date for {target}")
+    tables = payload.get("tables")
+    if not isinstance(tables, list):
+        raise ValueError(f"Unexpected {market} daily table schema")
+    matches = [t for t in tables if isinstance(t, dict) and table_matches(t)]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one explicitly dated {market} stock table, got {len(matches)}")
+    table = matches[0]
+    names, records = table.get("fields"), table.get("data")
+    if (not isinstance(names, list) or not isinstance(records, list)
+            or any(names.count(name) != 1 for name in fields.values())):
+        raise ValueError(f"Unexpected {market} daily field schema")
+    indices = {key: names.index(name) for key, name in fields.items()}
+    result, seen, duplicates = {}, set(), set()
+    for record in records:
+        if not isinstance(record, (list, tuple)) or len(record) <= indices["ticker"]:
+            continue
+        ticker = str(record[indices["ticker"]]).strip()
+        if not ticker.isdigit() or (tickers is not None and ticker not in tickers):
+            continue
+        if ticker in seen:
+            duplicates.add(ticker)
+            result.pop(ticker, None)
+            continue
+        seen.add(ticker)
+        if len(record) <= max(indices.values()):
+            print(f"warning: malformed {market} dated daily row for {ticker}")
+            continue
+        row = {key: num(record[index]) for key, index in indices.items() if key != "ticker"}
+        row.update(date=target, market=market, source_date=payload["date"],
+                   source=market + "-dated-daily", source_url=endpoint + "?" + urlencode(params),
+                   volume_unit="shares",
+                   volume_basis=market.upper() + " dated daily 成交股數 (shares), as reported",
+                   volume_comparability="May differ from Yahoo historical volume; no cross-source normalization applied")
+        errors = ohlcv_errors(row)
+        if errors:
+            print("warning: rejected official dated daily row " + row_diagnostic(ticker, row, errors))
+            continue
+        row["volume"] = int(row["volume"])
+        result[ticker] = row
+    for ticker in sorted(duplicates):
+        print(f"warning: rejected duplicate {market} dated daily row for {ticker}")
+    return result
+
+
+def fetch_dated_stock_rows(market, target, tickers=None):
+    """One bounded request per exchange; retry transient transport failure once."""
+    dt = datetime.strptime(target, "%Y-%m-%d")
+    if market == "twse":
+        endpoint = TWSE_DATED_DAILY
+        params = {"date": dt.strftime("%Y%m%d"), "type": "ALLBUT0999", "response": "json"}
+    elif market == "tpex":
+        endpoint = TPEX_DATED_DAILY
+        params = {"date": dt.strftime("%Y/%m/%d"), "response": "json"}
+    else:
+        raise ValueError("Unknown stock market: " + market)
+    for attempt in range(2):
+        try:
+            response = requests.get(endpoint, params=params, headers=HEADERS, timeout=25)
+            response.raise_for_status()
+            break
+        except requests.RequestException:
+            if attempt:
+                raise
+            time.sleep(1)
+    return parse_dated_stock_rows(response.json(), market, target, tickers)
 
 
 def fetch_official_snapshot():
@@ -356,74 +456,13 @@ def fetch_twse_stock_day(ticker, target):
 
 
 
-class _TpexRowParser(HTMLParser):
-    """Extract table rows from the dated TPEx daily quote page."""
-
-    def __init__(self):
-        super().__init__()
-        self.rows = []
-        self._row = None
-        self._cell = None
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "tr":
-            self._row = []
-        elif tag == "td" and self._row is not None:
-            self._cell = []
-
-    def handle_data(self, data):
-        if self._cell is not None:
-            self._cell.append(data)
-
-    def handle_endtag(self, tag):
-        if tag == "td" and self._cell is not None and self._row is not None:
-            self._row.append("".join(self._cell).strip())
-            self._cell = None
-        elif tag == "tr" and self._row is not None:
-            if self._row:
-                self.rows.append(self._row)
-            self._row = None
-
-
 def fetch_tpex_stock_day(ticker, target):
-    """Fetch one explicitly dated, complete official TPEx row."""
-    dt = datetime.strptime(target, "%Y-%m-%d")
-    roc_date = f"{dt.year - 1911:03d}/{dt.month:02d}/{dt.day:02d}"
-    response = requests.get(
-        TPEX_STOCK_DAY_HTML,
-        params={"d": roc_date, "l": "zh-tw", "o": "htm"},
-        headers=HEADERS,
-        timeout=20,
-    )
-    response.raise_for_status()
-    parser = _TpexRowParser()
-    parser.feed(response.text)
-    matches = [row for row in parser.rows if row and row[0].strip() == str(ticker)]
-    if len(matches) != 1 or len(matches[0]) < 9:
-        raise ValueError(f"TPEx daily quote target {target} {ticker}: expected one complete row, got {len(matches)}")
-    record = matches[0]
-    row = {
-        "date": target,
-        "open": num(record[4]),
-        "high": num(record[5]),
-        "low": num(record[6]),
-        "close": num(record[2]),
-        "volume": num(record[8]),
-    }
-    errors = ohlcv_errors(row)
-    if errors or row["volume"] != int(row["volume"]):
-        if row["volume"] != int(row["volume"]):
-            errors.append("volume_not_integer_shares")
-        raise ValueError(row_diagnostic(ticker, row, errors))
-    row["volume"] = int(row["volume"])
-    row.update({
-        "source": "tpex-stock-day",
-        "source_url": f"{TPEX_STOCK_DAY_HTML}?d={roc_date}&l=zh-tw&o=htm",
-        "volume_unit": "shares",
-        "volume_basis": "TPEx dated daily quote 成交股數 (shares), as reported",
-        "volume_comparability": "May differ from Yahoo historical volume; no cross-source normalization applied",
-    })
+    """Exact-date JSON only: the legacy HTML did not prove its response date."""
+    row = fetch_dated_stock_rows("tpex", target, {ticker}).get(ticker)
+    if row is None:
+        raise ValueError(f"TPEx dated daily quote {target} {ticker}: no unique valid share-volume row")
     return row
+
 
 def reconcile_current_stock_row(ticker, symbol, rows, target):
     matches = [row for row in rows if row.get("date") == target]
@@ -554,14 +593,36 @@ def update_history(config, target=None):
         for stock in sector.get("stocks", []):
             tickers[stock["ticker"]] = stock
 
-    official = fetch_official_snapshot()
     stocks_hist = history.setdefault("stocks", {})
+    dated = {}
+    for market in ("twse", "tpex"):
+        try:
+            dated[market] = fetch_dated_stock_rows(market, latest_market_date, set(tickers)) if tickers else {}
+        except Exception as exc:
+            print(f"warning: official dated {market} quotes unavailable for {latest_market_date}: {exc}")
+            dated[market] = {}
+        print(f"official dated {market} coverage: {len(dated[market])} configured stocks")
+    # Snapshot is a secondary official source only when the dated table is missing
+    # a configured ticker, and still must independently prove its date and market.
+    def market_for(symbol):
+        return "twse" if symbol.endswith(".TW") else "tpex" if symbol.endswith(".TWO") else None
+    def chosen_row(ticker, symbol):
+        return dated.get(market_for(symbol), {}).get(ticker)
+    needs_snapshot = any(
+        not chosen_row(ticker, (stocks_hist.get(ticker) or {}).get("symbol") or "")
+        for ticker in tickers
+    )
+    official = fetch_official_snapshot() if needs_snapshot else {}
 
     for index, ticker in enumerate(sorted(tickers)):
         entry = stocks_hist.get(ticker) or {}
         symbol = entry.get("symbol")
         if not symbol:
-            symbol = resolve_symbol(ticker)
+            markets = [market for market, quotes in dated.items() if ticker in quotes]
+            if len(markets) == 1:
+                symbol = ticker + (".TW" if markets[0] == "twse" else ".TWO")
+            else:
+                symbol = resolve_symbol(ticker)
             print(f"resolved {ticker} -> {symbol}")
         old_rows = entry.get("rows") or []
         try:
@@ -578,7 +639,11 @@ def update_history(config, target=None):
 
         # Only explicitly dated snapshots can reconcile the benchmark date.
         # Missing or malformed source dates never inherit today's date.
-        snap = official.get(ticker)
+        snap = chosen_row(ticker, symbol)
+        if snap is None:
+            secondary = official.get(ticker)
+            if secondary and secondary.get("market") == market_for(symbol):
+                snap = secondary
         snap_date = snap.get("date") if snap else None
         if snap and snap_date == latest_market_date:
             # A valid official row has precedence, but an invalid snapshot
