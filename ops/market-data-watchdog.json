@@ -2,18 +2,18 @@
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
-  "requested_for": "2026-12-28",
-  "attempt": 27,
-  "reason": "TWSE confirms Dec 28 cash close 37870.34; main and public market data still Dec 24; last job Dec 25 holiday failed safely, no active job.",
+  "requested_for": "2026-12-29",
+  "attempt": 28,
+  "reason": "TWSE confirms Dec 29 cash close 38774.44; main and public market data remain Dec 28. Delayed Dec 28 run reached Dec 29 00:25 Taipei and failed safely; no active run.",
   "evidence": {
-    "official_index_date": "2026-12-28",
-    "official_index_close": 37870.34,
+    "official_index_date": "2026-12-29",
+    "official_index_close": 38774.44,
     "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
     "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
-    "main_market_date": "2026-12-24",
-    "public_market_date": "2026-12-24",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/51597485462",
-    "previous_failed_holiday_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/51793216852"
+    "main_market_date": "2026-12-28",
+    "public_market_date": "2026-12-28",
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52244201785",
+    "previous_failed_delayed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52336166031"
   },
-  "requested_at": "2026-12-28T07:00:47.086Z"
+  "requested_at": "2026-12-29T07:06:05.970Z"
 }
