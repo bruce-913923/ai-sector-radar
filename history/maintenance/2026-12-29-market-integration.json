@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-29",
+  "recorded_at": "2026-12-29T17:04:33+08:00",
+  "base_commit": "4def0be01d9e4b61b2114404ab443c519f897d42",
+  "scope": "15:00因行情來源驗證失敗保留舊主線；15:33行情修復已上線。17:00併入已獨立核對的當日36題材量價與法人，作為原有主線增量。",
+  "market_sources": [
+    "https://github.com/bruce-913923/ai-sector-radar/blob/main/data/latest/rotation.json",
+    "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261229&type=ALLBUT0999&response=json",
+    "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F29&response=json"
+  ],
+  "price_evidence_ref": "history/maintenance/2026-12-29-price-validation.json",
+  "price_workflow_commit": "2c7280338af6d39861bd48bde3dc300b8b54a0ad",
+  "verified_stock_count": 104,
+  "verified_theme_count": 36,
+  "price_fields": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+  ],
+  "capital_evidence_ref": "history/maintenance/2026-12-29-aligned-capital.json",
+  "research_evidence_ref": "history/maintenance/2026-12-29-close-research.json",
+  "qualitative": "原有等第、方向、Active議程、擴散與預期差保留原本資料日期；未重評；未改策略、候選生成或程式。",
+  "history": "資金證據存放 history/maintenance；不新增純資金 theme-map 時間軸快照。",
+  "unresolved": "12/28 聯亞3081歷史高點差異未追溯修復；12/29 OHLCV 全部一致。"
+}
