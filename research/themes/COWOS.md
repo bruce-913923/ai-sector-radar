@@ -424,3 +424,11 @@ LEAP packaging/testing納入排除、Q2/H1原單位實績、與ATM及CoWoS委外
 ### 2026-12-14 例行原件增量
 
 - 2026-12-08：日月光披露低功耗封裝開路／短路失效定位流程可在一秒內定位。這是失效分析技術的實證，不等於 CoWoS 可售產能、具名客戶認證、產線良率或毛利；3711 的前瞻 EPS、股本與估值三情境仍未從該原件取得。 [原件](https://www.aseglobal.com/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis/)
+
+## 2026-12-29 限定範圍增量查核
+
+- 台積公司2026技術論壇原公告明列5.5倍光罩尺寸CoWoS已生產；14倍、約10顆運算die與20顆HBM堆疊為2028量產規劃，2029更大版本。另在官網論壇回顧（頁面發布日未標、12/29查閱）列CoWoS與SoIC 2022–27各自預計超過80% CAGR。此屬跨期擴充尺度，不是2026實際月產、良率、可售晶圓等效量或客戶驗收；需求及供給仍不能量化，亦不能以美國廠動土當可交付封裝。
+- 未結案：供給技術路線確認；仍缺路線別可交付月產、良率及驗收。
+- 原始與日期來源：
+  - https://pr.tsmc.com/chinese/news/3302（2026-04-22）
+  - https://www.tsmc.com/english/intelligence-revolution-leadership-silicon（未標發布日，2026-12-29查閱）
