@@ -2,21 +2,23 @@
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
-  "requested_for": "2026-12-29",
-  "attempt": 29,
-  "reason": "Bounded retry: 8358 Yahoo high below close; first run failed TPEx fallback timeout. Both dated TPEx daily quote and monthly stock table now independently return Dec 29 valid 229/244/226.5/244; no active update job. Do not relax validation.",
+  "requested_for": "2026-12-30",
+  "attempt": 30,
+  "reason": "Same-day official consolidated quotes now available after initial 14:42 fallback: all 80 TWSE volumes and 24 TPEx volumes differ from initial captures; refresh through existing validated generator, no rule changes.",
   "evidence": {
-    "official_index_date": "2026-12-29",
-    "official_index_close": 38774.44,
-    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
-    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&response=json",
-    "main_market_date": "2026-12-28",
-    "public_market_date": "2026-12-28",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52244201785",
-    "previous_failed_delayed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52336166031",
-    "failed_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52469883191/job/162318699457",
-    "dated_tpex_source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8358&date=2026%2F12%2F01&response=json",
-    "dated_tpex_crosscheck": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F29&response=json"
+    "official_index_date": "2026-12-30",
+    "official_index_close": 39075.91,
+    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261230&response=json",
+    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261230&response=json",
+    "main_market_date": "2026-12-30",
+    "public_market_date": "2026-12-30",
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52696634734",
+    "twse_dated_source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261230&type=ALLBUT0999&response=json",
+    "tpex_dated_source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F30&response=json",
+    "twse_rows": 80,
+    "tpex_rows": 24,
+    "twse_volume_revision_rows": 80,
+    "tpex_volume_revision_rows": 24
   },
-  "requested_at": "2026-12-29T07:09:05.729Z"
+  "requested_at": "2026-12-30T06:58:33.604789+00:00"
 }
