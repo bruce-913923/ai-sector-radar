@@ -389,3 +389,12 @@ Samsung 10/8官方集團preliminary guidance已查但未拆enterprise SSD，不�
 
 ### 2026-12-18 原始來源增量（既有結論與歷史保留）
 - Micron FY27 Q1 資料中心 SSD 營收近 130 億美元，季增約 30%，占其 NAND 營收四分之三以上。公司對 2027–28 資料中心 NAND 預測大致不變；SSD 市占與 Micron 實績不可映射為台灣控制器供應商收入。 [來源（2026-12-17）](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+
+
+## 2026-12-30 限定範圍增量查核
+
+- 群聯8299 Q3附註19：Q3基本／稀釋加權221,355／246,569千股，EPS 138.00／123.51；9M 221,014／242,673千股，EPS 325.49／297.17。Q3員工認股9,497千、酬勞6,027千、CB 9,690千，稀釋分母較基本+11.39%，分子亦調整CB -92,563千元。Q3快閃模組收入776.67917億占整體860.76332億約90.23%，不等同企業SSD。TrendForce 12/29 預估1Q27傳統DRAM合約價季增3–8%、整體NAND季減3–8%，企業SSD約持平、server DRAM仍上漲；是分產品價格預測，不是台廠已發生訂單或毛利變化。
+- 未結案：2027年度完全稀釋分母／CB、券商模型與企業SSD獨立出貨、毛利和ASP未齊；不因整體NAND降價直接下修AI_STORAGE等第或全年EPS。
+- 原件及日期來源：
+  - https://www.phison.com/wp-content/uploads/2026/06/2026_Nine-Month_CN.pdf#page=36（2026-11-06， p[33, 34]）
+  - https://www.trendforce.com.tw/presscenter/news/20261229-13374.html（2026-12-29，）

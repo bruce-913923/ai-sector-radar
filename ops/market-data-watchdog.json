@@ -3,8 +3,8 @@
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
   "requested_for": "2026-12-30",
-  "attempt": 30,
-  "reason": "Same-day official consolidated quotes now available after initial 14:42 fallback: all 80 TWSE volumes and 24 TPEx volumes differ from initial captures; refresh through existing validated generator, no rule changes.",
+  "attempt": 31,
+  "reason": "Bounded same-date retry: existing 15:02 workflow succeeded validation but TPEx provider timed out, 24 Yahoo fallback share volumes differ from independently captured official quotes; TWSE 80 match. Re-run existing generator once; no validation or strategy modification.",
   "evidence": {
     "official_index_date": "2026-12-30",
     "official_index_close": 39075.91,
@@ -12,13 +12,15 @@
     "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261230&response=json",
     "main_market_date": "2026-12-30",
     "public_market_date": "2026-12-30",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52696634734",
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52699046437",
     "twse_dated_source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261230&type=ALLBUT0999&response=json",
     "tpex_dated_source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F30&response=json",
     "twse_rows": 80,
     "tpex_rows": 24,
     "twse_volume_revision_rows": 80,
-    "tpex_volume_revision_rows": 24
+    "tpex_volume_revision_rows": 24,
+    "price_evidence": "history/maintenance/2026-12-30-price-validation.json",
+    "tpex_runner_timeout": true
   },
-  "requested_at": "2026-12-30T06:58:33.604789+00:00"
+  "requested_at": "2026-12-30T07:06:27.615112+00:00"
 }

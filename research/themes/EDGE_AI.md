@@ -337,3 +337,12 @@ NVIDIA 8/31官方公告確認35億美元可轉債投資，合作涵蓋NVLink Fus
 
 - 研華 11 月合併營收 116.94465 億元（月增 +3.16%、年增 +97.54%）；官方月報資料年月 11511、出表日 12/15。公司指出下單、專案及出貨整體增加，未拆 Edge AI 可歸因營收／毛利或前瞻每股盈餘；估值闕值維持待核。
 - [來源（2026-12-15）](https://openapi.twse.com.tw/v1/opendata/t187ap05_L)
+
+
+## 2026-12-30 限定範圍增量查核
+
+- 聯發科2454 Q3原件p54–55：基本／稀釋加權1,593,616,364／1,596,282,109股，EPS 17.50／17.47；9M 1,593,004,872／1,596,284,902股，EPS 47.94／47.84；Q3/9M ECB因反稀釋未列入，非未來無稀釋。官方Q3法說稱N1X AI PC於10月中旬上市、Smart Edge Platforms Q3占58%、季增20%／年增63%，也含thin modem、平板、車用、TV等，不能當純Edge AI業績。
+- 未結案：2027模型的ECB轉換假設、產品量價與Edge AI獨立毛利／EPS仍待驗；不把資料中心ASIC展望直接歸Edge。
+- 原件及日期來源：
+  - https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2454&year=115（2026-11-13，202603_2454_AI1.pdf p[54, 55]）
+  - https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/%E8%AA%AA%E6%98%8E%E6%9C%83%E9%80%90%E5%AD%97%E7%A8%BF.pdf#page=3（2026-11-13，）
