@@ -4,13 +4,33 @@ from datetime import date, datetime
 from unittest.mock import patch
 import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from market_data_quality import expected_date, verify, verify_current
+from market_data_quality import (calendar_for_year, expected_date, resolve_expected_date,
+                                 verify, verify_current, DATED_CALENDAR_URL, CALENDAR_URL)
 
 CALENDAR = [
     {"Date":"1150102","Name":"國曆新年開始交易日","Description":"國曆新年開始交易。"},
     {"Date":"1151009","Name":"國慶日","Description":"補假。"},
     {"Date":"1150212","Name":"市場無交易，僅辦理結算交割作業","Description":""},
 ]
+
+
+# Recorded from the TWSE dated 115/116 annual-calendar JSON reports. Exact
+# holiday/settlement/open-day text matters; these are not invented closure days.
+CALENDAR_2026 = [
+    {"Date": "2026-12-25", "Name": "行憲紀念日", "Description": "依規定放假1日。"},
+]
+CALENDAR_2027 = [
+    {"Date": "2027-01-01", "Name": "中華民國開國紀念日", "Description": "依規定放假1日。"},
+    {"Date": "2027-01-04", "Name": "國曆新年開始交易日", "Description": "國曆新年開始交易。"},
+    {"Date": "2027-02-01", "Name": "農曆春節前最後交易日", "Description": "農曆春節前最後交易。<br>2月2日及2月3日市場無交易，僅辦理結算交割作業。"},
+    {"Date": "2027-02-02", "Name": "市場無交易，僅辦理結算交割作業。", "Description": ""},
+    {"Date": "2027-02-03", "Name": "市場無交易，僅辦理結算交割作業。", "Description": ""},
+]
+
+def dated_payload(year, rows):
+    return {"stat": "ok", "date": f"{year}0101", "title": f"{year-1911} 年市場開休市日期",
+            "fields": ["日期", "名稱", "說明"],
+            "data": [[r["Date"], r["Name"], r["Description"]] for r in rows]}
 
 
 class QualityTests(unittest.TestCase):
@@ -41,6 +61,49 @@ class QualityTests(unittest.TestCase):
 
     def test_settlement_only_is_not_trading(self):
         self.assertEqual(expected_date(date(2026,2,12), {"2026-02-11"}, CALENDAR), "2026-02-11")
+
+    def test_dated_calendar_recovers_2026_when_live_calendar_rolled_forward(self):
+        with patch("market_data_quality.requests.get") as get:
+            get.return_value.json.return_value = dated_payload(2026, CALENDAR_2026)
+            self.assertEqual(resolve_expected_date(date(2026,12,25), {"2026-12-24"}), "2026-12-24")
+            get.assert_called_once_with(DATED_CALENDAR_URL,
+                                       params={"date": "2026", "response": "json"}, timeout=20)
+
+    def test_wrong_year_calendar_cannot_establish_closure(self):
+        with patch("market_data_quality.requests.get") as get:
+            get.return_value.json.side_effect = [dated_payload(2027, CALENDAR_2027), CALENDAR_2027]
+            with self.assertRaisesRegex(ValueError, "missing requested year 2026"):
+                calendar_for_year(2026)
+
+    def test_fallback_openapi_must_match_year(self):
+        with patch("market_data_quality.requests.get") as get:
+            get.return_value.json.side_effect = [{}, CALENDAR_2027]
+            self.assertEqual(calendar_for_year(2027), CALENDAR_2027)
+            get.assert_called_with(CALENDAR_URL, timeout=20)
+
+    def test_new_year_holiday_preserves_verified_previous_year_close(self):
+        self.assertEqual(expected_date(date(2027,1,1), {"2026-12-31"}, CALENDAR_2027),
+                         "2026-12-31")
+        self.assertEqual(expected_date(date(2027,1,3), {"2026-12-31"}, CALENDAR_2027),
+                         "2026-12-31")
+
+    def test_new_year_without_dec31_does_not_assume_extra_holiday(self):
+        with patch("market_data_quality.calendar_for_year", return_value=CALENDAR_2026) as get:
+            with self.assertRaisesRegex(ValueError, "2026-12-31 absent"):
+                resolve_expected_date(date(2027,1,1), {"2026-12-30"}, CALENDAR_2027)
+            get.assert_called_once_with(2026)
+
+    def test_spring_last_trading_day_is_not_closed(self):
+        with self.assertRaisesRegex(ValueError, "2027-02-01 absent"):
+            expected_date(date(2027,2,1), {"2027-01-29"}, CALENDAR_2027)
+        with self.assertRaisesRegex(ValueError, "2027-02-01 absent"):
+            expected_date(date(2027,2,2), {"2027-01-29"}, CALENDAR_2027)
+        self.assertEqual(expected_date(date(2027,2,3), {"2027-02-01"}, CALENDAR_2027),
+                         "2027-02-01")
+
+    def test_future_rows_do_not_make_missing_weekday_valid(self):
+        with self.assertRaisesRegex(ValueError, "2027-02-01 absent"):
+            expected_date(date(2027,2,2), {"2027-01-29", "2027-02-11"}, CALENDAR_2027)
 
     def test_every_configured_stock_must_have_valid_current_row(self):
         config = {"sectors":[{"stocks":[{"ticker":"1"},{"ticker":"2"}]}]}
@@ -98,6 +161,15 @@ class QualityTests(unittest.TestCase):
 
     def test_rwd_does_not_use_same_day_pre_close(self):
         self.check_rwd(hour=11)
+
+    def test_primary_today_row_before_cash_close_not_accepted(self):
+        with patch("market_data_quality.datetime") as dt, \
+             patch("market_data_quality.replay_market_date", return_value=None), \
+             patch("market_data_quality.fetch_twse_benchmark_rows",
+                   return_value=[{"date": "2026-12-08"}]):
+            dt.now.return_value = datetime(2026,12,8,11,30)
+            with self.assertRaisesRegex(ValueError, "before cash close"):
+                verify_current({"sectors": []}, {}, {})
 
     def test_rwd_outage_still_fails_closed(self):
         self.check_rwd(no_official_close=True)

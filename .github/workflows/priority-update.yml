@@ -15,6 +15,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: priority-candidates
   cancel-in-progress: false
@@ -24,16 +25,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Verify upstream cash generation ran
+        id: upstream_cash
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          set -euo pipefail
+          # A successful holiday/pre-close skip must not refresh priority state.
+          completed=$(gh api "repos/$REPO/actions/runs/$RUN_ID/attempts/$RUN_ATTEMPT/jobs" --jq '[.jobs[] | select(.name == "update") | .steps[] | select(.name == "Commit generated data with bounded fresh-base retries" and .conclusion == "success")] | length')
+          if [ "$completed" = 1 ]; then
+            echo "generate=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "generate=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
+        if: github.event_name != 'workflow_run' || steps.upstream_cash.outputs.generate == 'true'
         with:
           ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
+        if: github.event_name != 'workflow_run' || steps.upstream_cash.outputs.generate == 'true'
         with:
           python-version: '3.12'
       - name: Test priority rules
+        if: github.event_name != 'workflow_run' || steps.upstream_cash.outputs.generate == 'true'
         run: python -m unittest discover -s tests -p 'test_priority_candidates.py' -v
       - name: Generate and publish on latest main
+        if: github.event_name != 'workflow_run' || steps.upstream_cash.outputs.generate == 'true'
         shell: bash
         run: |
           set -euo pipefail

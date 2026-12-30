@@ -8,6 +8,10 @@ on:
       - 'scripts/update_data.py'
       - 'scripts/validate_market_data.py'
       - 'scripts/market_data_quality.py'
+      - 'scripts/market_date_preflight.py'
+      - 'tests/test_market_data_quality.py'
+      - 'tests/test_market_date_preflight.py'
+      - 'tests/test_publication_retry.py'
       - 'tests/test_benchmark_fallback.py'
       - 'tests/test_stock_fallback.py'
       - 'scripts/update_market_regime.py'
@@ -53,28 +57,40 @@ jobs:
       - name: Run offline benchmark regression tests
         run: python -m unittest discover -s tests -p 'test_*.py' -v
 
+      - name: Verify cash session before generation
+        id: cash_date
+        run: python scripts/market_date_preflight.py
+
       - name: Backfill newly configured stocks
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/backfill_missing.py
 
       - name: Bootstrap or update market data
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/update_data.py
 
       - name: Apply display labels and groups
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/apply_labels.py
 
       - name: Compute deterministic market regime
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/update_market_regime.py
 
       - name: Compute theme turn-strong radar
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/compute_cycle.py
 
       - name: Build five-session theme change timeline
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/build_theme_change_timeline.py
 
       - name: Validate generated data
+        if: steps.cash_date.outputs.generate == 'true'
         run: python scripts/validate_market_data.py
 
       - name: Commit generated data with bounded fresh-base retries
+        if: steps.cash_date.outputs.generate == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -101,6 +117,15 @@ jobs:
             git reset --hard origin/main
             pip install -r requirements.txt
             python -m unittest discover -s tests -p 'test_*.py' -v
+            # A delayed retry can cross midnight or reach a holiday.
+            gate=$(mktemp)
+            GITHUB_OUTPUT="$gate" python scripts/market_date_preflight.py
+            if ! grep -qx 'generate=true' "$gate"; then
+              rm -f "$gate"
+              echo 'Cash-session boundary reached during retry; remote data not overwritten.'
+              exit 1
+            fi
+            rm -f "$gate"
             python scripts/backfill_missing.py
             python scripts/update_data.py
             python scripts/apply_labels.py
