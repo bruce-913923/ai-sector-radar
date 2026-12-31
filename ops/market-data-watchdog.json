@@ -2,25 +2,17 @@
   "schema_version": "1.0",
   "purpose": "ChatGPT watchdog fallback trigger for Update Market Data",
   "mode": "daily_watchdog",
-  "requested_for": "2026-12-30",
-  "attempt": 31,
-  "reason": "Bounded same-date retry: existing 15:02 workflow succeeded validation but TPEx provider timed out, 24 Yahoo fallback share volumes differ from independently captured official quotes; TWSE 80 match. Re-run existing generator once; no validation or strategy modification.",
+  "requested_for": "2026-12-31",
+  "attempt": 32,
+  "reason": "15:00 watchdog detected stale market data: official TWSE Dec 31 close available; no current-day market workflow active as of 15:01.",
   "evidence": {
-    "official_index_date": "2026-12-30",
-    "official_index_close": 39075.91,
-    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261230&response=json",
-    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261230&response=json",
+    "official_index_date": "2026-12-31",
+    "official_index_close": 38835.27,
+    "official_index_source": "https://www.twse.com.tw/rwd/zh/TAIEX/MI_5MINS_HIST?date=20261231&response=json",
+    "official_cross_check": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261231&response=json",
+    "official_calendar": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?date=2027&response=json",
     "main_market_date": "2026-12-30",
-    "public_market_date": "2026-12-30",
-    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52699046437",
-    "twse_dated_source": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261230&type=ALLBUT0999&response=json",
-    "tpex_dated_source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F30&response=json",
-    "twse_rows": 80,
-    "tpex_rows": 24,
-    "twse_volume_revision_rows": 80,
-    "tpex_volume_revision_rows": 24,
-    "price_evidence": "history/maintenance/2026-12-30-price-validation.json",
-    "tpex_runner_timeout": true
+    "previous_successful_run": "https://github.com/bruce-913923/ai-sector-radar/actions/runs/52766478269"
   },
-  "requested_at": "2026-12-30T07:06:27.615112+00:00"
+  "requested_at": "2026-12-31T07:02:19.336418+00:00"
 }
