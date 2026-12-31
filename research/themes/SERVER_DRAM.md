@@ -365,3 +365,10 @@ SERVER_DRAM-2408-valuation-evidence保留進行中：已完成外部情境採用
 ### 2026-12-18 原始來源增量（既有結論與歷史保留）
 - Micron FY27 Q1 營收 636.1 億美元、GAAP 稀釋 EPS 41.19 美元（非 GAAP 39.93）；FY27 Q2 公司財測營收 680±15 億美元、毛利率約 87%。為集團實績／財測，不能視為 DDR5 價格或台廠 EPS。 [來源（2026-12-17）](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx)
 - Micron 上修 2027–28 年資料中心 DRAM 需求估計，資料中心 NAND 估計大致不變。區分伺服器 DRAM、手機 LPDDR 與 HBM；尚無台廠特定產品 ASP、長約或伺服器收入占比。 [來源（2026-12-17）](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+
+
+### 2026-12-31 原件增量查核（SERVER_DRAM-2344-valuation-evidence）
+- 華邦電2344核閱Q3附註26 p45：基本4,673,002千股、稀釋4,730,412千股，EPS7.58/7.49；員工酬勞9,921千股、CB47,489千股、分子CB調整1,063千元。9M基本4,558,301千股、稀釋4,584,480千股、EPS15.32/15.24；子產品營收Q3客製記憶體58%、快閃32%、邏輯9%、其他1%，主要DDR4/LPDDR4，非全為Server DRAM。
+- 待驗：需原券商同年度未來股數、收入與EPS橋接及情境倍數，不能用當季股數外推。
+- [來源（2026-09-30）](https://www.winbond.com/export/sites/winbond/about-winbond/investor/financial-information/financial-reports/financial/2026Q3-Consolidated-Financial-Report.pdf)； p.[45]
+- [來源（2026-11-03）](https://www.winbond.com/hq/about-winbond/news-and-events/news/news00593.html?__locale=zh_TW)

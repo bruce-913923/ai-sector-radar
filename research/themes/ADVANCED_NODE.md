@@ -318,3 +318,12 @@ AI運算效能/功耗要求推動客戶採用先進節點，合格產能與設�
 
 ### 2026-12-18 原始來源增量（既有結論與歷史保留）
 - 台積電宣布德州 Brazos County 規劃 N2 晶圓廠，專案預估資本支出約 226 億美元；已開始購地與場外作業。這是單一廠案進展，不是新一版集團資本支出或 2027 N2 營收指引。下一步看施工、裝機與量產時程。 [來源（2026-12-17）](https://pr.tsmc.com/chinese/news/3364)
+
+
+### 2026-12-31 原件增量查核（ADVANCED_NODE-gap-04）
+- 台積電10/15 3Q26管理報告明列Q3稀釋加權平均股數25,932百萬股、歸母淨利7,630.6億元、EPS29.43；Q3先進7nm以下占晶圓收入79%，2nm 8%、3nm 33%、5nm 28%、7nm 10%。前三季稀釋EPS78.75由核閱報表驗證。Q4營收US$52.3–54.3bn、毛利率65–67%是公司指引；官網已列2027/1/14 14:00 Q4法說。
+- 待驗：原券商同機構2027/28前後模型、未來加權股數與估值仍未取得；實績及公司季度指引不替代年度共識。
+- [來源（2026-10-15）](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf?download=1)； p.[1]
+- [來源（2026-09-30）](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E_0.pdf)； p.[6]
+- [來源（2026-10-15）](https://investor.tsmc.com/english/quarterly-results/2026/q3)
+- [來源（2026-12-31）](https://investor.tsmc.com/english/financial-calendar)

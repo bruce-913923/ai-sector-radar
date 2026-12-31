@@ -498,3 +498,9 @@ Ex11／Ex17均列Diluted EPS，損益表列Reported EPS(TW GAAP)，但年度Dilu
 ### 2026-12-18 原始來源增量（既有結論與歷史保留）
 - Micron 表示其 2027 曆年 HBM 價量已敲定；HBM4 持續爬坡、HBM4E 為送樣階段。不可外推同業滿載或台廠測試、邏輯底晶訂單。 [來源（2026-12-17）](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
 - Micron 規劃投資 250 億美元於紐約 Marcy 建 HBM 先進封裝廠，目標 2031 開始支援生產；2028 年的既有無塵室租用是過渡方案，不是新廠量產。 [來源（2026-12-17）](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx)
+
+
+### 2026-12-31 原件增量查核（HBM_EXTENSION-3711-valuation-evidence）
+- 日月光投控3711 10/29 SEC 6-K 3Q26：基本加權4,403,114,522股、稀釋4,532,143,664股，EPS 6.13/5.84；集團合併收入2,441.61億元，封裝1,221.73億、測試263.02億、EMS929.97億、其他26.89億。封裝與測試合計約60.8%但包含多種產品，非獨立HBM收入。
+- 待驗：未來股數橋接、2027/28原券商模型、合理倍數/同期限估值情境未全取得。
+- [來源（2026-10-29）](https://www.sec.gov/Archives/edgar/data/1122411/000095010326016324/dp255760_6k.htm)
